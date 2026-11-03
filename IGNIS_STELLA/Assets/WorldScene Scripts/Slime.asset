@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20bb20241901e9544924dab3c7d2a732, type: 3}
+  m_Name: Slime
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  enemyName: slime
+  maxHP: 30
+  attack: 10
+  defense: 5
+  experienceReward: 10
+  goldReward: 5
+  battleSprite: {fileID: -2413806693520163455, guid: 29e082579d2bd3f4b8117fa54128e4a2, type: 3}

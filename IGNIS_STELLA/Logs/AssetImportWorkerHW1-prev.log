@@ -8,18 +8,18 @@ Kernel version:          7.0.0-42-generic
 Architecture:            x86_64
 Window Protocol:         Wayland (XWayland)
 Available memory:        14746 MB
-Date:                    2026-11-07T01:00:55Z
+Date:                    2026-11-07T01:04:38Z
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-nightshade" at "2026-11-07T01:00:55.363427Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-nightshade" at "2026-11-07T01:04:38.382742Z"
 [SignatureVerifier] Application signature verification not supported on this platform.
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              ad13366c3d844f7ea9341528318b0cc9
+  Session Id:              9a1cfcec8b2d4a3092e02c4a7470789e
   Correlation Id:          33cc3f2dfa2e31f02682a88e56acae65
-  External correlation Id: 8449436166501801870
+  External correlation Id: 6601037960501312228
   Machine Id:              lE5krqqov8WNidB1PFBt79lGQhM=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-nightshade" (connect: 0.00s, validation: 0.00s, handshake: 0.00s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-nightshade-notifications" at "2026-11-07T01:00:55.365175Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-nightshade-notifications" at "2026-11-07T01:04:38.384282Z"
 [Licensing::Module] Licensing Background thread has ended after 0.00s
 Selected window backend: (null) 
 Desktop is 1920 x 1080 @ 60 Hz
@@ -37,9 +37,9 @@ AssetImportWorkerHW1
 -logFile
 Logs/AssetImportWorkerHW1.log
 -srvPort
-41925
+44395
 -parentPid
-5947
+8319
 -analyticsCloudUserId
 4673335684671
 -analyticsCloudProjectId
@@ -101,12 +101,12 @@ Successfully changed project path to: /home/nightshade/Downloads/IGNIS_STELLA-RE
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [125623683239296]  Target information:
+Player connection [134896495271296]  Target information:
 
-Player connection [125623683239296]  * "[IP] 192.168.15.80 [Port] 0 [Flags] 2 [Guid] 1804799354 [EditorId] 1804799354 [Version] 1048832 [Id] LinuxEditor(16,192.168.15.80) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+Player connection [134896495271296]  * "[IP] 192.168.15.80 [Port] 0 [Flags] 2 [Guid] 937473169 [EditorId] 937473169 [Version] 1048832 [Id] LinuxEditor(16,192.168.15.80) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
 
-Player connection [125623683239296] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [125623683239296] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [134896495271296] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [134896495271296] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 3
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -118,7 +118,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 2.60 ms, found 1 plugins.
+Refreshing native plugins compatible for Editor in 3.52 ms, found 1 plugins.
 Initialize engine version: 6000.5.10f1 (3bd4f66ad299)
 [Subsystems] Discovering subsystems at path /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/Resources/UnitySubsystems
 [Subsystems] Discovering subsystems at path /home/nightshade/Downloads/IGNIS_STELLA-REAL--main/IGNIS_STELLA/Assets
@@ -161,8 +161,8 @@ GfxDevice: creating device client; kGfxThreadingModeThreaded
 [vulkan] Loaded instance function vkGetPhysicalDeviceProperties
 [vulkan] Loaded instance function vkEnumeratePhysicalDevices
 [Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
-[Vulkan init] Physical Device 0x55fa142f9b50 [0]: "AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)" deviceType=1 vendorID=1002 deviceID=1506
-[Vulkan init] Physical Device 0x55fa1431b0a0 [1]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+[Vulkan init] Physical Device 0x60c8d5471f50 [0]: "AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)" deviceType=1 vendorID=1002 deviceID=1506
+[Vulkan init] Physical Device 0x60c8d5472040 [1]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
 Vulkan detection: 2
 [Vulkan init] extensions: count=26
 [Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
@@ -253,9 +253,9 @@ Vulkan detection: 2
 [vulkan] Loaded instance function vkCmdEndDebugUtilsLabelEXT
 [vulkan] Loaded instance function vkCmdInsertDebugUtilsLabelEXT
 [Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
-[Vulkan init] Physical Device 0x55fa1423d480 [0]: "AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)" deviceType=1 vendorID=1002 deviceID=1506
-[Vulkan init] Physical Device 0x55fa1423d500 [1]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
-[Vulkan init] Selected physical device 0x55fa1423d480
+[Vulkan init] Physical Device 0x60c8d507a960 [0]: "AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)" deviceType=1 vendorID=1002 deviceID=1506
+[Vulkan init] Physical Device 0x60c8d507a9e0 [1]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+[Vulkan init] Selected physical device 0x60c8d507a960
 [Vulkan init] Graphics queue count=1
 [Vulkan init] extensions: count=230
 [Vulkan init] extensions: name=VK_AMD_buffer_marker [enabled=0, external=0]
@@ -638,18 +638,18 @@ Vulkan renderer=[AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)] id=[1506]
 Vulkan device type 1
 Vulkan driverversion=[26.0.8 (0x06800008)] uint=[109051912]
 Vulkan driverLibraryString=[radv (3), Mesa 26.0.8-1ubuntu0.3]
-Vulkan PSO: cache data not found [path=/tmp/DefaultCompany/Proto andada/vulkan_pso_cache.bin]
+Vulkan PSO: Cache data successfully loaded [size=36,path=/tmp/DefaultCompany/Proto andada/vulkan_pso_cache.bin]
 Initialize mono
 Mono path[0] = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/Managed'
 Mono path[1] = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
 Mono config path = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56308
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56667
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
-Registered in 0.002222 seconds.
+Registered in 0.002067 seconds.
 Native extension for LinuxStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -660,23 +660,23 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.557 seconds
-Domain Reload Profiling: 1125ms
-	BeginReloadAssembly (109ms)
-	RebuildCommonClasses (6ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (82ms)
-	LoadAllAssembliesAndSetupDomain (357ms)
-		LoadAssemblies (107ms)
-		AnalyzeDomain (269ms)
-			TypeCache.Refresh (268ms)
-				TypeCache.ScanAssembly (250ms)
-	FinalizeReload (558ms)
+- Finished resetting the current domain, in  0.589 seconds
+Domain Reload Profiling: 1128ms
+	BeginReloadAssembly (94ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (348ms)
+		LoadAssemblies (93ms)
+		AnalyzeDomain (253ms)
+			TypeCache.Refresh (252ms)
+				TypeCache.ScanAssembly (234ms)
+	FinalizeReload (590ms)
 		SetupLoadedEditorAssemblies (0ms)
 			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (108ms)
-			ProcessInitializeOnLoadAttributes (115ms)
-			ProcessInitializeOnLoadMethodAttributes (237ms)
+			BeforeProcessingInitializeOnLoad (112ms)
+			ProcessInitializeOnLoadAttributes (122ms)
+			ProcessInitializeOnLoadMethodAttributes (247ms)
 Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
@@ -707,47 +707,58 @@ Native extension for LinuxStandalone target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.011 seconds
-Domain Reload Profiling: 1993ms
-	BeginReloadAssembly (167ms)
+- Finished resetting the current domain, in  1.064 seconds
+Domain Reload Profiling: 2079ms
+	BeginReloadAssembly (172ms)
 		DisableScriptedObjects (8ms)
 		CreateAndSetChildDomain (39ms)
-	RebuildCommonClasses (9ms)
-	RebuildNativeTypeToScriptingClass (12ms)
-	initialDomainReloadingComplete (47ms)
-	LoadAllAssembliesAndSetupDomain (745ms)
-		LoadAssemblies (330ms)
-		AnalyzeDomain (341ms)
-			TypeCache.Refresh (238ms)
-				TypeCache.ScanAssembly (219ms)
-			BuildScriptInfoCaches (94ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (768ms)
+		LoadAssemblies (343ms)
+		AnalyzeDomain (353ms)
+			TypeCache.Refresh (251ms)
+				TypeCache.ScanAssembly (230ms)
+			BuildScriptInfoCaches (93ms)
 			ResolveRequiredComponents (6ms)
-	FinalizeReload (1013ms)
+	FinalizeReload (1066ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (116ms)
-			ProcessInitializeOnLoadAttributes (392ms)
-			ProcessInitializeOnLoadMethodAttributes (254ms)
+			BeforeProcessingInitializeOnLoad (113ms)
+			ProcessInitializeOnLoadAttributes (436ms)
+			ProcessInitializeOnLoadMethodAttributes (261ms)
 			AfterProcessingInitializeOnLoad (6ms)
-		AwakeInstancesAfterBackupRestoration (10ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
 AcceleratorClientConnectionCallback - disconnected - :0
 Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
 Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
 AutoLocale: current locale expects 'C' but got 'en_US.UTF-8'Launched and connected shader compiler UnityShaderCompiler after 0.02 seconds
 Curl error 3: URL rejected: Error
 Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7764 unused Assets / (7.4 MB). Loaded Objects now: 8847.
-Memory consumption went from 216.7 MB to 209.3 MB.
-Total: 24.896442 ms (FindLiveObjects: 1.167668 ms CreateObjectMapping: 1.813252 ms MarkObjects: 13.818437 ms  DeleteObjects: 8.095091 ms)
+Unloading 7764 unused Assets / (8.7 MB). Loaded Objects now: 8847.
+Memory consumption went from 216.8 MB to 208.1 MB.
+Total: 21.588852 ms (FindLiveObjects: 1.190861 ms CreateObjectMapping: 2.130525 ms MarkObjects: 9.427095 ms  DeleteObjects: 8.837335 ms)
 
 ========================================================================
-Received Import Request.
-  Time of request: 2026-11-07T01:01:09.867366Z
-  Time since last request: 177.01698593500001 seconds.
-  importAddress: GUID: 407bc68d299748449bbf7f48ee690f8d - Path: Assets/TextMesh Pro/Shaders/TMPro.cginc - Importer: PreviewImporter
-Importing 'GUID: 407bc68d299748449bbf7f48ee690f8d - Path: Assets/TextMesh Pro/Shaders/TMPro.cginc - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 407bc68d299748449bbf7f48ee690f8d' -> (Import Result ID: '8c3e7ebcfef6eeea10d485278994965c') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=12e9f4bddfb0921943e6019440f780fa DependenciesID=fd58eac909e659d607710af07da55daf StaticDependenciesID=e59204b3202b5ecf97db4b3f3247c4ee 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8847.
+Memory consumption went from 209.1 MB to 206.5 MB.
+Total: 13.675510 ms (FindLiveObjects: 0.604828 ms CreateObjectMapping: 0.796846 ms MarkObjects: 11.318043 ms  DeleteObjects: 0.953799 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8847.
+Memory consumption went from 210.7 MB to 208.0 MB.
+Total: 12.718395 ms (FindLiveObjects: 0.612052 ms CreateObjectMapping: 0.752073 ms MarkObjects: 10.413886 ms  DeleteObjects: 0.938020 ms)
+
+Prepare: number of updated asset objects reloaded= 0
 Editor requested this worker to shutdown with reason: Editor is closing down
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server
@@ -755,5 +766,5 @@ Process exiting
 
 SDL leaked 2 allocations
 Turn on UNITY_SDL_ALLOCATION_TRACKING for detailed information.
-Vulkan PSO: data extracted [new size=36, old size=0, incomplete=0]
-Vulkan PSO: Saved size[36] path[/tmp/DefaultCompany/Proto andada/vulkan_pso_cache.bin] success=1 headerChanged=1 sizeChanged=1
+Vulkan PSO: data extracted [new size=36, old size=36, incomplete=0]
+Vulkan PSO: Pipeline cache has not changed skipping save handle[d5341d40]

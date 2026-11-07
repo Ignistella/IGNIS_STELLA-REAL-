@@ -57,9 +57,12 @@
     <Compile Include="Assets/BattleScene Scripts/GameManager.cs" />
     <Compile Include="Assets/WorldScene Scripts/PlayerMove.cs" />
     <Compile Include="Assets/WorldScene Scripts/MapTransition.cs" />
+    <Compile Include="Assets/BattleScene Scripts/BattleSystem.cs" />
     <Compile Include="Assets/WorldScene Scripts/EncounterZone.cs" />
     <Compile Include="Assets/BattleScene Scripts/Teste IDS.cs" />
+    <Compile Include="Assets/BattleScene Scripts/Unit.cs" />
     <Compile Include="Assets/WorldScene Scripts/IInteractable.cs" />
+    <Compile Include="Assets/BattleScene Scripts/BarraDeVida.cs" />
     <Compile Include="Assets/WorldScene Scripts/PlayerInteraction.cs" />
     <Compile Include="Assets/WorldScene Scripts/EnemyData.cs" />
     <Compile Include="Assets/NPCDialogue.cs" />

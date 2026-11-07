@@ -1,0 +1,2328 @@
+Unity Editor version:    6000.5.10f1 (3bd4f66ad299)
+Branch:                  6000.5/staging
+Build type:              Release
+Batch mode:              YES
+System name:             Linux
+Distro version:          #42-Ubuntu SMP PREEMPT_DYNAMIC Thu Oct 15 08:06:44 UTC 2026
+Kernel version:          7.0.0-42-generic
+Architecture:            x86_64
+Window Protocol:         Wayland (XWayland)
+Available memory:        14746 MB
+Date:                    2026-11-07T15:39:44Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-nightshade" at "2026-11-07T15:39:44.871375Z"
+[SignatureVerifier] Application signature verification not supported on this platform.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              c90622c3cc0b4799b622aa3bfd993d3e
+  Correlation Id:          60efa148590a5eec2becec401a275af2
+  External correlation Id: 1509671468417496880
+  Machine Id:              lE5krqqov8WNidB1PFBt79lGQhM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-nightshade" (connect: 0.00s, validation: 0.01s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-nightshade-notifications" at "2026-11-07T15:39:44.877784Z"
+[Licensing::Module] Licensing Background thread has ended after 0.01s
+Selected window backend: (null) 
+Desktop is 2944 x 1080 @ 60 Hz
+Initialize udev device monitor.
+
+COMMAND LINE ARGUMENTS:
+Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW4
+-projectPath
+/home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA
+-logFile
+Logs/AssetImportWorkerHW4.log
+-srvPort
+32779
+-parentPid
+13018
+-analyticsCloudUserId
+4673335684671
+-analyticsCloudProjectId
+9848879b-23f1-4df1-a0d5-6819221fd348
+-analyticsLocalProjectId
+e1e18a25668db95439527c70a3374f7f
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+c2845b6551b836338f58a25e9e3e5e35ad437aaa
+-cbmMachineId
+lE5krqqov8WNidB1PFBt79lGQhM=
+-licensingIpc
+LicenseClient-nightshade
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+3
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-vulkan
+Successfully changed project path to: /home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA
+/home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [124939780758912]  Target information:
+
+Player connection [124939780758912]  * "[IP] 192.168.15.80 [Port] 0 [Flags] 2 [Guid] 1092636750 [EditorId] 1092636750 [Version] 1048832 [Id] LinuxEditor(16,192.168.15.80) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [124939780758912] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [124939780758912] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 3
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 158.22 ms, found 1 plugins.
+Initialize engine version: 6000.5.10f1 (3bd4f66ad299)
+[Subsystems] Discovering subsystems at path /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA/Assets
+Forcing GfxDevice: Vulkan
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+[vulkan] LoadVulkanLibrary libvulkan.so.1[vulkan] Loaded instance function vkGetInstanceProcAddr
+[vulkan] Loaded instance function vkGetInstanceProcAddr
+[vulkan] Loaded instance function vkCreateInstance
+[vulkan] Loaded instance function vkEnumerateInstanceExtensionProperties
+[vulkan] Loaded instance function vkEnumerateInstanceLayerProperties
+[vulkan] Loaded instance function vkEnumerateInstanceVersion
+[Vulkan init] extensions: count=26
+[Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_acquire_xlib_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_direct_mode_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_surface_counter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_headless_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_layer_settings [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group_creation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_display [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_display_properties2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_physical_device_properties2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_surface_capabilities2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_portability_enumeration [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_protected_capabilities [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_wayland_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_xcb_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_xlib_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_LUNARG_direct_driver_loading [enabled=0, external=0]
+[vulkan] Loaded instance function vkDestroyInstance
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties
+[vulkan] Loaded instance function vkEnumeratePhysicalDevices
+[Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
+[Vulkan init] Physical Device 0x5d87a45fabf0 [0]: "AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)" deviceType=1 vendorID=1002 deviceID=1506
+[Vulkan init] Physical Device 0x5d87a45fac90 [1]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+Vulkan detection: 2
+[Vulkan init] extensions: count=26
+[Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_acquire_xlib_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_direct_mode_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_surface_counter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_headless_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_layer_settings [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group_creation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_display [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_display_properties2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_physical_device_properties2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_surface_capabilities2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_portability_enumeration [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_protected_capabilities [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_wayland_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_xcb_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_xlib_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_LUNARG_direct_driver_loading [enabled=0, external=0]
+[vulkan] Loaded instance function vkDestroyInstance
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties
+[vulkan] Loaded instance function vkEnumeratePhysicalDevices
+[vulkan] Loaded instance function vkGetDeviceProcAddr
+[vulkan] Loaded instance function vkGetPhysicalDeviceFeatures
+[vulkan] Loaded instance function vkGetPhysicalDeviceFormatProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceImageFormatProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceQueueFamilyProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceMemoryProperties
+[vulkan] Loaded instance function vkCreateDevice
+[vulkan] Loaded instance function vkEnumerateDeviceExtensionProperties
+[vulkan] Loaded instance function vkEnumerateDeviceLayerProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceSparseImageFormatProperties
+[vulkan] Loaded instance function vkDestroySurfaceKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceSupportKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceCapabilitiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceFormatsKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfacePresentModesKHR
+[vulkan] Loaded instance function vkCreateSwapchainKHR
+[vulkan] Loaded instance function vkDestroySwapchainKHR
+[vulkan] Loaded instance function vkGetSwapchainImagesKHR
+[vulkan] Loaded instance function vkAcquireNextImageKHR
+[vulkan] Loaded instance function vkQueuePresentKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceDisplayPropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceDisplayPlanePropertiesKHR
+[vulkan] Loaded instance function vkGetDisplayPlaneSupportedDisplaysKHR
+[vulkan] Loaded instance function vkGetDisplayModePropertiesKHR
+[vulkan] Loaded instance function vkCreateDisplayModeKHR
+[vulkan] Loaded instance function vkGetDisplayPlaneCapabilitiesKHR
+[vulkan] Loaded instance function vkCreateDisplayPlaneSurfaceKHR
+[vulkan] Loaded instance function vkCreateSharedSwapchainsKHR
+[vulkan] Loaded instance function vkCreateXlibSurfaceKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceXlibPresentationSupportKHR
+[vulkan] Loaded instance function vkSetHdrMetadataEXT
+[vulkan] Loaded instance function vkGetPhysicalDeviceFeatures2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceFormatProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceImageFormatProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceQueueFamilyProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceMemoryProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSparseImageFormatProperties2KHR
+[vulkan] Loaded instance function vkGetSemaphoreFdKHR
+[vulkan] Loaded instance function vkImportSemaphoreFdKHR
+[vulkan] Loaded instance function vkGetFenceFdKHR
+[vulkan] Loaded instance function vkImportFenceFdKHR
+[vulkan] Loaded instance function vkCreateSamplerYcbcrConversionKHR
+[vulkan] Loaded instance function vkDestroySamplerYcbcrConversionKHR
+[vulkan] Loaded instance function vkBindBufferMemory2KHR
+[vulkan] Loaded instance function vkBindImageMemory2KHR
+[vulkan] Loaded instance function vkWaitForPresentKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceExternalSemaphorePropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceExternalFencePropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceFragmentShadingRatesKHR
+[vulkan] Loaded instance function vkSetDebugUtilsObjectNameEXT
+[vulkan] Loaded instance function vkSetDebugUtilsObjectTagEXT
+[vulkan] Loaded instance function vkQueueBeginDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkQueueEndDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkQueueInsertDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdBeginDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdEndDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdInsertDebugUtilsLabelEXT
+[Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
+[Vulkan init] Physical Device 0x5d87a45f3b30 [0]: "AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)" deviceType=1 vendorID=1002 deviceID=1506
+[Vulkan init] Physical Device 0x5d87a4558310 [1]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+[Vulkan init] Selected physical device 0x5d87a45f3b30
+[Vulkan init] Graphics queue count=1
+[Vulkan init] extensions: count=230
+[Vulkan init] extensions: name=VK_AMD_buffer_marker [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_device_coherent_memory [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_draw_indirect_count [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_gcn_shader [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_gpu_shader_half_float [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_gpu_shader_int16 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_memory_overallocation_behavior [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_mixed_attachment_samples [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_ballot [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_core_properties [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_core_properties2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_early_and_late_fragment_tests [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_explicit_vertex_parameter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_fragment_mask [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_image_load_store_lod [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_trinary_minmax [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_texture_gather_bias_lod [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_4444_formats [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_attachment_feedback_loop_dynamic_state [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_attachment_feedback_loop_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_border_color_swizzle [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_buffer_device_address [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_calibrated_timestamps [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_color_write_enable [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_conditional_rendering [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_conservative_rasterization [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_custom_border_color [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_custom_resolve [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_bias_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clamp_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clamp_zero_one [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clip_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clip_enable [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_range_unrestricted [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_descriptor_buffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_descriptor_indexing [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_address_binding_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_fault [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_generated_commands [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_memory_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_discard_rectangles [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_dynamic_rendering_unused_attachments [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state3 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_acquire_unmodified [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_dma_buf [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_host [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_fragment_shader_interlock [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_global_priority [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_global_priority_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_graphics_pipeline_library [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_hdr_metadata [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_host_query_reset [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_2d_view_of_3d [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_compression_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_drm_format_modifier [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_robustness [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_sliced_view_of_3d [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_view_min_lod [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_index_type_uint8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_inline_uniform_block [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_legacy_vertex_attributes [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_line_rasterization [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_load_store_op_none [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_map_memory_placed [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_memory_budget [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_memory_priority [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_mesh_shader [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_multi_draw [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_mutable_descriptor_type [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_nested_command_buffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_non_seamless_cube_map [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pci_bus_info [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_physical_device_drm [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_creation_cache_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_creation_feedback [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_library_group_handles [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_robustness [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_post_depth_coverage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_primitive_topology_list_restart [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_primitives_generated_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_private_data [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_provoking_vertex [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_queue_family_foreign [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_robustness2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_sample_locations [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_sampler_filter_minmax [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_scalar_block_layout [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_separate_stencil_usage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_atomic_float [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_atomic_float2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_demote_to_helper_invocation [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_image_atomic_int64 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_module_identifier [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_object [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_replicated_composites [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_stencil_export [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_subgroup_ballot [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_subgroup_vote [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_uniform_buffer_unsized_array [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_viewport_index_layer [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_subgroup_size_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_texel_buffer_alignment [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_tooling_info [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_transform_feedback [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_vertex_attribute_divisor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_vertex_input_dynamic_state [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_ycbcr_2plane_444_formats [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_ycbcr_image_arrays [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_zero_initialize_device_memory [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_decorate_string [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_hlsl_functionality1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_user_type [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_INTEL_shader_integer_functions2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_16bit_storage [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_8bit_storage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_acceleration_structure [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_bind_memory2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_buffer_device_address [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_calibrated_timestamps [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_compute_shader_derivatives [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_copy_commands2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_create_renderpass2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_dedicated_allocation [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_deferred_host_operations [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_depth_clamp_zero_one [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_depth_stencil_resolve [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_descriptor_update_template [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_draw_indirect_count [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_driver_properties [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_dynamic_rendering [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_dynamic_rendering_local_read [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_format_feature_flags2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_fragment_shader_barycentric [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_fragment_shading_rate [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_memory_requirements2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_global_priority [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_image_format_list [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_imageless_framebuffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_incremental_present [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_index_type_uint8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_line_rasterization [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_load_store_op_none [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance1 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance10 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance3 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance4 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance5 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance6 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance7 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance9 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_map_memory2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_multiview [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_performance_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_binary [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_executable_properties [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_library [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_id [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_id2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_wait [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_wait2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_push_descriptor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_ray_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_ray_tracing_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_ray_tracing_pipeline [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_ray_tracing_position_fetch [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_relaxed_block_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_robustness2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_sampler_mirror_clamp_to_edge [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_sampler_ycbcr_conversion [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_separate_depth_stencil_layouts [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_atomic_int64 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_clock [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_draw_parameters [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_expect_assume [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float16_int8 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float_controls [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float_controls2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_integer_dot_product [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_maximal_reconvergence [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_non_semantic_info [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_quad_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_relaxed_extended_instruction [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_extended_types [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_rotate [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_uniform_control_flow [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_terminate_invocation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_untyped_pointers [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_spirv_1_4 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_storage_buffer_storage_class [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain_mutable_format [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_synchronization2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_timeline_semaphore [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_uniform_buffer_standard_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_variable_pointers [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_vertex_attribute_divisor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_av1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_h264 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_h265 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_queue [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_vp9 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_h264 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_h265 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_intra_refresh [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_quantization_map [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_queue [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_maintenance2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_queue [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_vulkan_memory_model [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_workgroup_memory_explicit_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_zero_initialize_workgroup_memory [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_MESA_image_alignment_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_NV_compute_shader_derivatives [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_VALVE_mutable_descriptor_type [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_VALVE_video_encode_rgb_conversion [enabled=0, external=0]
+[vulkan] Loaded device function vkDestroyDevice
+[vulkan] Loaded device function vkGetDeviceQueue
+[vulkan] Loaded device function vkQueueSubmit
+[vulkan] Loaded device function vkQueueWaitIdle
+[vulkan] Loaded device function vkDeviceWaitIdle
+[vulkan] Loaded device function vkAllocateMemory
+[vulkan] Loaded device function vkFreeMemory
+[vulkan] Loaded device function vkMapMemory
+[vulkan] Loaded device function vkUnmapMemory
+[vulkan] Loaded device function vkFlushMappedMemoryRanges
+[vulkan] Loaded device function vkInvalidateMappedMemoryRanges
+[vulkan] Loaded device function vkGetDeviceMemoryCommitment
+[vulkan] Loaded device function vkBindBufferMemory
+[vulkan] Loaded device function vkBindImageMemory
+[vulkan] Loaded device function vkGetBufferMemoryRequirements
+[vulkan] Loaded device function vkGetImageMemoryRequirements
+[vulkan] Loaded device function vkGetImageSparseMemoryRequirements
+[vulkan] Loaded device function vkQueueBindSparse
+[vulkan] Loaded device function vkCreateFence
+[vulkan] Loaded device function vkDestroyFence
+[vulkan] Loaded device function vkResetFences
+[vulkan] Loaded device function vkGetFenceStatus
+[vulkan] Loaded device function vkWaitForFences
+[vulkan] Loaded device function vkCreateSemaphore
+[vulkan] Loaded device function vkDestroySemaphore
+[vulkan] Loaded device function vkCreateEvent
+[vulkan] Loaded device function vkDestroyEvent
+[vulkan] Loaded device function vkGetEventStatus
+[vulkan] Loaded device function vkSetEvent
+[vulkan] Loaded device function vkResetEvent
+[vulkan] Loaded device function vkCreateQueryPool
+[vulkan] Loaded device function vkDestroyQueryPool
+[vulkan] Loaded device function vkGetQueryPoolResults
+[vulkan] Loaded device function vkCreateBuffer
+[vulkan] Loaded device function vkDestroyBuffer
+[vulkan] Loaded device function vkCreateBufferView
+[vulkan] Loaded device function vkDestroyBufferView
+[vulkan] Loaded device function vkCreateImage
+[vulkan] Loaded device function vkDestroyImage
+[vulkan] Loaded device function vkGetImageSubresourceLayout
+[vulkan] Loaded device function vkCreateImageView
+[vulkan] Loaded device function vkDestroyImageView
+[vulkan] Loaded device function vkCreateShaderModule
+[vulkan] Loaded device function vkDestroyShaderModule
+[vulkan] Loaded device function vkCreatePipelineCache
+[vulkan] Loaded device function vkDestroyPipelineCache
+[vulkan] Loaded device function vkGetPipelineCacheData
+[vulkan] Loaded device function vkMergePipelineCaches
+[vulkan] Loaded device function vkCreateGraphicsPipelines
+[vulkan] Loaded device function vkCreateComputePipelines
+[vulkan] Loaded device function vkDestroyPipeline
+[vulkan] Loaded device function vkCreatePipelineLayout
+[vulkan] Loaded device function vkDestroyPipelineLayout
+[vulkan] Loaded device function vkCreateSampler
+[vulkan] Loaded device function vkDestroySampler
+[vulkan] Loaded device function vkCreateDescriptorSetLayout
+[vulkan] Loaded device function vkDestroyDescriptorSetLayout
+[vulkan] Loaded device function vkCreateDescriptorPool
+[vulkan] Loaded device function vkDestroyDescriptorPool
+[vulkan] Loaded device function vkResetDescriptorPool
+[vulkan] Loaded device function vkAllocateDescriptorSets
+[vulkan] Loaded device function vkFreeDescriptorSets
+[vulkan] Loaded device function vkUpdateDescriptorSets
+[vulkan] Loaded device function vkCreateFramebuffer
+[vulkan] Loaded device function vkDestroyFramebuffer
+[vulkan] Loaded device function vkCreateRenderPass
+[vulkan] Loaded device function vkDestroyRenderPass
+[vulkan] Loaded device function vkGetRenderAreaGranularity
+[vulkan] Loaded device function vkCreateCommandPool
+[vulkan] Loaded device function vkDestroyCommandPool
+[vulkan] Loaded device function vkResetCommandPool
+[vulkan] Loaded device function vkAllocateCommandBuffers
+[vulkan] Loaded device function vkFreeCommandBuffers
+[vulkan] Loaded device function vkBeginCommandBuffer
+[vulkan] Loaded device function vkEndCommandBuffer
+[vulkan] Loaded device function vkResetCommandBuffer
+[vulkan] Loaded device function vkCmdBindPipeline
+[vulkan] Loaded device function vkCmdSetViewport
+[vulkan] Loaded device function vkCmdSetScissor
+[vulkan] Loaded device function vkCmdSetLineWidth
+[vulkan] Loaded device function vkCmdSetDepthBias
+[vulkan] Loaded device function vkCmdSetBlendConstants
+[vulkan] Loaded device function vkCmdSetDepthBounds
+[vulkan] Loaded device function vkCmdSetStencilCompareMask
+[vulkan] Loaded device function vkCmdSetStencilWriteMask
+[vulkan] Loaded device function vkCmdSetStencilReference
+[vulkan] Loaded device function vkCmdBindDescriptorSets
+[vulkan] Loaded device function vkCmdBindIndexBuffer
+[vulkan] Loaded device function vkCmdBindVertexBuffers
+[vulkan] Loaded device function vkCmdDraw
+[vulkan] Loaded device function vkCmdDrawIndexed
+[vulkan] Loaded device function vkCmdDrawIndirect
+[vulkan] Loaded device function vkCmdDrawIndexedIndirect
+[vulkan] Loaded device function vkCmdDispatch
+[vulkan] Loaded device function vkCmdDispatchIndirect
+[vulkan] Loaded device function vkCmdCopyBuffer
+[vulkan] Loaded device function vkCmdCopyImage
+[vulkan] Loaded device function vkCmdBlitImage
+[vulkan] Loaded device function vkCmdCopyBufferToImage
+[vulkan] Loaded device function vkCmdCopyImageToBuffer
+[vulkan] Loaded device function vkCmdUpdateBuffer
+[vulkan] Loaded device function vkCmdFillBuffer
+[vulkan] Loaded device function vkCmdClearColorImage
+[vulkan] Loaded device function vkCmdClearDepthStencilImage
+[vulkan] Loaded device function vkCmdClearAttachments
+[vulkan] Loaded device function vkCmdResolveImage
+[vulkan] Loaded device function vkCmdSetEvent
+[vulkan] Loaded device function vkCmdResetEvent
+[vulkan] Loaded device function vkCmdWaitEvents
+[vulkan] Loaded device function vkCmdPipelineBarrier
+[vulkan] Loaded device function vkCmdBeginQuery
+[vulkan] Loaded device function vkCmdEndQuery
+[vulkan] Loaded device function vkCmdResetQueryPool
+[vulkan] Loaded device function vkCmdWriteTimestamp
+[vulkan] Loaded device function vkCmdCopyQueryPoolResults
+[vulkan] Loaded device function vkCmdPushConstants
+[vulkan] Loaded device function vkCmdBeginRenderPass
+[vulkan] Loaded device function vkCmdNextSubpass
+[vulkan] Loaded device function vkCmdEndRenderPass
+[vulkan] Loaded device function vkCmdExecuteCommands
+[vulkan] Loaded device function vkGetImageMemoryRequirements2KHR
+[vulkan] Loaded device function vkGetBufferMemoryRequirements2KHR
+[vulkan] Loaded device function vkGetImageSparseMemoryRequirements2KHR
+[vulkan] Loaded device function vkCreateDescriptorUpdateTemplateKHR
+[vulkan] Loaded device function vkDestroyDescriptorUpdateTemplateKHR
+[vulkan] Loaded device function vkUpdateDescriptorSetWithTemplateKHR
+[vulkan] Loaded device function vkCmdBeginRenderPass2KHR
+[vulkan] Loaded device function vkCmdEndRenderPass2KHR
+[vulkan] Loaded device function vkCmdNextSubpass2KHR
+[vulkan] Loaded device function vkCreateRenderPass2KHR
+[vulkan] Loaded device function vkCmdSetVertexInputEXT
+[vulkan] Loaded device function vkCmdSetFragmentShadingRateKHR
+[vulkan] Failed to load device function vkGetFramebufferTilePropertiesQCOM
+[vulkan] Loaded instance function vkGetFramebufferTilePropertiesQCOM
+[vulkan] Failed to load device function vkDebugMarkerSetObjectTagEXT
+[vulkan] Loaded instance function vkDebugMarkerSetObjectTagEXT
+[vulkan] Failed to load device function vkDebugMarkerSetObjectNameEXT
+[vulkan] Loaded instance function vkDebugMarkerSetObjectNameEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerBeginEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerBeginEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerEndEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerEndEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerInsertEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerInsertEXT
+Vulkan API version 1.1.0 (1.4.335 supported by driver, 1.1.0 requested)
+Vulkan vendor=[ATI] id=[1002]
+Vulkan renderer=[AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)] id=[1506]
+Vulkan device type 1
+Vulkan driverversion=[26.0.8 (0x06800008)] uint=[109051912]
+Vulkan driverLibraryString=[radv (3), Mesa 26.0.8-1ubuntu0.3]
+Vulkan PSO: Cache data successfully loaded [size=3464,path=/tmp/DefaultCompany/Proto andada/vulkan_pso_cache.bin]
+Initialize mono
+Mono path[0] = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/Managed'
+Mono path[1] = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
+Mono config path = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56086
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 0.002468 seconds.
+Native extension for LinuxStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.155 seconds
+Domain Reload Profiling: 1928ms
+	BeginReloadAssembly (142ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (99ms)
+	LoadAllAssembliesAndSetupDomain (505ms)
+		LoadAssemblies (141ms)
+		AnalyzeDomain (383ms)
+			TypeCache.Refresh (382ms)
+				TypeCache.ScanAssembly (358ms)
+	FinalizeReload (1158ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (152ms)
+			ProcessInitializeOnLoadAttributes (148ms)
+			ProcessInitializeOnLoadMethodAttributes (693ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4673335684671-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.499 seconds
+Domain Reload Profiling: 3323ms
+	BeginReloadAssembly (350ms)
+		DisableScriptedObjects (16ms)
+		CreateAndSetChildDomain (88ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (107ms)
+	LoadAllAssembliesAndSetupDomain (1322ms)
+		LoadAssemblies (683ms)
+		AnalyzeDomain (608ms)
+			TypeCache.Refresh (461ms)
+				TypeCache.ScanAssembly (429ms)
+			BuildScriptInfoCaches (136ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1500ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (138ms)
+			ProcessInitializeOnLoadAttributes (524ms)
+			ProcessInitializeOnLoadMethodAttributes (454ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+AutoLocale: current locale expects 'C' but got 'en_US.UTF-8'Launched and connected shader compiler UnityShaderCompiler after 0.04 seconds
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7765 unused Assets / (7.3 MB). Loaded Objects now: 8848.
+Memory consumption went from 220.2 MB to 212.9 MB.
+Total: 40.654541 ms (FindLiveObjects: 1.823394 ms CreateObjectMapping: 3.705507 ms MarkObjects: 21.542494 ms  DeleteObjects: 13.580190 ms)
+
+Curl error 3: URL rejected: Error
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:40:06.883038Z
+  Time since last request: 4468.19511470100042 seconds.
+  importAddress: GUID: 00000000000000001000000000000000 - Path: Assets - Importer: PreviewImporter
+Importing 'GUID: 00000000000000001000000000000000 - Path: Assets - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 00000000000000001000000000000000' -> (Import Result ID: '3aa02e5fcf64c7505b6d074e63811f0f') in 0.105 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=923ecb25fcaecb4cb3c936046707f967 DependenciesID=983b8953d5ce8a7aaf78e1ef9832f984 StaticDependenciesID=1b9e5a313c60f6b85df4db3605c5c793 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:40:10.032639Z
+  Time since last request: 3.024041045 seconds.
+  importAddress: GUID: f74f8e43c4351af89b06e20b603f2cab - Path: Assets/BattleScene Scripts/BarraDeVida.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f74f8e43c4351af89b06e20b603f2cab - Path: Assets/BattleScene Scripts/BarraDeVida.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f74f8e43c4351af89b06e20b603f2cab' -> (Import Result ID: '6c38970e2967c2ef436e5bcb4ea63db6') in 0.078 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b9fd4bcaa81bc7d2a459beb1066b45c0 DependenciesID=95a8ffe068bb3fca5c254b7ef2c0b27d StaticDependenciesID=8226593594651d8c1a986efbb820d10f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:40:10.461254Z
+  Time since last request: 0.33663543 seconds.
+  importAddress: GUID: 4a46657c585d1b943a481893ee0c9b6c - Path: Assets/WorldScene Scripts - Importer: PreviewImporter
+Importing 'GUID: 4a46657c585d1b943a481893ee0c9b6c - Path: Assets/WorldScene Scripts - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4a46657c585d1b943a481893ee0c9b6c' -> (Import Result ID: 'e2cd0674217c32a5d92ac1d64efd9732') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a846b31966b462a4ecf7d738548de38f DependenciesID=eeb73ca4a2b5b90b89b54897e743a71e StaticDependenciesID=814ef47dfc8d71b68b67a3094c0201dd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:40:12.924608Z
+  Time since last request: 2.447112372 seconds.
+  importAddress: GUID: 3f9215ea0144899419cfbc0957140d3f - Path: Assets/Settings/DefaultVolumeProfile.asset - Importer: PreviewImporter
+Importing 'GUID: 3f9215ea0144899419cfbc0957140d3f - Path: Assets/Settings/DefaultVolumeProfile.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3f9215ea0144899419cfbc0957140d3f' -> (Import Result ID: '5f213f918f33901ef4b7781a73e16891') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b32306543e69700a2ab7e8a5d8e7a284 DependenciesID=dd60df8d5cfd2792e15565f99932655c StaticDependenciesID=af74b99ca6b017b54cf234584a3fd4c8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:40:12.99558Z
+  Time since last request: 0.026968703 seconds.
+  importAddress: GUID: 93b439a37f63240aca3dd4e01d978a9f - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset - Importer: PreviewImporter
+Importing 'GUID: 93b439a37f63240aca3dd4e01d978a9f - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 93b439a37f63240aca3dd4e01d978a9f' -> (Import Result ID: '102e8a2681f1bdee44921e5647a0cd97') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c17a5a6e8c9e5f62e33c6f7a5b809acd DependenciesID=35e6e42c710a28e9c663218fb4fe7f8a StaticDependenciesID=778d8b8986239589833bb7c3bcd283b6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:40:13.878063Z
+  Time since last request: 0.865486735 seconds.
+  importAddress: GUID: f58082c72092f4e418c7e2698ef8ab9d - Path: Assets/NPC/emMay.png - Importer: PreviewImporter
+Importing 'GUID: f58082c72092f4e418c7e2698ef8ab9d - Path: Assets/NPC/emMay.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f58082c72092f4e418c7e2698ef8ab9d' -> (Import Result ID: '8a091fcc8c0f0b8e9a420c6c6fdc7612') in 0.099 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ca5c803ee27310e823047ad9cdc98a1 DependenciesID=75eb2cd3b7470e5376f91e352dce0a64 StaticDependenciesID=5a66ce70baa22d24d11aff12eb70932e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.7 MB). Loaded Objects now: 8863.
+Memory consumption went from 214.0 MB to 211.3 MB.
+Total: 25.118109 ms (FindLiveObjects: 1.034912 ms CreateObjectMapping: 1.102238 ms MarkObjects: 21.647430 ms  DeleteObjects: 1.331255 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:40:30.89218Z
+  Time since last request: 16.899257807 seconds.
+  importAddress: GUID: be3ac76b961a464ca915f6eacc527f5d - Path: Assets/Triangle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: be3ac76b961a464ca915f6eacc527f5d - Path: Assets/Triangle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: be3ac76b961a464ca915f6eacc527f5d' -> (Import Result ID: '4f1c960f923c701c75721320028e8398') in 0.072 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9ba4ca2718a0f6d042f5ebf6e9955d93 DependenciesID=fd75e785d6c51ee7d07bd238318276ab StaticDependenciesID=75cb08890132daf8ff7a6063a764a7f8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:40:39.21778Z
+  Time since last request: 8.239948005 seconds.
+  importAddress: GUID: be3ac76b961a464ca915f6eacc527f5d - Path: Assets/Evil_Triangle.png - Importer: PreviewImporter
+Importing 'GUID: be3ac76b961a464ca915f6eacc527f5d - Path: Assets/Evil_Triangle.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: be3ac76b961a464ca915f6eacc527f5d' -> (Import Result ID: 'b47a9c9e9293a33a642833f2b7db5d8b') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0af9dfd5aac61bf1c6e249bf61264368 DependenciesID=ff729dc2649a82414ae81548c3641506 StaticDependenciesID=8025678c2b3f94a9b1fd0db5e3915bea 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:40:40.128464Z
+  Time since last request: 0.884058744 seconds.
+  importAddress: GUID: be3ac76b961a464ca915f6eacc527f5d - Path: Assets/Evil_Triangle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: be3ac76b961a464ca915f6eacc527f5d - Path: Assets/Evil_Triangle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: be3ac76b961a464ca915f6eacc527f5d' -> (Import Result ID: 'fb1b00237dda3980a22e59e1f0ae6213') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=009a535aa84d7ad730a6247ac13dcc26 DependenciesID=b1793f5af9757df88b5200290c0d0380 StaticDependenciesID=2b1c91c656d3965ac7965b6086424ee4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8864.
+Memory consumption went from 214.1 MB to 211.4 MB.
+Total: 19.182549 ms (FindLiveObjects: 0.955273 ms CreateObjectMapping: 1.017570 ms MarkObjects: 15.772683 ms  DeleteObjects: 1.435069 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:52:13.052407Z
+  Time since last request: 692.91056495800001 seconds.
+  importAddress: GUID: 00b554fbedf63b873a15e77959a38133 - Path: Assets/Evil_Triangle.png - Importer: PreviewImporter
+Importing 'GUID: 00b554fbedf63b873a15e77959a38133 - Path: Assets/Evil_Triangle.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 00b554fbedf63b873a15e77959a38133' -> (Import Result ID: 'f834716225b5a53d3ccb0b953f5caa76') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1bd7d4fc1bac003e9f8afbfd5ce97e22 DependenciesID=d7f750106397035259da919ba73279a1 StaticDependenciesID=4cd410733d669a5a77dd7e9b5615d77e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:52:13.937886Z
+  Time since last request: 0.857004892 seconds.
+  importAddress: GUID: 00b554fbedf63b873a15e77959a38133 - Path: Assets/Evil_Triangle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 00b554fbedf63b873a15e77959a38133 - Path: Assets/Evil_Triangle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 00b554fbedf63b873a15e77959a38133' -> (Import Result ID: '9eccd53c036809fceec4fa068d11d1e4') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=59d8a2534a19c977e2cc43301789dd1f DependenciesID=631c96455427866895be0db098028f0f StaticDependenciesID=cfea3e417b20d707920a7d47f176aed4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:58:46.832059Z
+  Time since last request: 392.87842589000002 seconds.
+  importAddress: GUID: 9f068f949ea389cf79a4c1f9440e2285 - Path: Assets/BattleScene Scripts/Teste IDS.cs - Importer: PreviewImporter
+Importing 'GUID: 9f068f949ea389cf79a4c1f9440e2285 - Path: Assets/BattleScene Scripts/Teste IDS.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9f068f949ea389cf79a4c1f9440e2285' -> (Import Result ID: '083c7d0fa9363e0ae8b7f3b075773406') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b262cb80d99d72dfa64bc91efec92ec0 DependenciesID=9eb61c4127135d2cd164ec186620cfb0 StaticDependenciesID=d72e0dc80d649fb3bbd3d45c8b7f135a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7749 unused Assets / (5.6 MB). Loaded Objects now: 8865.
+Memory consumption went from 218.8 MB to 213.2 MB.
+Total: 20.759403 ms (FindLiveObjects: 1.185553 ms CreateObjectMapping: 2.189918 ms MarkObjects: 11.966929 ms  DeleteObjects: 5.414317 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:59:06.243205Z
+  Time since last request: 19.395041395 seconds.
+  importAddress: GUID: e548fd36432e59662afd6745271e008c - Path: Assets/BattleScene Scripts/Unit.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e548fd36432e59662afd6745271e008c - Path: Assets/BattleScene Scripts/Unit.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e548fd36432e59662afd6745271e008c' -> (Import Result ID: '716b0f4bb98da1c1d25db391f91f511f') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9c9eed20ab00a9b925312c916f6e6e94 DependenciesID=b348ca4cda89404f6ed7a1d06211720c StaticDependenciesID=77cad7297c10a08641b7cb77f3ef8f17 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:59:06.537809Z
+  Time since last request: 0.262837448 seconds.
+  importAddress: GUID: e548fd36432e59662afd6745271e008c - Path: Assets/BattleScene Scripts/Unit.cs - Importer: PreviewImporter
+Importing 'GUID: e548fd36432e59662afd6745271e008c - Path: Assets/BattleScene Scripts/Unit.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e548fd36432e59662afd6745271e008c' -> (Import Result ID: 'ab85ab17e14dcc5e5bac994bd5b02099') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b2ddb346773a9e1fdaaac57353d695f6 DependenciesID=2325d71e2314fea26e785a6a6c09dcb0 StaticDependenciesID=04971fa724056650f9a7447a5da7a2ea 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.326 seconds
+Domain Reload Profiling: 3087ms
+	BeginReloadAssembly (376ms)
+		DisableScriptedObjects (25ms)
+		CreateAndSetChildDomain (137ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (91ms)
+	LoadAllAssembliesAndSetupDomain (1247ms)
+		LoadAssemblies (733ms)
+		AnalyzeDomain (392ms)
+			TypeCache.Refresh (22ms)
+			BuildScriptInfoCaches (359ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1327ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (168ms)
+			ProcessInitializeOnLoadAttributes (480ms)
+			ProcessInitializeOnLoadMethodAttributes (216ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (37ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7764 unused Assets / (7.2 MB). Loaded Objects now: 8868.
+Memory consumption went from 221.8 MB to 214.7 MB.
+Total: 18.550709 ms (FindLiveObjects: 1.244613 ms CreateObjectMapping: 1.765165 ms MarkObjects: 10.618722 ms  DeleteObjects: 4.919774 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T15:59:23.158277Z
+  Time since last request: 16.591656837 seconds.
+  importAddress: GUID: e548fd36432e59662afd6745271e008c - Path: Assets/BattleScene Scripts/Unit.cs - Importer: PreviewImporter
+Importing 'GUID: e548fd36432e59662afd6745271e008c - Path: Assets/BattleScene Scripts/Unit.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e548fd36432e59662afd6745271e008c' -> (Import Result ID: '235d781635bd32485fecd7136820ac19') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b2ddb346773a9e1fdaaac57353d695f6 DependenciesID=6ad6ff32fcb24eaa79c56af54907c1c7 StaticDependenciesID=04971fa724056650f9a7447a5da7a2ea 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.250 seconds
+Domain Reload Profiling: 2532ms
+	BeginReloadAssembly (299ms)
+		DisableScriptedObjects (24ms)
+		CreateAndSetChildDomain (99ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (875ms)
+		LoadAssemblies (444ms)
+		AnalyzeDomain (337ms)
+			TypeCache.Refresh (15ms)
+			BuildScriptInfoCaches (309ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1252ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (143ms)
+			ProcessInitializeOnLoadAttributes (489ms)
+			ProcessInitializeOnLoadMethodAttributes (205ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (41ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7764 unused Assets / (6.1 MB). Loaded Objects now: 8871.
+Memory consumption went from 222.0 MB to 215.8 MB.
+Total: 22.038390 ms (FindLiveObjects: 1.239504 ms CreateObjectMapping: 1.811342 ms MarkObjects: 13.511472 ms  DeleteObjects: 5.472996 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:06:50.994667Z
+  Time since last request: 447.82569973400001 seconds.
+  importAddress: GUID: e548fd36432e59662afd6745271e008c - Path: Assets/BattleScene Scripts/Unit.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e548fd36432e59662afd6745271e008c - Path: Assets/BattleScene Scripts/Unit.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e548fd36432e59662afd6745271e008c' -> (Import Result ID: 'c7bfcc8cf4ec6b91b1d55c12500c0b0b') in 0.089 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bdf781ec9d88a43d5c589910ac94c1e6 DependenciesID=5cc5f6dad271073af9f5363bfc8da166 StaticDependenciesID=0b77867c3d88459dbdb6518ec716fb28 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.7 MB). Loaded Objects now: 8871.
+Memory consumption went from 217.6 MB to 214.9 MB.
+Total: 13.839795 ms (FindLiveObjects: 0.761361 ms CreateObjectMapping: 0.858352 ms MarkObjects: 11.072981 ms  DeleteObjects: 1.144957 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:06:59.017247Z
+  Time since last request: 7.906513651 seconds.
+  importAddress: GUID: 71290cd39e8a4c98191a51722c4d060a - Path: Assets/Enemy Battle prefabs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 71290cd39e8a4c98191a51722c4d060a - Path: Assets/Enemy Battle prefabs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 71290cd39e8a4c98191a51722c4d060a' -> (Import Result ID: '5d58565143cd54c2a293e19d1efbef23') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=746b677a5ddf3d231500f36bf362f7f3 DependenciesID=f157b9cce2f12138ebb7149fd00af5f9 StaticDependenciesID=69e7da2914bb672b0ac064d1f8313c0c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:07:06.119824Z
+  Time since last request: 7.084848389 seconds.
+  importAddress: GUID: 549f09912d4c22b719023a4f45d0c36a - Path: Assets/Enemy Battle prefabs/Enemy.prefab - Importer: PreviewImporter
+Importing 'GUID: 549f09912d4c22b719023a4f45d0c36a - Path: Assets/Enemy Battle prefabs/Enemy.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 549f09912d4c22b719023a4f45d0c36a' -> (Import Result ID: 'eab9e07efcaff04de06409f479e14c7a') in 0.714 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a21c07ef2aed85ad78ed692922daad17 DependenciesID=c7e086b01586c46d56c3c7eef7dcab59 StaticDependenciesID=9d90356edd39c975ff4337bd51b17231 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:07:07.090285Z
+  Time since last request: 0.238591016 seconds.
+  importAddress: GUID: 549f09912d4c22b719023a4f45d0c36a - Path: Assets/Enemy Battle prefabs/Enemy.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 549f09912d4c22b719023a4f45d0c36a - Path: Assets/Enemy Battle prefabs/Enemy.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 549f09912d4c22b719023a4f45d0c36a' -> (Import Result ID: '7d79df42886f654c206e281266a1c2d5') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec40a59d0ffb1371902ac514469adc57 DependenciesID=ed11d5d5063f9883b3fcfc149a273852 StaticDependenciesID=eab00370fccbcd74ec22b44423e6e177 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8970.
+Memory consumption went from 219.2 MB to 216.5 MB.
+Total: 17.093218 ms (FindLiveObjects: 0.789153 ms CreateObjectMapping: 0.986362 ms MarkObjects: 14.050759 ms  DeleteObjects: 1.264901 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:08:15.897701Z
+  Time since last request: 68.768812193 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: '6ba4a2ac71e6bfb400a98ee006f0a6b8') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=756d17975bce11ae7956a0fe4b05b4d8 DependenciesID=94ec865305a744dd68fb1de1d7fc0cf8 StaticDependenciesID=73101ff82fe0cd316becfd8a114047f7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:08:16.812917Z
+  Time since last request: 0.889987501 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: 'b4dea2a0884d0952657f0d979b93ba27') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=31495b44f6fd13affc58a078fafc2b94 DependenciesID=7b1ce30719c1e145a6e6a245779a2b28 StaticDependenciesID=c860dd01d48c0376c0839aaca546d592 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:09:46.6508Z
+  Time since last request: 89.820288714 seconds.
+  importAddress: GUID: 6f6d418f8bde52e4fbd24403ef59b7e4 - Path: Assets/Scenes/BattleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6f6d418f8bde52e4fbd24403ef59b7e4 - Path: Assets/Scenes/BattleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6f6d418f8bde52e4fbd24403ef59b7e4' -> (Import Result ID: '132ad31836a4324976391ae56bc9800e') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=46bf45da1ec140572d31462936ecce5c DependenciesID=c396d6f58719353a11e1c660a8064968 StaticDependenciesID=4925c7de79ff832a3e9cb359fdbfdf85 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8970.
+Memory consumption went from 219.3 MB to 216.6 MB.
+Total: 16.973435 ms (FindLiveObjects: 0.954351 ms CreateObjectMapping: 1.145459 ms MarkObjects: 13.328250 ms  DeleteObjects: 1.543241 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:09:52.095773Z
+  Time since last request: 5.42791364 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: 'd1738cfc0d3bbfbd05228ab81865591d') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=756d17975bce11ae7956a0fe4b05b4d8 DependenciesID=5f02332b23459ba61f2f357ba7ce13e7 StaticDependenciesID=386f06247ab1c7c3c268f1abd5c6235b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:09:52.933366Z
+  Time since last request: 0.799912545 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: 'db6c8dd2b6928ff8c389eb5b09771c7a') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ff8983b92796b134d8214745b1781b7c DependenciesID=d3c44a6627b23ea86817939ad9fb7b19 StaticDependenciesID=293c21821e7ac3d7d99e8bc2e09e232f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8970.
+Memory consumption went from 219.4 MB to 216.7 MB.
+Total: 17.106072 ms (FindLiveObjects: 0.734341 ms CreateObjectMapping: 0.970151 ms MarkObjects: 14.441128 ms  DeleteObjects: 0.958509 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:10:06.083966Z
+  Time since last request: 13.132610131 seconds.
+  importAddress: GUID: a6316c88a572e649391d81b6b8a793c3 - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist Variant.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a6316c88a572e649391d81b6b8a793c3 - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist Variant.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a6316c88a572e649391d81b6b8a793c3' -> (Import Result ID: '98c9331736588f7ffb0d6e234ddb0240') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7f0cf249f3884a46c1b59ab9f584a9db DependenciesID=ad2ae6385abb3f3f511b0ea4f05bb3f4 StaticDependenciesID=d39992f628d2e1b5f986ac70c9795c7e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:10:11.096415Z
+  Time since last request: 4.991452432 seconds.
+  importAddress: GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: PreviewImporter
+Importing 'GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ea9206ab8893d66f0ac222a946c6d6ff' -> (Import Result ID: 'afb1803cddf32cb5f6e6dedc7be1a2ee') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f7bb0af9b448761449e3d675ed6ec8a DependenciesID=9c819a8bc5a2e19b6e1c223fea9f3f22 StaticDependenciesID=a9e79df88bc47edd2458f5ffb8a37bd5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:10:12.083906Z
+  Time since last request: 0.967460533 seconds.
+  importAddress: GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ea9206ab8893d66f0ac222a946c6d6ff' -> (Import Result ID: 'c65f758b5aacad77e497d91b1ab77a54') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6351d5d62c216fdc934d891e1e6b7c56 DependenciesID=56d4e3aa058d5697fe758060c6609c5c StaticDependenciesID=de8675dcc273c51878604d38e872e2bc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:10:32.434502Z
+  Time since last request: 20.332497728 seconds.
+  importAddress: GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: PreviewImporter
+Importing 'GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ea9206ab8893d66f0ac222a946c6d6ff' -> (Import Result ID: 'ebb42a90a2fd4b33e6d952828a435576') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f7bb0af9b448761449e3d675ed6ec8a DependenciesID=627d929c7c40b333d5c3b69be705f9ba StaticDependenciesID=12a2bf3215b0e4d8b8ed0ff14072b1ff 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:10:33.418074Z
+  Time since last request: 0.955241854 seconds.
+  importAddress: GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ea9206ab8893d66f0ac222a946c6d6ff' -> (Import Result ID: 'f976e9a65970b0c133227c5c8336198c') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=33b0046383c3513cabc241a53263312e DependenciesID=84ddbeb192c53faea0d66f9ae79909e7 StaticDependenciesID=7e90e919690240d0e3cde3c5f4c566ad 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8970.
+Memory consumption went from 219.5 MB to 216.8 MB.
+Total: 18.642591 ms (FindLiveObjects: 0.870776 ms CreateObjectMapping: 0.993154 ms MarkObjects: 15.479426 ms  DeleteObjects: 1.296851 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:14:05.669099Z
+  Time since last request: 212.235378075 seconds.
+  importAddress: GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ea9206ab8893d66f0ac222a946c6d6ff' -> (Import Result ID: '77e6a4573a030cf29e044a7d12bac926') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=203de8b138319763b61e1a7da55e56aa DependenciesID=1e6d52f9392363c33c96e841ec10a3d8 StaticDependenciesID=b74426ed40c67a30df1ba75928162ca7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:18:42.951611Z
+  Time since last request: 277.26419313100001 seconds.
+  importAddress: GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: PreviewImporter
+Importing 'GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ea9206ab8893d66f0ac222a946c6d6ff' -> (Import Result ID: '7889cb44b29da15070998f176a0d0497') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f7bb0af9b448761449e3d675ed6ec8a DependenciesID=e181a55f90e2c39073de9fd59d3840cd StaticDependenciesID=ef668cdf62be86071c7f4ec7a9035706 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:18:43.944027Z
+  Time since last request: 0.969835927 seconds.
+  importAddress: GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ea9206ab8893d66f0ac222a946c6d6ff - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist 1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ea9206ab8893d66f0ac222a946c6d6ff' -> (Import Result ID: '015a364626ad42f7116c5d1f5f246068') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bd07c7885f6310fbe087a0fcb6e48ac0 DependenciesID=1b0dd41231f3cf160891d3dddcf7febe StaticDependenciesID=7ac2d91d845f040f412cf9af9ba68752 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:20:21.095962Z
+  Time since last request: 97.131834407 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: '464dc24e736684f77d4bc9021afe5088') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84e53fba46c98c7db0fc0805b92f398f DependenciesID=ab2ccf289002d2afc3d1b08286e4ef65 StaticDependenciesID=42596e952da2393c97f66a5ae872e641 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:20:22.077406Z
+  Time since last request: 0.952013728 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: '582ff43235b28482bff82b311f82d252') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b6235840e5612eb596443e54503ed61b DependenciesID=0bbb03bcf87765136f0b2f9430eebfd3 StaticDependenciesID=711c1d0111b5715729e33976afdccf0e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8970.
+Memory consumption went from 219.6 MB to 216.9 MB.
+Total: 18.003027 ms (FindLiveObjects: 0.747396 ms CreateObjectMapping: 0.921720 ms MarkObjects: 14.865631 ms  DeleteObjects: 1.466107 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:21:54.686237Z
+  Time since last request: 92.589269609 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: 'c589a7832b52c579f7df141be5c7b704') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84e53fba46c98c7db0fc0805b92f398f DependenciesID=e4476a66c35e778c3866f8c62d2f8925 StaticDependenciesID=e17deeefdaffa09a383bc902af8c5ae9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:21:55.678949Z
+  Time since last request: 0.964200849 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: 'd6889392cb4b9abd132e48502046f861') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=069ddf0379ddba7a288dc4988745e20c DependenciesID=114c2051eba3352a8a3aec1b33e69f91 StaticDependenciesID=de28c574fff8c76021f97589a1807cc9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8970.
+Memory consumption went from 219.6 MB to 217.0 MB.
+Total: 14.763139 ms (FindLiveObjects: 0.647850 ms CreateObjectMapping: 0.761922 ms MarkObjects: 12.469928 ms  DeleteObjects: 0.881576 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:22:49.908497Z
+  Time since last request: 54.209495618 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: 'f3efdae9ae3ccc5fedfafa8303e8c439') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84e53fba46c98c7db0fc0805b92f398f DependenciesID=6704f1008c256892d94ae6e22ed1c5f7 StaticDependenciesID=6a5009b4f0ffdaefcbb2605ee207f031 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:22:50.754613Z
+  Time since last request: 0.81015192 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: 'f68eebcc070eabcc74f8b961a0a80fa1') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ea74aca8550d847c541bc1de97e5d811 DependenciesID=f621fe585c00611b8b192bdc4cca05fe StaticDependenciesID=9da07b041dc85fa2a1a867ab1ed355fb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:24:25.083862Z
+  Time since last request: 94.311583644 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: '28e5c3dc402b4fbac4f7eba74693e4e9') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84e53fba46c98c7db0fc0805b92f398f DependenciesID=394d970c55f84f8c397ba14ac09af026 StaticDependenciesID=6a5009b4f0ffdaefcbb2605ee207f031 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:24:25.998904Z
+  Time since last request: 0.892344271 seconds.
+  importAddress: GUID: e9c8fc3de85f9d940a37261c6b14ec77 - Path: Assets/sprite-prota.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e9c8fc3de85f9d940a37261c6b14ec77 - Path: Assets/sprite-prota.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e9c8fc3de85f9d940a37261c6b14ec77' -> (Import Result ID: '5d9c168dba0bfc8e968dd31e5a984bc6') in 0.082 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=61424b597703d62e22a29f3203d6729d DependenciesID=6ae26e6c75bff544aa9b78f8505d02f4 StaticDependenciesID=c487a332d02877472985b8480647cc2c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:24:46.390251Z
+  Time since last request: 20.295127648 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: '7089f9164f12b6fa5efa1d61dd162037') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84e53fba46c98c7db0fc0805b92f398f DependenciesID=c21feabb7ee77068aa80bc369d270332 StaticDependenciesID=6a5009b4f0ffdaefcbb2605ee207f031 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:24:47.323696Z
+  Time since last request: 0.907444599 seconds.
+  importAddress: GUID: e9c8fc3de85f9d940a37261c6b14ec77 - Path: Assets/sprite-prota.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e9c8fc3de85f9d940a37261c6b14ec77 - Path: Assets/sprite-prota.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e9c8fc3de85f9d940a37261c6b14ec77' -> (Import Result ID: '5b456d23a7a5f2c251ad69b47affa85b') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=406ca4cf1328318d55732d77aafce522 DependenciesID=e440a1b99fdd10222cb0d221902041da StaticDependenciesID=104f8bb673b6474e94cb31f609a0c64f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:26:42.755165Z
+  Time since last request: 115.413982815 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: 'f8177e737e26e777f1165ac7eb0308ac') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84e53fba46c98c7db0fc0805b92f398f DependenciesID=918c4e7e3a9e2a0e4895a1b8453035de StaticDependenciesID=30eac7f2958d17b6de350c315e0851dd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:26:43.74949Z
+  Time since last request: 0.971097142 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: 'a18a6cba9da720dd7a74d812557904f8') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2448f706fa777331b9f3d843587c1f85 DependenciesID=421ce5a1e5dcddb287f94f7724829160 StaticDependenciesID=ace6f7afdd98bef67763d02a7a2bd427 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8970.
+Memory consumption went from 219.8 MB to 217.1 MB.
+Total: 24.143159 ms (FindLiveObjects: 1.216942 ms CreateObjectMapping: 1.447562 ms MarkObjects: 20.356951 ms  DeleteObjects: 1.119339 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8970.
+Memory consumption went from 219.8 MB to 217.1 MB.
+Total: 16.753194 ms (FindLiveObjects: 0.952799 ms CreateObjectMapping: 1.188098 ms MarkObjects: 13.691588 ms  DeleteObjects: 0.918394 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8970.
+Memory consumption went from 219.9 MB to 217.2 MB.
+Total: 16.378835 ms (FindLiveObjects: 0.907013 ms CreateObjectMapping: 0.972335 ms MarkObjects: 13.559793 ms  DeleteObjects: 0.937089 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:28:47.817473Z
+  Time since last request: 124.046543554 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: 'e0cd6f17bc73f6fb156a9adb4d5dad4a') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84e53fba46c98c7db0fc0805b92f398f DependenciesID=753e446bf582bcf837a7b265a7d2c616 StaticDependenciesID=5bd6f59ad0a56162be685d35f03ae8a4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:28:48.650264Z
+  Time since last request: 0.807853539 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: '828320d0692538c79790c23ab364486b') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1a31f8faa3bee53ee5deab3c4673f444 DependenciesID=5a5cd758a242a77b2dd7f158d0705511 StaticDependenciesID=d3db971ad9a04697898dd194e578a54a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:29:25.758389Z
+  Time since last request: 37.090197844 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: '5ca6059fcc5bae00fb02b0b111efd088') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3199b4d2db8d0f400d9bd88f8efc6bfc DependenciesID=33feeacaa59570f86d4010bb1cc6604d StaticDependenciesID=8557537c0ed9c805e931782ffb0cd1ad 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:29:26.680178Z
+  Time since last request: 0.894128381 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: '0db0eabf338004530f810b0286d15d1c') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=560c8d396eab07ca82065dcbd43705b2 DependenciesID=9ab2236afcef3f3c1b3406ae8aa2cc10 StaticDependenciesID=13d3292144d2263be76ec61279e15113 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:29:29.479665Z
+  Time since last request: 2.779885361 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: '6c3bbe6a809c1f61c681b02ded138720') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=441301713275c130df99d8204cc7d68c DependenciesID=a77e1eb3deb2ada570a73d116b2e150e StaticDependenciesID=c0b764d9b6eae82ae8c7da53d78d397f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8970.
+Memory consumption went from 219.9 MB to 217.3 MB.
+Total: 19.377603 ms (FindLiveObjects: 1.052705 ms CreateObjectMapping: 1.055530 ms MarkObjects: 15.723902 ms  DeleteObjects: 1.543692 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8970.
+Memory consumption went from 220.0 MB to 217.3 MB.
+Total: 16.318373 ms (FindLiveObjects: 0.734571 ms CreateObjectMapping: 0.774917 ms MarkObjects: 13.904806 ms  DeleteObjects: 0.902244 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:45:07.895448Z
+  Time since last request: 938.40136640599997 seconds.
+  importAddress: GUID: 599d6c98a75e95e1d831743f1d530433 - Path: Assets/Enemy Battle prefabs/Player.prefab - Importer: PreviewImporter
+Importing 'GUID: 599d6c98a75e95e1d831743f1d530433 - Path: Assets/Enemy Battle prefabs/Player.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 599d6c98a75e95e1d831743f1d530433' -> (Import Result ID: 'dd35ae144531ac49126eadd94de2c7f7') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e8015a8e4291ac65673bd94d997dc371 DependenciesID=816ac2b7f173445987dccb6d6bf56e98 StaticDependenciesID=66a039d9e530e90d6cb84e682eb75aca 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:45:08.81223Z
+  Time since last request: 0.898836239 seconds.
+  importAddress: GUID: 599d6c98a75e95e1d831743f1d530433 - Path: Assets/Enemy Battle prefabs/Player.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 599d6c98a75e95e1d831743f1d530433 - Path: Assets/Enemy Battle prefabs/Player.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 599d6c98a75e95e1d831743f1d530433' -> (Import Result ID: 'a5036e84b495c828812d179d8bce9ea9') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e196eddc521fe223696eab5959c65943 DependenciesID=12a0dac114ac653bdbf5c1f92f8135f4 StaticDependenciesID=0b3936e95785e5b2fbdf3ae0bc3c0f00 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7750 unused Assets / (6.2 MB). Loaded Objects now: 8971.
+Memory consumption went from 224.6 MB to 218.4 MB.
+Total: 32.488978 ms (FindLiveObjects: 1.956412 ms CreateObjectMapping: 2.848147 ms MarkObjects: 21.999006 ms  DeleteObjects: 5.683119 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:47:38.837139Z
+  Time since last request: 149.99837036400001 seconds.
+  importAddress: GUID: 171287149afe7c9e2b25a74ecb743350 - Path: Assets/BattleScene Scripts/BattleSystem.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 171287149afe7c9e2b25a74ecb743350 - Path: Assets/BattleScene Scripts/BattleSystem.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 171287149afe7c9e2b25a74ecb743350' -> (Import Result ID: '0c9cded9b617c24b88ea2b85db94a89e') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5965a0c0ea05da8b4f3ea51fb8392112 DependenciesID=aa6fda3a5ce742e6121921a11c30c3cd StaticDependenciesID=532fc6743b94e27af5d9c485462c85dd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:47:41.878777Z
+  Time since last request: 3.020957249 seconds.
+  importAddress: GUID: 171287149afe7c9e2b25a74ecb743350 - Path: Assets/BattleScene Scripts/BattleSystem.cs - Importer: PreviewImporter
+Importing 'GUID: 171287149afe7c9e2b25a74ecb743350 - Path: Assets/BattleScene Scripts/BattleSystem.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 171287149afe7c9e2b25a74ecb743350' -> (Import Result ID: '21b21c5f2a2719ad557ae7a769471971') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=63f0f586785121d5f4ea9502d0ed9661 DependenciesID=5c4717ef977b08f7e0aaca6d9583a1d8 StaticDependenciesID=627eecd8f44d0686b9f10da15e8b6d3f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.498 seconds
+Domain Reload Profiling: 3423ms
+	BeginReloadAssembly (488ms)
+		DisableScriptedObjects (67ms)
+		CreateAndSetChildDomain (148ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (28ms)
+	initialDomainReloadingComplete (93ms)
+	LoadAllAssembliesAndSetupDomain (1291ms)
+		LoadAssemblies (651ms)
+		AnalyzeDomain (525ms)
+			TypeCache.Refresh (26ms)
+			BuildScriptInfoCaches (481ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (1500ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (168ms)
+			ProcessInitializeOnLoadAttributes (619ms)
+			ProcessInitializeOnLoadMethodAttributes (217ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (38ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7765 unused Assets / (6.5 MB). Loaded Objects now: 8901.
+Memory consumption went from 224.1 MB to 217.5 MB.
+Total: 20.837739 ms (FindLiveObjects: 1.227452 ms CreateObjectMapping: 1.996997 ms MarkObjects: 11.527168 ms  DeleteObjects: 6.083115 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:47:57.364743Z
+  Time since last request: 15.467558272 seconds.
+  importAddress: GUID: 171287149afe7c9e2b25a74ecb743350 - Path: Assets/BattleScene Scripts/BattleSystem.cs - Importer: PreviewImporter
+Importing 'GUID: 171287149afe7c9e2b25a74ecb743350 - Path: Assets/BattleScene Scripts/BattleSystem.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 171287149afe7c9e2b25a74ecb743350' -> (Import Result ID: '042bc88cb32b641329d1310389c247f8') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=63f0f586785121d5f4ea9502d0ed9661 DependenciesID=7ff035993981aab35737d71e815a013b StaticDependenciesID=627eecd8f44d0686b9f10da15e8b6d3f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.181 seconds
+Domain Reload Profiling: 2419ms
+	BeginReloadAssembly (271ms)
+		DisableScriptedObjects (25ms)
+		CreateAndSetChildDomain (79ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (79ms)
+	LoadAllAssembliesAndSetupDomain (855ms)
+		LoadAssemblies (414ms)
+		AnalyzeDomain (341ms)
+			TypeCache.Refresh (15ms)
+			BuildScriptInfoCaches (316ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1183ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (153ms)
+			ProcessInitializeOnLoadAttributes (448ms)
+			ProcessInitializeOnLoadMethodAttributes (183ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (34ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7765 unused Assets / (7.1 MB). Loaded Objects now: 8904.
+Memory consumption went from 224.1 MB to 217.0 MB.
+Total: 20.475612 ms (FindLiveObjects: 1.333058 ms CreateObjectMapping: 1.808246 ms MarkObjects: 10.429278 ms  DeleteObjects: 6.902816 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Refreshing native plugins compatible for Editor in 2.09 ms, found 1 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7750 unused Assets / (3.0 MB). Loaded Objects now: 8904.
+Memory consumption went from 224.2 MB to 221.3 MB.
+Total: 35.565021 ms (FindLiveObjects: 2.316033 ms CreateObjectMapping: 4.097108 ms MarkObjects: 21.640167 ms  DeleteObjects: 7.509388 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.344 seconds
+Domain Reload Profiling: 2655ms
+	BeginReloadAssembly (269ms)
+		DisableScriptedObjects (24ms)
+		CreateAndSetChildDomain (91ms)
+	RebuildCommonClasses (15ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (66ms)
+	LoadAllAssembliesAndSetupDomain (942ms)
+		LoadAssemblies (461ms)
+		AnalyzeDomain (352ms)
+			TypeCache.Refresh (17ms)
+			BuildScriptInfoCaches (325ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1345ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (190ms)
+			ProcessInitializeOnLoadAttributes (483ms)
+			ProcessInitializeOnLoadMethodAttributes (198ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (36ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7765 unused Assets / (5.9 MB). Loaded Objects now: 8907.
+Memory consumption went from 224.2 MB to 218.3 MB.
+Total: 19.021358 ms (FindLiveObjects: 1.362053 ms CreateObjectMapping: 1.932548 ms MarkObjects: 10.836949 ms  DeleteObjects: 4.887514 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8907.
+Memory consumption went from 219.9 MB to 217.2 MB.
+Total: 14.745846 ms (FindLiveObjects: 0.707811 ms CreateObjectMapping: 0.943040 ms MarkObjects: 11.886219 ms  DeleteObjects: 1.206472 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:58:17.712893Z
+  Time since last request: 620.33894947600004 seconds.
+  importAddress: GUID: 599d6c98a75e95e1d831743f1d530433 - Path: Assets/Enemy Battle prefabs/Player.prefab - Importer: PreviewImporter
+Importing 'GUID: 599d6c98a75e95e1d831743f1d530433 - Path: Assets/Enemy Battle prefabs/Player.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 599d6c98a75e95e1d831743f1d530433' -> (Import Result ID: '915f4dc20c740d310b858217dbfbf7f7') in 0.048 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e8015a8e4291ac65673bd94d997dc371 DependenciesID=b9212cc5f92d36d1c7b59ae74c8edfee StaticDependenciesID=6f01eafbec264d8e3cf732c60f706a25 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:58:19.163969Z
+  Time since last request: 1.385471499 seconds.
+  importAddress: GUID: 599d6c98a75e95e1d831743f1d530433 - Path: Assets/Enemy Battle prefabs/Player.prefab - Importer: PreviewImporter
+Importing 'GUID: 599d6c98a75e95e1d831743f1d530433 - Path: Assets/Enemy Battle prefabs/Player.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 599d6c98a75e95e1d831743f1d530433' -> (Import Result ID: '251603b1628e7cf3bbbedc7f0c59f9e0') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e8015a8e4291ac65673bd94d997dc371 DependenciesID=226b8aeb6274ebec694d1384d8320d97 StaticDependenciesID=1bcd37a61ed5972ee31e25a1df11b0dd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:58:20.970295Z
+  Time since last request: 1.781230567 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: '665d83b7534a3e69e6aaeb99ced62671') in 0.401 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84e53fba46c98c7db0fc0805b92f398f DependenciesID=ac929100cce8abd92dea53f2131e66cd StaticDependenciesID=e99039ec99824b2651def4b476cb8b43 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T16:58:23.875916Z
+  Time since last request: 2.490032042 seconds.
+  importAddress: GUID: e9c8fc3de85f9d940a37261c6b14ec77 - Path: Assets/sprite-prota.png - Importer: PreviewImporter
+Importing 'GUID: e9c8fc3de85f9d940a37261c6b14ec77 - Path: Assets/sprite-prota.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e9c8fc3de85f9d940a37261c6b14ec77' -> (Import Result ID: '15f605e121cf2774d76e8a05b5203bb2') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=05d00eff1ee5ce4bd170a4ee05803821 DependenciesID=f33302de3c7f919b42264e18d7254622 StaticDependenciesID=30466dd68391f1b8b3cb31e77977f4ce 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 9001.
+Memory consumption went from 220.6 MB to 217.9 MB.
+Total: 15.657359 ms (FindLiveObjects: 0.698994 ms CreateObjectMapping: 0.732066 ms MarkObjects: 13.280231 ms  DeleteObjects: 0.944142 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 9001.
+Memory consumption went from 220.6 MB to 217.9 MB.
+Total: 19.625195 ms (FindLiveObjects: 0.747415 ms CreateObjectMapping: 0.899309 ms MarkObjects: 16.869411 ms  DeleteObjects: 1.107477 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 9001.
+Memory consumption went from 220.7 MB to 218.0 MB.
+Total: 16.583698 ms (FindLiveObjects: 0.701530 ms CreateObjectMapping: 0.815773 ms MarkObjects: 13.611339 ms  DeleteObjects: 1.452772 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Refreshing native plugins compatible for Editor in 2.94 ms, found 1 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 9001.
+Memory consumption went from 220.7 MB to 218.0 MB.
+Total: 137.792733 ms (FindLiveObjects: 1.962363 ms CreateObjectMapping: 0.807688 ms MarkObjects: 133.703729 ms  DeleteObjects: 1.312681 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T18:44:38.766081Z
+  Time since last request: 6374.93045055000039 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: '90835de543061e6d20a81b1319a74b37') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84e53fba46c98c7db0fc0805b92f398f DependenciesID=87aeb00289c49f6b26e93a84bd5faddc StaticDependenciesID=a81fe19ccbb64a6ef664a4c3ac0448f1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T18:59:55.691062Z
+  Time since last request: 916.86915307599998 seconds.
+  importAddress: GUID: a86470a33a6bf42c4b3595704624658b - Path: Packages/com.unity.2d.sprite/Editor/ObjectMenuCreation/DefaultAssets/Textures/v2/Circle.png - Importer: PreviewImporter
+Importing 'GUID: a86470a33a6bf42c4b3595704624658b - Path: Packages/com.unity.2d.sprite/Editor/ObjectMenuCreation/DefaultAssets/Textures/v2/Circle.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a86470a33a6bf42c4b3595704624658b' -> (Import Result ID: 'ca0fddd812c9ab2602b03c7b48680099') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f00c726d12722e30a4bae585eab3fec6 DependenciesID=ab94376e4571ca019029c9db1a5ba085 StaticDependenciesID=a90fe8c45c710a8b9313501d749660a6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T18:59:55.987985Z
+  Time since last request: 0.236312423 seconds.
+  importAddress: GUID: b670ab75dde984907b8570040daa08c5 - Path: Packages/com.unity.2d.sprite/Editor/ObjectMenuCreation/DefaultAssets/Textures/v2/HexagonFlatTop.png - Importer: PreviewImporter
+Importing 'GUID: b670ab75dde984907b8570040daa08c5 - Path: Packages/com.unity.2d.sprite/Editor/ObjectMenuCreation/DefaultAssets/Textures/v2/HexagonFlatTop.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b670ab75dde984907b8570040daa08c5' -> (Import Result ID: 'a670bd7e5a491c6b087a9fb702b18273') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d9b6fa28d11028f6eb1d6ed8e6b0f6a6 DependenciesID=c264cd1a16016c59a6c0534ae9b488e5 StaticDependenciesID=f87536172b517fb95b3de07cb2ef6c66 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T18:59:56.026922Z
+  Time since last request: 0.001030023 seconds.
+  importAddress: GUID: 5aa8b770bc43046bc8d993d0d5b7f4a5 - Path: Packages/com.unity.2d.sprite/Editor/ObjectMenuCreation/DefaultAssets/Textures/v2/HexagonPointTop.png - Importer: PreviewImporter
+Importing 'GUID: 5aa8b770bc43046bc8d993d0d5b7f4a5 - Path: Packages/com.unity.2d.sprite/Editor/ObjectMenuCreation/DefaultAssets/Textures/v2/HexagonPointTop.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5aa8b770bc43046bc8d993d0d5b7f4a5' -> (Import Result ID: 'e6dcd70ad95cbd5b832034257af61f01') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d35933cb8a7ea6f69c940ed76ad8a12f DependenciesID=ffe95c0d708297c03cf63b0157429b0b StaticDependenciesID=e59a3c13fbc20f624451dc5c2d0540b9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T18:59:56.061864Z
+  Time since last request: 0.0009484 seconds.
+  importAddress: GUID: 311925a002f4447b3a28927169b83ea6 - Path: Packages/com.unity.2d.sprite/Editor/ObjectMenuCreation/DefaultAssets/Textures/v2/Square.png - Importer: PreviewImporter
+Importing 'GUID: 311925a002f4447b3a28927169b83ea6 - Path: Packages/com.unity.2d.sprite/Editor/ObjectMenuCreation/DefaultAssets/Textures/v2/Square.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 311925a002f4447b3a28927169b83ea6' -> (Import Result ID: '89ca008111e95d4ff57cae33b78b9b97') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1c1da05b7d621f739545de63286cc42c DependenciesID=750203b8afbf49bbd8ba594ac3da691b StaticDependenciesID=feace01457eff2d5aaef0c42b1244768 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T19:00:41.601032Z
+  Time since last request: 45.485040476 seconds.
+  importAddress: GUID: fcf2f4964f64c4a0fa8c994d677d8bd9 - Path: Packages/com.unity.2d.aseprite/package.json - Importer: PreviewImporter
+Importing 'GUID: fcf2f4964f64c4a0fa8c994d677d8bd9 - Path: Packages/com.unity.2d.aseprite/package.json - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: fcf2f4964f64c4a0fa8c994d677d8bd9' -> (Import Result ID: 'c12d5419b3cd73534bad4ed0f1c0a805') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07faea2d78482a3f993bfab9e3a7b7b7 DependenciesID=bd1a493d41c51c1829f90c86a5928fd5 StaticDependenciesID=6b9f8e2b5a91072cb56e6ef704cdaad9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 9005.
+Memory consumption went from 220.9 MB to 218.2 MB.
+Total: 18.642881 ms (FindLiveObjects: 1.129729 ms CreateObjectMapping: 1.006699 ms MarkObjects: 14.636202 ms  DeleteObjects: 1.867506 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7750 unused Assets / (6.8 MB). Loaded Objects now: 9005.
+Memory consumption went from 225.5 MB to 218.6 MB.
+Total: 19.507756 ms (FindLiveObjects: 1.386408 ms CreateObjectMapping: 1.939551 ms MarkObjects: 11.081176 ms  DeleteObjects: 5.097446 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7750 unused Assets / (8.5 MB). Loaded Objects now: 9005.
+Memory consumption went from 225.5 MB to 217.0 MB.
+Total: 50.056322 ms (FindLiveObjects: 1.732595 ms CreateObjectMapping: 3.298026 ms MarkObjects: 34.353499 ms  DeleteObjects: 10.669587 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.114 seconds
+Domain Reload Profiling: 3220ms
+	BeginReloadAssembly (882ms)
+		DisableScriptedObjects (164ms)
+		CreateAndSetChildDomain (327ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (129ms)
+	LoadAllAssembliesAndSetupDomain (1065ms)
+		LoadAssemblies (701ms)
+		AnalyzeDomain (402ms)
+			TypeCache.Refresh (27ms)
+			BuildScriptInfoCaches (341ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1115ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (130ms)
+			ProcessInitializeOnLoadAttributes (437ms)
+			ProcessInitializeOnLoadMethodAttributes (153ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7765 unused Assets / (5.5 MB). Loaded Objects now: 8935.
+Memory consumption went from 225.0 MB to 219.5 MB.
+Total: 15.199313 ms (FindLiveObjects: 1.049238 ms CreateObjectMapping: 1.438536 ms MarkObjects: 8.969944 ms  DeleteObjects: 3.739140 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.090 seconds
+Domain Reload Profiling: 2236ms
+	BeginReloadAssembly (263ms)
+		DisableScriptedObjects (21ms)
+		CreateAndSetChildDomain (90ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (55ms)
+	LoadAllAssembliesAndSetupDomain (800ms)
+		LoadAssemblies (398ms)
+		AnalyzeDomain (303ms)
+			TypeCache.Refresh (15ms)
+			BuildScriptInfoCaches (279ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1091ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (134ms)
+			ProcessInitializeOnLoadAttributes (427ms)
+			ProcessInitializeOnLoadMethodAttributes (147ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7765 unused Assets / (6.9 MB). Loaded Objects now: 8938.
+Memory consumption went from 225.0 MB to 218.1 MB.
+Total: 16.478030 ms (FindLiveObjects: 1.169724 ms CreateObjectMapping: 1.517072 ms MarkObjects: 8.866291 ms  DeleteObjects: 4.923201 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.086 seconds
+Domain Reload Profiling: 2274ms
+	BeginReloadAssembly (257ms)
+		DisableScriptedObjects (21ms)
+		CreateAndSetChildDomain (77ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (57ms)
+	LoadAllAssembliesAndSetupDomain (847ms)
+		LoadAssemblies (451ms)
+		AnalyzeDomain (303ms)
+			TypeCache.Refresh (15ms)
+			BuildScriptInfoCaches (278ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1087ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (137ms)
+			ProcessInitializeOnLoadAttributes (411ms)
+			ProcessInitializeOnLoadMethodAttributes (164ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (28ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7765 unused Assets / (7.0 MB). Loaded Objects now: 8941.
+Memory consumption went from 225.1 MB to 218.2 MB.
+Total: 20.922687 ms (FindLiveObjects: 1.353176 ms CreateObjectMapping: 1.766778 ms MarkObjects: 12.787912 ms  DeleteObjects: 5.012237 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.099 seconds
+Domain Reload Profiling: 2280ms
+	BeginReloadAssembly (276ms)
+		DisableScriptedObjects (21ms)
+		CreateAndSetChildDomain (87ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (57ms)
+	LoadAllAssembliesAndSetupDomain (820ms)
+		LoadAssemblies (410ms)
+		AnalyzeDomain (315ms)
+			TypeCache.Refresh (14ms)
+			BuildScriptInfoCaches (291ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1100ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (131ms)
+			ProcessInitializeOnLoadAttributes (420ms)
+			ProcessInitializeOnLoadMethodAttributes (176ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7765 unused Assets / (7.5 MB). Loaded Objects now: 8944.
+Memory consumption went from 225.3 MB to 217.8 MB.
+Total: 21.422330 ms (FindLiveObjects: 1.109361 ms CreateObjectMapping: 1.667864 ms MarkObjects: 11.964514 ms  DeleteObjects: 6.678647 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T22:05:30.597845Z
+  Time since last request: 8062.1599621839996 seconds.
+  importAddress: GUID: 8f586378b4e144a9851e7b34d9b748ee - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset - Importer: PreviewImporter
+Importing 'GUID: 8f586378b4e144a9851e7b34d9b748ee - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8f586378b4e144a9851e7b34d9b748ee' -> (Import Result ID: '5f15dcde7d9ac8c70b31270722fb969b') in 1.088 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=322e076c3eda4334bfc56c91de048b71 DependenciesID=94f28f559afb3b5fbf9e188bdaf08a67 StaticDependenciesID=3a0fa15fcb4cb4ebb260a2216cd83c11 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T22:05:31.703879Z
+  Time since last request: 0.000055353 seconds.
+  importAddress: GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset - Importer: PreviewImporter
+Importing 'GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2e498d1c8094910479dc3e1b768306a4' -> (Import Result ID: '6b8c6b84f571a68430b8e67fc0d26ed7') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b095ed5b6b353786fbe9f90c122c2119 DependenciesID=57a52f8d9411e7c33fc8e027c368b97c StaticDependenciesID=e10cf7b3a9fad7e57249bc2ae2677908 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.139 seconds
+Domain Reload Profiling: 2502ms
+	BeginReloadAssembly (288ms)
+		DisableScriptedObjects (39ms)
+		CreateAndSetChildDomain (92ms)
+	RebuildCommonClasses (16ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (59ms)
+	LoadAllAssembliesAndSetupDomain (980ms)
+		LoadAssemblies (519ms)
+		AnalyzeDomain (362ms)
+			TypeCache.Refresh (29ms)
+			BuildScriptInfoCaches (322ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1140ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (140ms)
+			ProcessInitializeOnLoadAttributes (450ms)
+			ProcessInitializeOnLoadMethodAttributes (161ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (30ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7765 unused Assets / (5.9 MB). Loaded Objects now: 9002.
+Memory consumption went from 225.9 MB to 220.0 MB.
+Total: 16.596511 ms (FindLiveObjects: 1.103630 ms CreateObjectMapping: 1.529425 ms MarkObjects: 9.007525 ms  DeleteObjects: 4.953287 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 9002.
+Memory consumption went from 221.4 MB to 218.7 MB.
+Total: 15.423582 ms (FindLiveObjects: 0.690219 ms CreateObjectMapping: 0.826473 ms MarkObjects: 12.568632 ms  DeleteObjects: 1.336374 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T22:12:25.316383Z
+  Time since last request: 413.57979129699999 seconds.
+  importAddress: GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter
+Importing 'GUID: 252ea97f76a98f63589ae47bc9f0832f - Path: Assets/Enemy Battle prefabs/tst_enemy_protagonist.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 252ea97f76a98f63589ae47bc9f0832f' -> (Import Result ID: 'dfea23047190e455201a80ce7d4d8fba') in 0.490 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=84e53fba46c98c7db0fc0805b92f398f DependenciesID=2369fcf07a5a83ce14220fc3800ab8b6 StaticDependenciesID=ed3be5dc7bfb76c34e7bc48e12ec4248 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7750 unused Assets / (6.4 MB). Loaded Objects now: 9094.
+Memory consumption went from 226.6 MB to 220.1 MB.
+Total: 20.178878 ms (FindLiveObjects: 1.185934 ms CreateObjectMapping: 1.784852 ms MarkObjects: 11.741288 ms  DeleteObjects: 5.463730 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.129 seconds
+Domain Reload Profiling: 2328ms
+	BeginReloadAssembly (277ms)
+		DisableScriptedObjects (33ms)
+		CreateAndSetChildDomain (96ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (56ms)
+	LoadAllAssembliesAndSetupDomain (839ms)
+		LoadAssemblies (408ms)
+		AnalyzeDomain (328ms)
+			TypeCache.Refresh (15ms)
+			BuildScriptInfoCaches (303ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1130ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (137ms)
+			ProcessInitializeOnLoadAttributes (423ms)
+			ProcessInitializeOnLoadMethodAttributes (157ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (31ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7765 unused Assets / (8.0 MB). Loaded Objects now: 9024.
+Memory consumption went from 226.2 MB to 218.2 MB.
+Total: 19.249554 ms (FindLiveObjects: 1.239895 ms CreateObjectMapping: 1.633139 ms MarkObjects: 9.957468 ms  DeleteObjects: 6.417029 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-07T22:15:23.763978Z
+  Time since last request: 177.94280572700001 seconds.
+  importAddress: GUID: 171287149afe7c9e2b25a74ecb743350 - Path: Assets/BattleScene Scripts/BattleSystem.cs - Importer: PreviewImporter
+Importing 'GUID: 171287149afe7c9e2b25a74ecb743350 - Path: Assets/BattleScene Scripts/BattleSystem.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 171287149afe7c9e2b25a74ecb743350' -> (Import Result ID: 'f6d0646c3a61c8dd83eaa9824011f1dc') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=63f0f586785121d5f4ea9502d0ed9661 DependenciesID=3363cc104917baebb3fe1b988d37e95d StaticDependenciesID=118b4abf2786ca786f493d1446c8daf4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.083 seconds
+Domain Reload Profiling: 2276ms
+	BeginReloadAssembly (298ms)
+		DisableScriptedObjects (27ms)
+		CreateAndSetChildDomain (100ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (59ms)
+	LoadAllAssembliesAndSetupDomain (809ms)
+		LoadAssemblies (401ms)
+		AnalyzeDomain (321ms)
+			TypeCache.Refresh (16ms)
+			BuildScriptInfoCaches (295ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1084ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (136ms)
+			ProcessInitializeOnLoadAttributes (414ms)
+			ProcessInitializeOnLoadMethodAttributes (154ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (29ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7765 unused Assets / (6.4 MB). Loaded Objects now: 9027.
+Memory consumption went from 226.2 MB to 219.8 MB.
+Total: 19.129009 ms (FindLiveObjects: 1.174563 ms CreateObjectMapping: 1.843661 ms MarkObjects: 10.084766 ms  DeleteObjects: 6.023254 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Licensing::Client] Successfully resolved entitlement details
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.085 seconds
+Domain Reload Profiling: 2282ms
+	BeginReloadAssembly (287ms)
+		DisableScriptedObjects (28ms)
+		CreateAndSetChildDomain (108ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (64ms)
+	LoadAllAssembliesAndSetupDomain (816ms)
+		LoadAssemblies (404ms)
+		AnalyzeDomain (316ms)
+			TypeCache.Refresh (14ms)
+			BuildScriptInfoCaches (292ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1086ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (133ms)
+			ProcessInitializeOnLoadAttributes (416ms)
+			ProcessInitializeOnLoadMethodAttributes (159ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (31ms)
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7765 unused Assets / (6.9 MB). Loaded Objects now: 9030.
+Memory consumption went from 226.3 MB to 219.4 MB.
+Total: 17.268186 ms (FindLiveObjects: 1.179882 ms CreateObjectMapping: 1.653677 ms MarkObjects: 9.842203 ms  DeleteObjects: 4.588716 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 9030.
+Memory consumption went from 221.9 MB to 219.3 MB.
+Total: 15.980561 ms (FindLiveObjects: 0.775788 ms CreateObjectMapping: 0.865646 ms MarkObjects: 12.959612 ms  DeleteObjects: 1.378032 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+
+SDL leaked 2 allocations
+Turn on UNITY_SDL_ALLOCATION_TRACKING for detailed information.
+Vulkan PSO: data extracted [new size=15300, old size=3464, incomplete=0]
+Vulkan PSO: Saved size[15300] path[/tmp/DefaultCompany/Proto andada/vulkan_pso_cache.bin] success=1 headerChanged=0 sizeChanged=1
+Internal: Possible leak. All render target surfaces should be removed from IdMap when destructed using RenderTargetMap::Remove(RenderSurfaceBase* rs).

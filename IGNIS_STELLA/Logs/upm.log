@@ -1,37 +1,310 @@
-[2026-11-07T01:04:08.140Z][INFO] Command-line: /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 8319 --ipc-path /tmp/Unity-Upm-8319.sock -l 2 --log-file /home/nightshade/Downloads/IGNIS_STELLA-REAL--main/IGNIS_STELLA/Logs/upm.log
-[2026-11-07T01:04:08.171Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-8319.sock).
-[2026-11-07T01:04:08.171Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-8319.
-[2026-11-07T01:04:09.768Z][INFO] project:list-packages <-- Request received
+[2026-11-07T14:50:14.359Z][INFO] Command-line: /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 13018 --ipc-path /tmp/Unity-Upm-13018.sock -l 2 --log-file /home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA/Logs/upm.log
+[2026-11-07T14:50:14.392Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-13018.sock).
+[2026-11-07T14:50:14.392Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-13018.
+[2026-11-07T14:50:15.767Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-07T01:04:09.778Z][INFO] project:list-packages <-- Request received
+[2026-11-07T14:50:15.789Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-07T01:04:10.084Z][INFO] project:list-packages --> 200 (316 ms)
-[2026-11-07T01:04:12.676Z][INFO] project:list-packages --> 200 (2898 ms)
-[2026-11-07T01:04:12.953Z][INFO] project:list-packages <-- Request received
+[2026-11-07T14:50:16.105Z][INFO] project:list-packages --> 200 (338 ms)
+[2026-11-07T14:50:18.506Z][INFO] project:list-packages --> 200 (2717 ms)
+[2026-11-07T14:50:18.734Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-07T01:04:12.966Z][INFO] config:project:get-registries <-- Request received
+[2026-11-07T14:50:18.745Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-11-07T01:04:12.981Z][INFO] config:project:get-registries --> 200 (15 ms)
-[2026-11-07T01:04:13.339Z][INFO] project:list-packages --> 200 (385 ms)
-[2026-11-07T01:04:16.405Z][INFO] project:list-packages <-- Request received
+[2026-11-07T14:50:18.756Z][INFO] config:project:get-registries --> 200 (12 ms)
+[2026-11-07T14:50:18.962Z][INFO] project:list-packages --> 200 (228 ms)
+[2026-11-07T14:50:19.029Z][INFO] project:resolve-packages <-- Request received
 params: {}
-[2026-11-07T01:04:16.437Z][INFO] project:list-packages <-- Request received
+[2026-11-07T14:50:30.658Z][WARN] Requested version [17.6.0] for package [com.unity.render-pipelines.universal] overridden by built-in package version [17.5.0].
+[2026-11-07T14:50:30.658Z][WARN] Requested version [2.0.0] for package [com.unity.splines] overridden by minimum version [2.9.0].
+[2026-11-07T14:50:30.658Z][WARN] Requested version [4.9.3] for package [com.unity.searcher] overridden by minimum version [4.9.5].
+[2026-11-07T14:50:30.658Z][WARN] Requested version [1.8.14] for package [com.unity.burst] overridden by minimum version [1.8.30].
+[2026-11-07T14:50:30.658Z][WARN] Requested version [1.0.3] for package [com.unity.settings-manager] overridden by minimum version [2.1.1].
+[2026-11-07T14:50:30.658Z][WARN] Requested version [3.2.0] for package [com.unity.test-framework.performance] overridden by minimum version [3.5.0].
+[2026-11-07T14:50:30.660Z][INFO] project:resolve-packages --> 200 (11631 ms)
+[2026-11-07T14:50:49.214Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-07T01:04:16.711Z][INFO] project:list-packages --> 200 (306 ms)
-[2026-11-07T01:04:16.800Z][INFO] project:list-packages --> 200 (363 ms)
-[2026-11-07T01:04:18.914Z][INFO] project:list-packages <-- Request received
+[2026-11-07T14:50:49.250Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-07T01:04:18.926Z][INFO] project:list-packages <-- Request received
+[2026-11-07T14:50:49.641Z][INFO] project:list-packages --> 200 (427 ms)
+[2026-11-07T14:50:49.705Z][INFO] project:list-packages --> 200 (455 ms)
+[2026-11-07T14:50:51.771Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-07T01:04:19.312Z][INFO] project:list-packages --> 200 (398 ms)
-[2026-11-07T01:04:19.315Z][INFO] project:list-packages --> 200 (388 ms)
-[2026-11-07T01:04:19.352Z][INFO] config:project:get-registries <-- Request received
+[2026-11-07T14:50:51.798Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-07T01:04:19.357Z][INFO] config:project:get-registries --> 200 (5 ms)
-[2026-11-07T01:04:23.988Z][INFO] project:list-packages <-- Request received
+[2026-11-07T14:50:52.181Z][INFO] project:list-packages --> 200 (410 ms)
+[2026-11-07T14:50:52.237Z][INFO] project:list-packages --> 200 (439 ms)
+[2026-11-07T14:50:52.619Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-11-07T01:04:24.245Z][INFO] project:list-packages --> 200 (257 ms)
-[2026-11-07T01:04:27.138Z][INFO] project:list-packages <-- Request received
+[2026-11-07T14:50:52.626Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-11-07T14:51:53.983Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-11-07T01:04:27.356Z][INFO] project:list-packages --> 200 (218 ms)
-[2026-11-07T01:05:59.449Z][INFO] Received shutdown request (SIGINT), shutting down Unity Package Manager
+[2026-11-07T14:51:54.243Z][INFO] project:list-packages --> 200 (260 ms)
+[2026-11-07T14:51:54.574Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T14:51:54.842Z][INFO] project:list-packages --> 200 (268 ms)
+[2026-11-07T14:51:59.743Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T14:52:02.798Z][INFO] project:list-packages --> 200 (3055 ms)
+[2026-11-07T15:20:53.278Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T15:20:53.591Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T15:20:53.609Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T15:20:53.612Z][INFO] project:list-packages --> 200 (334 ms)
+[2026-11-07T15:20:54.149Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T15:20:54.157Z][INFO] project:list-packages --> 200 (566 ms)
+[2026-11-07T15:20:54.159Z][INFO] project:list-packages --> 200 (550 ms)
+[2026-11-07T15:20:54.162Z][INFO] config:project:get-registries --> 200 (14 ms)
+[2026-11-07T15:24:02.355Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T15:24:02.612Z][INFO] project:list-packages --> 200 (257 ms)
+[2026-11-07T15:24:02.630Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T15:24:02.656Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T15:24:03.053Z][INFO] project:list-packages --> 200 (423 ms)
+[2026-11-07T15:24:03.110Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T15:24:03.118Z][INFO] project:list-packages --> 200 (462 ms)
+[2026-11-07T15:24:03.119Z][INFO] config:project:get-registries --> 200 (9 ms)
+[2026-11-07T15:31:30.258Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T15:31:30.581Z][INFO] project:list-packages --> 200 (322 ms)
+[2026-11-07T15:31:30.627Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T15:31:30.648Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T15:31:31.113Z][INFO] project:list-packages --> 200 (486 ms)
+[2026-11-07T15:31:31.179Z][INFO] project:list-packages --> 200 (532 ms)
+[2026-11-07T15:31:31.188Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T15:31:31.194Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-11-07T15:59:16.742Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T15:59:17.055Z][INFO] project:list-packages --> 200 (313 ms)
+[2026-11-07T15:59:17.091Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T15:59:17.111Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T15:59:17.561Z][INFO] project:list-packages --> 200 (470 ms)
+[2026-11-07T15:59:17.605Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T15:59:17.611Z][INFO] project:list-packages --> 200 (500 ms)
+[2026-11-07T15:59:17.614Z][INFO] config:project:get-registries --> 200 (9 ms)
+[2026-11-07T16:05:10.564Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:05:10.832Z][INFO] project:list-packages --> 200 (267 ms)
+[2026-11-07T16:05:10.859Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:05:10.872Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:05:11.309Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T16:05:11.315Z][INFO] project:list-packages --> 200 (456 ms)
+[2026-11-07T16:05:11.318Z][INFO] project:list-packages --> 200 (447 ms)
+[2026-11-07T16:05:11.322Z][INFO] config:project:get-registries --> 200 (13 ms)
+[2026-11-07T16:44:10.217Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:44:10.593Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:44:12.242Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:44:12.863Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:44:13.776Z][INFO] project:list-packages --> 200 (3183 ms)
+[2026-11-07T16:44:13.779Z][INFO] project:list-packages --> 200 (915 ms)
+[2026-11-07T16:44:13.780Z][INFO] project:list-packages --> 200 (3563 ms)
+[2026-11-07T16:44:13.784Z][INFO] project:list-packages --> 200 (1542 ms)
+[2026-11-07T16:47:50.077Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:47:50.418Z][INFO] project:list-packages --> 200 (341 ms)
+[2026-11-07T16:47:50.428Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:47:50.462Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:47:50.886Z][INFO] project:list-packages --> 200 (458 ms)
+[2026-11-07T16:47:50.962Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T16:47:50.969Z][INFO] project:list-packages --> 200 (507 ms)
+[2026-11-07T16:47:50.970Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-11-07T16:51:23.164Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:51:23.437Z][INFO] project:list-packages --> 200 (273 ms)
+[2026-11-07T16:51:23.461Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:51:23.492Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:51:23.826Z][INFO] project:list-packages --> 200 (365 ms)
+[2026-11-07T16:51:23.887Z][INFO] project:list-packages --> 200 (395 ms)
+[2026-11-07T16:51:23.898Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T16:51:23.902Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-07T16:57:49.204Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:57:49.470Z][INFO] project:list-packages --> 200 (266 ms)
+[2026-11-07T16:57:49.514Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:57:49.534Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T16:57:49.954Z][INFO] project:list-packages --> 200 (440 ms)
+[2026-11-07T16:57:50.004Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T16:57:50.012Z][INFO] project:list-packages --> 200 (478 ms)
+[2026-11-07T16:57:50.016Z][INFO] config:project:get-registries --> 200 (12 ms)
+[2026-11-07T18:44:00.159Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T18:44:00.835Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T18:44:03.466Z][INFO] project:list-packages --> 200 (3312 ms)
+[2026-11-07T18:44:03.468Z][INFO] project:list-packages --> 200 (2634 ms)
+[2026-11-07T18:44:04.923Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T18:44:05.160Z][INFO] project:list-packages --> 200 (237 ms)
+[2026-11-07T18:44:05.320Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T18:44:05.593Z][INFO] project:list-packages --> 200 (273 ms)
+[2026-11-07T18:44:06.718Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T18:44:06.952Z][INFO] project:list-packages --> 200 (234 ms)
+[2026-11-07T18:44:07.512Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T18:44:07.760Z][INFO] project:list-packages --> 200 (249 ms)
+[2026-11-07T20:34:36.706Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T20:34:37.017Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T20:34:37.035Z][INFO] project:list-packages --> 200 (332 ms)
+[2026-11-07T20:34:37.036Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T20:34:37.477Z][INFO] project:list-packages --> 200 (460 ms)
+[2026-11-07T20:34:37.480Z][INFO] project:list-packages --> 200 (444 ms)
+[2026-11-07T20:34:37.529Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T20:34:37.533Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-07T20:43:58.834Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T20:43:59.049Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T20:44:03.843Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T20:44:04.444Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T20:44:09.038Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T20:44:09.536Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T20:44:11.339Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T20:44:40.824Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:44:52.306Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:44:52.320Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:44:52.322Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:44:52.346Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:44:52.348Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:44:52.350Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:44:52.352Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:44:52.363Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:44:52.404Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:45:13.534Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:45:24.064Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:45:36.412Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:45:58.299Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:46:10.897Z][ERROR] Error: Cannot connect to 'packages.unity.com' (error code: ECONNRESET). Check your internet connection and verify that your environment firewall policies allow connection to this host name. If your system is behind a proxy, verify your proxy environment variables (HTTP_PROXY and HTTPS_PROXY) are properly set.
+[2026-11-07T20:46:22.126Z][INFO] project:list-packages --> 200 (143077 ms)
+[2026-11-07T20:46:22.128Z][INFO] project:list-packages --> 200 (133090 ms)
+[2026-11-07T20:46:22.130Z][INFO] project:list-packages --> 200 (132594 ms)
+[2026-11-07T20:46:22.132Z][INFO] project:list-packages --> 200 (138288 ms)
+[2026-11-07T20:46:22.133Z][INFO] project:list-packages --> 200 (143324 ms)
+[2026-11-07T20:46:22.135Z][INFO] project:list-packages --> 200 (137692 ms)
+[2026-11-07T20:46:22.136Z][INFO] project:list-packages --> 200 (130797 ms)
+[2026-11-07T20:48:08.194Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T20:48:08.459Z][INFO] project:list-packages --> 200 (265 ms)
+[2026-11-07T20:48:08.460Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T20:48:08.471Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T20:48:08.866Z][INFO] project:list-packages --> 200 (406 ms)
+[2026-11-07T20:48:08.868Z][INFO] project:list-packages --> 200 (397 ms)
+[2026-11-07T20:48:08.878Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T20:48:08.883Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-11-07T21:40:08.757Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T21:40:12.138Z][INFO] project:list-packages --> 200 (3382 ms)
+[2026-11-07T21:58:48.211Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T21:58:48.476Z][INFO] project:list-packages --> 200 (265 ms)
+[2026-11-07T21:58:48.478Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T21:58:48.505Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T21:58:48.871Z][INFO] project:list-packages --> 200 (393 ms)
+[2026-11-07T21:58:48.939Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T21:58:48.947Z][INFO] project:list-packages --> 200 (442 ms)
+[2026-11-07T21:58:48.948Z][INFO] config:project:get-registries --> 200 (10 ms)
+[2026-11-07T21:59:05.912Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T21:59:06.118Z][INFO] project:list-packages --> 200 (206 ms)
+[2026-11-07T21:59:06.157Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T21:59:06.167Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T21:59:06.574Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T21:59:06.579Z][INFO] project:list-packages --> 200 (422 ms)
+[2026-11-07T21:59:06.583Z][INFO] project:list-packages --> 200 (416 ms)
+[2026-11-07T21:59:06.584Z][INFO] config:project:get-registries --> 200 (11 ms)
+[2026-11-07T22:11:19.359Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T22:11:19.568Z][INFO] project:list-packages --> 200 (208 ms)
+[2026-11-07T22:11:19.613Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T22:11:19.638Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T22:11:19.996Z][INFO] project:list-packages --> 200 (383 ms)
+[2026-11-07T22:11:20.053Z][INFO] project:list-packages --> 200 (416 ms)
+[2026-11-07T22:11:20.054Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T22:11:20.057Z][INFO] config:project:get-registries --> 200 (4 ms)
+[2026-11-07T22:15:00.375Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T22:15:00.596Z][INFO] project:list-packages --> 200 (221 ms)
+[2026-11-07T22:15:00.620Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T22:15:00.640Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T22:15:00.973Z][INFO] project:list-packages --> 200 (354 ms)
+[2026-11-07T22:15:01.026Z][INFO] project:list-packages --> 200 (385 ms)
+[2026-11-07T22:15:01.038Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T22:15:01.043Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-11-07T22:18:11.419Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T22:18:11.641Z][INFO] project:list-packages --> 200 (221 ms)
+[2026-11-07T22:18:11.681Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T22:18:11.692Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T22:18:12.052Z][INFO] project:list-packages --> 200 (371 ms)
+[2026-11-07T22:18:12.090Z][INFO] project:list-packages --> 200 (397 ms)
+[2026-11-07T22:18:12.090Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T22:18:12.096Z][INFO] config:project:get-registries --> 200 (6 ms)
+[2026-11-07T22:20:43.616Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T22:20:43.852Z][INFO] project:list-packages --> 200 (235 ms)
+[2026-11-07T22:20:43.861Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T22:20:43.883Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T22:20:44.229Z][INFO] project:list-packages --> 200 (368 ms)
+[2026-11-07T22:20:44.281Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T22:20:44.286Z][INFO] project:list-packages --> 200 (403 ms)
+[2026-11-07T22:20:44.289Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-11-07T22:28:25.936Z][INFO] Received shutdown request (SIGINT), shutting down Unity Package Manager

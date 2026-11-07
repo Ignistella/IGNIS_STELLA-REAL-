@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Proto andada (2).slnx"
+    "dotnet.defaultSolution": "IGNIS_STELLA.slnx"
 }

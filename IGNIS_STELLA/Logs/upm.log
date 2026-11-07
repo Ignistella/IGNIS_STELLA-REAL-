@@ -1,0 +1,37 @@
+[2026-11-07T01:04:08.140Z][INFO] Command-line: /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 8319 --ipc-path /tmp/Unity-Upm-8319.sock -l 2 --log-file /home/nightshade/Downloads/IGNIS_STELLA-REAL--main/IGNIS_STELLA/Logs/upm.log
+[2026-11-07T01:04:08.171Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-8319.sock).
+[2026-11-07T01:04:08.171Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-8319.
+[2026-11-07T01:04:09.768Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T01:04:09.778Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T01:04:10.084Z][INFO] project:list-packages --> 200 (316 ms)
+[2026-11-07T01:04:12.676Z][INFO] project:list-packages --> 200 (2898 ms)
+[2026-11-07T01:04:12.953Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T01:04:12.966Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T01:04:12.981Z][INFO] config:project:get-registries --> 200 (15 ms)
+[2026-11-07T01:04:13.339Z][INFO] project:list-packages --> 200 (385 ms)
+[2026-11-07T01:04:16.405Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T01:04:16.437Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T01:04:16.711Z][INFO] project:list-packages --> 200 (306 ms)
+[2026-11-07T01:04:16.800Z][INFO] project:list-packages --> 200 (363 ms)
+[2026-11-07T01:04:18.914Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T01:04:18.926Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T01:04:19.312Z][INFO] project:list-packages --> 200 (398 ms)
+[2026-11-07T01:04:19.315Z][INFO] project:list-packages --> 200 (388 ms)
+[2026-11-07T01:04:19.352Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-11-07T01:04:19.357Z][INFO] config:project:get-registries --> 200 (5 ms)
+[2026-11-07T01:04:23.988Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T01:04:24.245Z][INFO] project:list-packages --> 200 (257 ms)
+[2026-11-07T01:04:27.138Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-11-07T01:04:27.356Z][INFO] project:list-packages --> 200 (218 ms)
+[2026-11-07T01:05:59.449Z][INFO] Received shutdown request (SIGINT), shutting down Unity Package Manager

@@ -16,7 +16,9 @@ public class BattleSystem : MonoBehaviour
     Unit enemyUnit;
 
     public TextMeshProUGUI dialogueText;
-    public TextMeshProUGUI enemyName; // campo pra botar o menu do nome do boss
+
+    public BattleHUD playerHUD;
+    public BattleHUD enemyHUD;
 
     public BattleState state;
 
@@ -34,9 +36,10 @@ public class BattleSystem : MonoBehaviour
         GameObject enemyGO = Instantiate(enemyPrefab, enemyBattleStation);
         enemyUnit = enemyGO.GetComponent<Unit>();
         
-
-        enemyName.text = enemyUnit.unitname; // para setar o nome do boss
         dialogueText.text = enemyUnit.unitname + "Challenges you! ";
+
+        playerHUD.SetHUD(playerUnit);
+        enemyHUD.SetHUD(enemyUnit);
     }
 
 

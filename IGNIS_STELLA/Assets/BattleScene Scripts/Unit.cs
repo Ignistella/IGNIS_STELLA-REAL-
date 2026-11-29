@@ -13,5 +13,14 @@ public class Unit : MonoBehaviour
     public int maxMP;
     public int currentMP;
 
+    public bool TakeDamage(int dmg)
+    {
+        currentHP -= dmg;
+        
+        if(currentHP < 0)
+            return true;
+        else
+            return false;
+    }
 
 }

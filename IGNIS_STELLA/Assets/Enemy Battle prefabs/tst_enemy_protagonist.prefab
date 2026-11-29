@@ -50,6 +50,8 @@ MonoBehaviour:
   damage: 5000
   maxHP: 110000
   currentHP: 110000
+  maxMP: 0
+  currentMP: 0
 --- !u!1 &6565895013499135766
 GameObject:
   m_ObjectHideFlags: 0

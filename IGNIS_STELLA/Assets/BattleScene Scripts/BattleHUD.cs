@@ -15,19 +15,29 @@ public class BattleHUD : MonoBehaviour
     {
         nameText.text = unit.unitname;
         levelText.text = "Lvl " + unit.unitlevel;
-        hpSlider.maxValue = unit.maxHP;
-        hpSlider.value = unit.currentHP;
-        mpSlider.maxValue = unit.maxMP;
-        mpSlider.value = unit.currentMP;
+
+        if (hpSlider != null)
+        {
+            hpSlider.maxValue = unit.maxHP;
+            hpSlider.value = unit.currentHP;
+        }
+
+        if (mpSlider != null)
+        {
+            mpSlider.maxValue = unit.maxMP;
+            mpSlider.value = unit.currentMP;
+        }
     }
 
     public void SetHP(int hp)
     {
-        hpSlider.value = hp;
+        if (hpSlider != null)
+            hpSlider.value = hp;
     }
 
     public void SetMP(int mp)
     {
-        mpSlider.value = mp;
+        if (mpSlider != null)
+            mpSlider.value = mp;
     }
 }

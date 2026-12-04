@@ -8,17 +8,27 @@ public class BattleHUD : MonoBehaviour
 
     public TextMeshProUGUI nameText;
     public TextMeshProUGUI levelText;
+    public TextMeshProUGUI LifeBarText;
     public Slider hpSlider;
     public Slider mpSlider;
+
+    private int maxHP;
 
     public void SetHUD(Unit unit)
     {
         nameText.text = unit.unitname;
         levelText.text = "Lvl " + unit.unitlevel;
 
+        maxHP = unit.maxHP;
+
+        if (LifeBarText != null)
+        {
+            LifeBarText.text = unit.currentHP + "/" + maxHP;
+        }
+
         if (hpSlider != null)
         {
-            hpSlider.maxValue = unit.maxHP;
+            hpSlider.maxValue = maxHP;
             hpSlider.value = unit.currentHP;
         }
 
@@ -33,7 +43,11 @@ public class BattleHUD : MonoBehaviour
     {
         if (hpSlider != null)
             hpSlider.value = hp;
+
+        if (LifeBarText != null)
+            LifeBarText.text = hp + "/" + maxHP;
     }
+
 
     public void SetMP(int mp)
     {

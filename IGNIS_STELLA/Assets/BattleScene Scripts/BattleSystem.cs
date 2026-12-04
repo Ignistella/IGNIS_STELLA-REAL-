@@ -2,6 +2,7 @@ using UnityEngine;
 using TMPro;
 using System.Collections;
 using System;
+using JetBrains.Annotations;
 
 public enum BattleState { START, PLAYERTURN, ENEMYTURN, WON, LOST }
 
@@ -18,11 +19,11 @@ public class BattleSystem : MonoBehaviour
     Unit enemyUnit;
 
     public TextMeshProUGUI dialogueText;
-
     public BattleHUD playerHUD;
     public BattleHUD enemyHUD;
 
     public BattleState state;
+    Coroutine playerTurnTimer;
 
     void Start()
     {
@@ -45,8 +46,7 @@ public class BattleSystem : MonoBehaviour
 
         yield return new WaitForSeconds(2f);
 
-        state = BattleState.PLAYERTURN;
-        PlayerTurn();
+        yield return PlayerTurn();
 
     }
 
@@ -66,8 +66,7 @@ public class BattleSystem : MonoBehaviour
 
         } else
         {
-            state = BattleState.ENEMYTURN;
-            StartCoroutine(EnemyTurn());
+            yield return EnemyTurn();
         }
     }
 
@@ -80,6 +79,8 @@ public class BattleSystem : MonoBehaviour
         bool isDead = playerUnit.TakeDamage(enemyUnit.damage);
 
         playerHUD.SetHP(playerUnit.currentHP);
+        dialogueText.text = playerUnit.unitname + " takes " + enemyUnit.damage + " damage! ";
+        
 
         yield return new WaitForSeconds(1f);
 
@@ -89,8 +90,7 @@ public class BattleSystem : MonoBehaviour
             EndBattle();
         }else
         {
-            state = BattleState.PLAYERTURN;
-            PlayerTurn();
+            yield return PlayerTurn();
         }
     }
 
@@ -107,10 +107,58 @@ public class BattleSystem : MonoBehaviour
     }
 
 // TURNO DO PLAYER AQUI 
-    void PlayerTurn()
+    IEnumerator PlayerTurn()
     {
-        dialogueText.text = "Choose an action: ";
+        if (playerUnit.currentHP > playerUnit.maxHP)
+        {
+            playerUnit.currentHP -= 20;
+            playerHUD.SetHP(playerUnit.currentHP);
+            dialogueText.text = "the life excess slowly fades away.";
+            yield return new WaitForSeconds(2f);
+        }
 
+        dialogueText.text = "Choose an action: ";
+        state = BattleState.PLAYERTURN;
+        playerTurnTimer = StartCoroutine(PlayerTurnTimer());
+    }
+
+    IEnumerator PlayerTurnTimer()
+    {
+        for (int seconds = 10; seconds > 0; seconds--)
+        {
+            dialogueText.text = "Choose an action: " + seconds;
+            yield return new WaitForSeconds(1f);
+        }
+
+        playerTurnTimer = null;
+        if (state != BattleState.PLAYERTURN)
+            yield break;
+
+        state = BattleState.ENEMYTURN;
+        dialogueText.text = "Time is up!";
+        yield return EnemyTurn();
+    }
+
+    void EndPlayerTurn()
+    {
+        state = BattleState.ENEMYTURN;
+        if (playerTurnTimer != null)
+        {
+            StopCoroutine(playerTurnTimer);
+            playerTurnTimer = null;
+        }
+    }
+
+    IEnumerator PlayerHeal()
+    {
+        playerUnit.Heal(20);
+
+        playerHUD.SetHP(playerUnit.currentHP);
+        dialogueText.text = "you feel healthier! ";
+
+        yield return new WaitForSeconds(2f);
+
+        yield return EnemyTurn();
     }
 //COMANDO DO BOTAO DE ATAQUE
     public void OnAttackButton()
@@ -118,7 +166,20 @@ public class BattleSystem : MonoBehaviour
         if (state != BattleState.PLAYERTURN)
             return;
 
+        EndPlayerTurn();
         StartCoroutine(PlayerAttack());
 
     }
+
+        public void OnHealButton()
+    {
+        if (state != BattleState.PLAYERTURN)
+            return;
+
+        EndPlayerTurn();
+        StartCoroutine(PlayerHeal());
+
+    }
+
+    
 }

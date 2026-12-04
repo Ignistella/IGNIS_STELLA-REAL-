@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 
 public class Unit : MonoBehaviour
@@ -21,6 +22,12 @@ public class Unit : MonoBehaviour
             return true;
         else
             return false;
+
+    }
+
+    public void Heal(int amount)
+    {
+        currentHP += amount;
     }
 
 }

@@ -44,10 +44,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e548fd36432e59662afd6745271e008c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Unit
-  unitname: Name in here
-  unitlevel: 99
+  unitname: You
+  unitlevel: 60
   damage: 100
-  maxHP: 100
-  currentHP: 100
-  maxMP: 100
-  currentMP: 68
+  maxHP: 350
+  currentHP: 350
+  maxMP: 200
+  currentMP: 200

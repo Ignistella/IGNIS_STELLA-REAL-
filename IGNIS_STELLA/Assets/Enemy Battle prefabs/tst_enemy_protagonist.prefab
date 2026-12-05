@@ -47,9 +47,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Unit
   unitname: 'Yaldabaoth '
   unitlevel: 999
-  damage: 1
-  maxHP: 110000
-  currentHP: 11000
+  damage: 200
+  maxHP: 99999
+  currentHP: 99999
   maxMP: 0
   currentMP: 0
 --- !u!1 &8390955916108180826

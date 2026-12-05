@@ -3,6 +3,7 @@ using TMPro;
 using System.Collections;
 using System;
 using JetBrains.Annotations;
+using UnityEngine.SceneManagement;
 
 public enum BattleState { START, PLAYERTURN, ENEMYTURN, WON, LOST }
 
@@ -24,6 +25,8 @@ public class BattleSystem : MonoBehaviour
 
     public BattleState state;
     Coroutine playerTurnTimer;
+    int nextAttackDamageReductionPercent;
+    int dodgeChancePercent;
 
     void Start()
     {
@@ -52,21 +55,28 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator PlayerAttack()
     {
-        bool isDead = enemyUnit.TakeDamage(playerUnit.damage);
+        int playerdamage = UnityEngine.Random.Range(100, 201);
+        bool isDead = enemyUnit.TakeDamage(playerdamage);
 
         enemyHUD.SetHP(enemyUnit.currentHP);
-        dialogueText.text = enemyUnit.unitname + " takes " + playerUnit.damage + " damage! ";
+        dialogueText.text = enemyUnit.unitname + " takes " + playerdamage + " damage! ";
+
+        if (playerUnit.currentMP + 10 > playerUnit.maxMP)
+        {
+            playerUnit.currentMP = playerUnit.maxMP;
+        }else
+        {
+            playerUnit.currentMP += 10;
+        }
+        playerHUD.SetMP(playerUnit.currentMP);
 
         yield return new WaitForSeconds(2f);
 
         if(isDead)
         {
             state = BattleState.WON;
-            EndBattle(); 
+            yield return StartCoroutine(EndBattle());
 
-        } else
-        {
-            yield return EnemyTurn();
         }
     }
 
@@ -75,11 +85,29 @@ public class BattleSystem : MonoBehaviour
         dialogueText.text = enemyUnit.unitname + "attacks!";
 
         yield return new WaitForSeconds(1f);
+        int enemyDamage = UnityEngine.Random.Range(200, 600);
+        bool dodged = UnityEngine.Random.Range(0, 100) < dodgeChancePercent;
+        int damageTaken = 0;
+        bool isDead = false;
 
-        bool isDead = playerUnit.TakeDamage(enemyUnit.damage);
+        if (dodged)
+        {
+            playerUnit.Heal(100);
+            playerUnit.currentMP = Mathf.Min(playerUnit.currentMP + 100, playerUnit.maxMP);
+            dialogueText.text = playerUnit.unitname + " dodged the attack";
+        }
+        else
+        {
+            damageTaken = Mathf.RoundToInt(enemyDamage * (1f - nextAttackDamageReductionPercent / 100f));
+            isDead = playerUnit.TakeDamage(damageTaken);
+            dialogueText.text = playerUnit.unitname + " takes " + damageTaken + " damage! ";
+        }
+
+        dodgeChancePercent = 0;
+        nextAttackDamageReductionPercent = 0;
 
         playerHUD.SetHP(playerUnit.currentHP);
-        dialogueText.text = playerUnit.unitname + " takes " + enemyUnit.damage + " damage! ";
+        playerHUD.SetMP(playerUnit.currentMP);
         
 
         yield return new WaitForSeconds(1f);
@@ -87,7 +115,7 @@ public class BattleSystem : MonoBehaviour
         if(isDead)
         {
             state = BattleState.LOST;
-            EndBattle();
+            yield return StartCoroutine(EndBattle());
         }else
         {
             yield return PlayerTurn();
@@ -95,7 +123,7 @@ public class BattleSystem : MonoBehaviour
     }
 
 
-    void EndBattle()
+    IEnumerator EndBattle()
     {
         if (state == BattleState.WON)
         {
@@ -104,6 +132,8 @@ public class BattleSystem : MonoBehaviour
         {
             dialogueText.text = "how shameful that you thought you could win...";
         }
+        yield return new WaitForSeconds(2f);
+        SceneManager.LoadScene("END");
     }
 
 // TURNO DO PLAYER AQUI 
@@ -111,13 +141,19 @@ public class BattleSystem : MonoBehaviour
     {
         if (playerUnit.currentHP > playerUnit.maxHP)
         {
-            playerUnit.currentHP -= 20;
+            playerUnit.currentHP -= 50;
             playerHUD.SetHP(playerUnit.currentHP);
             dialogueText.text = "the life excess slowly fades away.";
             yield return new WaitForSeconds(2f);
         }
+        
+        if (playerUnit.currentMP > playerUnit.maxMP)
+        {
+            playerUnit.currentMP = playerUnit.maxMP;
+            playerHUD.SetMP(playerUnit.currentMP);
+        }
 
-        dialogueText.text = "Choose an action: ";
+        dialogueText.text = "ACT!!! ";
         state = BattleState.PLAYERTURN;
         playerTurnTimer = StartCoroutine(PlayerTurnTimer());
     }
@@ -151,24 +187,64 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator PlayerHeal()
     {
+        if (playerUnit.currentMP < 20)
+        {
+            dialogueText.text = "you dont have enough mana";
+        }else
+        {  
         playerUnit.Heal(20);
+        playerUnit.currentMP = Mathf.Max(playerUnit.currentMP - 20, 0);
 
         playerHUD.SetHP(playerUnit.currentHP);
+        playerHUD.SetMP(playerUnit.currentMP);
         dialogueText.text = "you feel healthier! ";
-
+        }
         yield return new WaitForSeconds(2f);
 
+    }
+
+    IEnumerator PlayerDefense()
+    {
+        nextAttackDamageReductionPercent = UnityEngine.Random.Range(20, 61);
+        dialogueText.text = playerUnit.unitname + " protects yourself by "
+            + nextAttackDamageReductionPercent + "%!";
+        playerUnit.currentMP = Mathf.Min(playerUnit.currentMP + 150, playerUnit.maxMP);
+        playerHUD.SetMP(playerUnit.currentMP);
+
+
+        yield return new WaitForSeconds(2f);
         yield return EnemyTurn();
     }
+
+    void Playerdodge()
+    {
+        dodgeChancePercent = Mathf.Min(dodgeChancePercent + 2, 100);
+        dialogueText.text = "Dodge chance for the next attack: " + dodgeChancePercent + "%";
+    }
+
+    IEnumerator playertalk()
+    {
+        dialogueText.text = "there's no talking out of this battle";
+        yield return new WaitForSeconds(2f);
+        yield return EnemyTurn();
+    }
+
 //COMANDO DO BOTAO DE ATAQUE
     public void OnAttackButton()
     {
         if (state != BattleState.PLAYERTURN)
             return;
 
-        EndPlayerTurn();
-        StartCoroutine(PlayerAttack());
 
+        StartCoroutine(PlayerAttack());
+    }
+    public void OndefenseButton()
+    {
+        if (state != BattleState.PLAYERTURN)
+            return;
+
+        EndPlayerTurn();
+        StartCoroutine(PlayerDefense());
     }
 
         public void OnHealButton()
@@ -176,9 +252,25 @@ public class BattleSystem : MonoBehaviour
         if (state != BattleState.PLAYERTURN)
             return;
 
-        EndPlayerTurn();
         StartCoroutine(PlayerHeal());
 
+    }
+
+        public void OndodgeButton()
+    {
+        if (state != BattleState.PLAYERTURN)
+            return;
+
+        Playerdodge();
+    }
+
+    public void OntalkButton()
+    {
+        if (state != BattleState.PLAYERTURN)
+        return;
+
+        EndPlayerTurn();
+        StartCoroutine(playertalk());
     }
 
     

@@ -20,6 +20,7 @@ public class BattleSystem : MonoBehaviour
     Unit enemyUnit;
 
     public TextMeshProUGUI dialogueText;
+    public TextMeshProUGUI timerText;
     public BattleHUD playerHUD;
     public BattleHUD enemyHUD;
 
@@ -55,7 +56,7 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator PlayerAttack()
     {
-        int playerdamage = UnityEngine.Random.Range(100, 201);
+        int playerdamage = UnityEngine.Random.Range(100, 301);
         bool isDead = enemyUnit.TakeDamage(playerdamage);
 
         enemyHUD.SetHP(enemyUnit.currentHP);
@@ -92,7 +93,7 @@ public class BattleSystem : MonoBehaviour
 
         if (dodged)
         {
-            playerUnit.Heal(100);
+            playerUnit.Heal(40);
             playerUnit.currentMP = Mathf.Min(playerUnit.currentMP + 100, playerUnit.maxMP);
             dialogueText.text = playerUnit.unitname + " dodged the attack";
         }
@@ -140,7 +141,7 @@ public class BattleSystem : MonoBehaviour
     IEnumerator PlayerTurn()
     {
         if (playerUnit.currentHP > playerUnit.maxHP)
-        {
+        {   // DIFICULDADE DO OVERHEAL
             playerUnit.currentHP -= 50;
             playerHUD.SetHP(playerUnit.currentHP);
             dialogueText.text = "the life excess slowly fades away.";
@@ -162,7 +163,7 @@ public class BattleSystem : MonoBehaviour
     {
         for (int seconds = 10; seconds > 0; seconds--)
         {
-            dialogueText.text = "Choose an action: " + seconds;
+            timerText.text = "Time: " + seconds;
             yield return new WaitForSeconds(1f);
         }
 
@@ -218,7 +219,7 @@ public class BattleSystem : MonoBehaviour
 
     void Playerdodge()
     {
-        dodgeChancePercent = Mathf.Min(dodgeChancePercent + 2, 100);
+        dodgeChancePercent = Mathf.Min(dodgeChancePercent + 1, 100);
         dialogueText.text = "Dodge chance for the next attack: " + dodgeChancePercent + "%";
     }
 

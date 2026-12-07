@@ -4,6 +4,7 @@ using System.Collections;
 using System;
 using JetBrains.Annotations;
 using UnityEngine.SceneManagement;
+using System.Security.Cryptography.X509Certificates;
 
 public enum BattleState { START, PLAYERTURN, ENEMYTURN, WON, LOST }
 
@@ -28,6 +29,8 @@ public class BattleSystem : MonoBehaviour
     Coroutine playerTurnTimer;
     int nextAttackDamageReductionPercent;
     int dodgeChancePercent;
+    bool megattack;
+    bool JustDefended;
 
     void Start()
     {
@@ -83,29 +86,64 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator EnemyTurn()
     {
-        dialogueText.text = enemyUnit.unitname + "attacks!";
+        int Enemyattack = UnityEngine.Random.Range(1,101);
+        bool playerIsDead = false;
+        bool enemyIsDead = false;
+        if (megattack)
+        {   
+            megattack = false;
 
-        yield return new WaitForSeconds(1f);
-        int enemyDamage = UnityEngine.Random.Range(200, 600);
-        bool dodged = UnityEngine.Random.Range(0, 100) < dodgeChancePercent;
-        int damageTaken = 0;
-        bool isDead = false;
+            if (JustDefended)
+            {
+                dialogueText.text = "Yaldabaoth cast sakla's blasphemy ";
+                yield return new WaitForSeconds(2f);
 
-        if (dodged)
+                dialogueText.text = playerUnit.unitname + " PARRY IT!!!";
+                yield return new WaitForSeconds(2f);
+
+                int parrydamage = UnityEngine.Random.Range(2000, 3000);
+                enemyIsDead = enemyUnit.TakeDamage(parrydamage);
+                dialogueText.text = enemyUnit.unitname + " takes " + parrydamage + " damage from the parry!";
+                yield return new WaitForSeconds(2f);
+            }else
+            {
+                dialogueText.text = "Yaldabaoth cast sakla's blasphemy ";
+                playerIsDead = playerUnit.TakeDamage(5000);
+
+            }
+        }
+        else if (Enemyattack >= 1 && Enemyattack <= 75)
         {
-            playerUnit.Heal(40);
-            playerUnit.currentMP = Mathf.Min(playerUnit.currentMP + 100, playerUnit.maxMP);
-            dialogueText.text = playerUnit.unitname + " dodged the attack";
+            dialogueText.text = enemyUnit.unitname + "attacks!";
+
+            yield return new WaitForSeconds(1f);
+            int enemyDamage = UnityEngine.Random.Range(200, 600);
+            bool dodged = UnityEngine.Random.Range(0, 101) < dodgeChancePercent;
+            int damageTaken = 0;
+
+            if (dodged)
+            {
+                playerUnit.Heal(40);
+                playerUnit.currentMP = Mathf.Min(playerUnit.currentMP + 100, playerUnit.maxMP);
+                dialogueText.text = playerUnit.unitname + " dodged the attack";
+            }
+            else
+            {
+                damageTaken = Mathf.RoundToInt(enemyDamage * (1f - nextAttackDamageReductionPercent / 100f));
+                playerIsDead = playerUnit.TakeDamage(damageTaken);
+                dialogueText.text = playerUnit.unitname + " takes " + damageTaken + " damage! ";
+            }
         }
         else
         {
-            damageTaken = Mathf.RoundToInt(enemyDamage * (1f - nextAttackDamageReductionPercent / 100f));
-            isDead = playerUnit.TakeDamage(damageTaken);
-            dialogueText.text = playerUnit.unitname + " takes " + damageTaken + " damage! ";
+            megattack = true;
+            dialogueText.text = "Yaldabaoth prepares a special attack";
+            yield return new WaitForSeconds(2f);
         }
 
         dodgeChancePercent = 0;
         nextAttackDamageReductionPercent = 0;
+        JustDefended = false;
 
         playerHUD.SetHP(playerUnit.currentHP);
         playerHUD.SetMP(playerUnit.currentMP);
@@ -113,7 +151,12 @@ public class BattleSystem : MonoBehaviour
 
         yield return new WaitForSeconds(1f);
 
-        if(isDead)
+        if (enemyIsDead)
+        {
+            state = BattleState.WON;
+            yield return StartCoroutine(EndBattle());
+        }
+        else if (playerIsDead)
         {
             state = BattleState.LOST;
             yield return StartCoroutine(EndBattle());
@@ -141,8 +184,10 @@ public class BattleSystem : MonoBehaviour
     IEnumerator PlayerTurn()
     {
         if (playerUnit.currentHP > playerUnit.maxHP)
-        {   // DIFICULDADE DO OVERHEAL
-            playerUnit.currentHP -= 50;
+        {
+            int overheal = playerUnit.currentHP - playerUnit.maxHP;
+            int overhealLoss = Mathf.CeilToInt(overheal / 2f);
+            playerUnit.currentHP -= overhealLoss;
             playerHUD.SetHP(playerUnit.currentHP);
             dialogueText.text = "the life excess slowly fades away.";
             yield return new WaitForSeconds(2f);
@@ -206,6 +251,7 @@ public class BattleSystem : MonoBehaviour
 
     IEnumerator PlayerDefense()
     {
+        JustDefended = true;
         nextAttackDamageReductionPercent = UnityEngine.Random.Range(20, 61);
         dialogueText.text = playerUnit.unitname + " protects yourself by "
             + nextAttackDamageReductionPercent + "%!";

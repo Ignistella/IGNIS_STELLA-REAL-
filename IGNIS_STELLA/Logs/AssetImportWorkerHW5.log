@@ -1,0 +1,1288 @@
+Unity Editor version:    6000.5.10f1 (3bd4f66ad299)
+Branch:                  6000.5/staging
+Build type:              Release
+Batch mode:              YES
+System name:             Linux
+Distro version:          #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026
+Kernel version:          7.0.0-44-generic
+Architecture:            x86_64
+Window Protocol:         Wayland (XWayland)
+Available memory:        14746 MB
+Date:                    2026-12-08T03:30:50Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-nightshade" at "2026-12-08T03:30:50.095875Z"
+[SignatureVerifier] Application signature verification not supported on this platform.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              3dfdc6e7bc944f42b83855ebfe48013a
+  Correlation Id:          8c509d5361e2d08e454b05bffedddd1f
+  External correlation Id: 2061483594431619979
+  Machine Id:              lE5krqqov8WNidB1PFBt79lGQhM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-nightshade" (connect: 0.00s, validation: 0.01s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-nightshade-notifications" at "2026-12-08T03:30:50.101861Z"
+[Licensing::Module] Licensing Background thread has ended after 0.01s
+Selected window backend: (null) 
+Desktop is 1920 x 1080 @ 60 Hz
+Initialize udev device monitor.
+
+COMMAND LINE ARGUMENTS:
+Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW5
+-projectPath
+/home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA
+-logFile
+Logs/AssetImportWorkerHW5.log
+-srvPort
+38337
+-parentPid
+73404
+-analyticsCloudUserId
+4673335684671
+-analyticsCloudProjectId
+9848879b-23f1-4df1-a0d5-6819221fd348
+-analyticsLocalProjectId
+e1e18a25668db95439527c70a3374f7f
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+c2845b6551b836338f58a25e9e3e5e35ad437aaa
+-cbmMachineId
+lE5krqqov8WNidB1PFBt79lGQhM=
+-licensingIpc
+LicenseClient-nightshade
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+3
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-vulkan
+Successfully changed project path to: /home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA
+/home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [135700131884416]  Target information:
+
+Player connection [135700131884416]  * "[IP] 192.168.15.80 [Port] 0 [Flags] 2 [Guid] 4139053574 [EditorId] 4139053574 [Version] 1048832 [Id] LinuxEditor(16,192.168.15.80) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [135700131884416] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [135700131884416] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 3
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 3.94 ms, found 1 plugins.
+Initialize engine version: 6000.5.10f1 (3bd4f66ad299)
+[Subsystems] Discovering subsystems at path /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA/Assets
+Forcing GfxDevice: Vulkan
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+[vulkan] LoadVulkanLibrary libvulkan.so.1[vulkan] Loaded instance function vkGetInstanceProcAddr
+[vulkan] Loaded instance function vkGetInstanceProcAddr
+[vulkan] Loaded instance function vkCreateInstance
+[vulkan] Loaded instance function vkEnumerateInstanceExtensionProperties
+[vulkan] Loaded instance function vkEnumerateInstanceLayerProperties
+[vulkan] Loaded instance function vkEnumerateInstanceVersion
+[Vulkan init] extensions: count=26
+[Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_acquire_xlib_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_direct_mode_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_surface_counter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_headless_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_layer_settings [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group_creation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_display [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_display_properties2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_physical_device_properties2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_surface_capabilities2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_portability_enumeration [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_protected_capabilities [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_wayland_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_xcb_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_xlib_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_LUNARG_direct_driver_loading [enabled=0, external=0]
+[vulkan] Loaded instance function vkDestroyInstance
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties
+[vulkan] Loaded instance function vkEnumeratePhysicalDevices
+[Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
+[Vulkan init] Physical Device 0x6392bf1e4590 [0]: "AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)" deviceType=1 vendorID=1002 deviceID=1506
+[Vulkan init] Physical Device 0x6392bf07a620 [1]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+Vulkan detection: 2
+[Vulkan init] extensions: count=26
+[Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_acquire_xlib_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_direct_mode_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_surface_counter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_headless_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_layer_settings [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group_creation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_display [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_display_properties2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_physical_device_properties2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_surface_capabilities2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_portability_enumeration [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_protected_capabilities [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_wayland_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_xcb_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_xlib_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_LUNARG_direct_driver_loading [enabled=0, external=0]
+[vulkan] Loaded instance function vkDestroyInstance
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties
+[vulkan] Loaded instance function vkEnumeratePhysicalDevices
+[vulkan] Loaded instance function vkGetDeviceProcAddr
+[vulkan] Loaded instance function vkGetPhysicalDeviceFeatures
+[vulkan] Loaded instance function vkGetPhysicalDeviceFormatProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceImageFormatProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceQueueFamilyProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceMemoryProperties
+[vulkan] Loaded instance function vkCreateDevice
+[vulkan] Loaded instance function vkEnumerateDeviceExtensionProperties
+[vulkan] Loaded instance function vkEnumerateDeviceLayerProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceSparseImageFormatProperties
+[vulkan] Loaded instance function vkDestroySurfaceKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceSupportKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceCapabilitiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceFormatsKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfacePresentModesKHR
+[vulkan] Loaded instance function vkCreateSwapchainKHR
+[vulkan] Loaded instance function vkDestroySwapchainKHR
+[vulkan] Loaded instance function vkGetSwapchainImagesKHR
+[vulkan] Loaded instance function vkAcquireNextImageKHR
+[vulkan] Loaded instance function vkQueuePresentKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceDisplayPropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceDisplayPlanePropertiesKHR
+[vulkan] Loaded instance function vkGetDisplayPlaneSupportedDisplaysKHR
+[vulkan] Loaded instance function vkGetDisplayModePropertiesKHR
+[vulkan] Loaded instance function vkCreateDisplayModeKHR
+[vulkan] Loaded instance function vkGetDisplayPlaneCapabilitiesKHR
+[vulkan] Loaded instance function vkCreateDisplayPlaneSurfaceKHR
+[vulkan] Loaded instance function vkCreateSharedSwapchainsKHR
+[vulkan] Loaded instance function vkCreateXlibSurfaceKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceXlibPresentationSupportKHR
+[vulkan] Loaded instance function vkSetHdrMetadataEXT
+[vulkan] Loaded instance function vkGetPhysicalDeviceFeatures2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceFormatProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceImageFormatProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceQueueFamilyProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceMemoryProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSparseImageFormatProperties2KHR
+[vulkan] Loaded instance function vkGetSemaphoreFdKHR
+[vulkan] Loaded instance function vkImportSemaphoreFdKHR
+[vulkan] Loaded instance function vkGetFenceFdKHR
+[vulkan] Loaded instance function vkImportFenceFdKHR
+[vulkan] Loaded instance function vkCreateSamplerYcbcrConversionKHR
+[vulkan] Loaded instance function vkDestroySamplerYcbcrConversionKHR
+[vulkan] Loaded instance function vkBindBufferMemory2KHR
+[vulkan] Loaded instance function vkBindImageMemory2KHR
+[vulkan] Loaded instance function vkWaitForPresentKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceExternalSemaphorePropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceExternalFencePropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceFragmentShadingRatesKHR
+[vulkan] Loaded instance function vkSetDebugUtilsObjectNameEXT
+[vulkan] Loaded instance function vkSetDebugUtilsObjectTagEXT
+[vulkan] Loaded instance function vkQueueBeginDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkQueueEndDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkQueueInsertDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdBeginDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdEndDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdInsertDebugUtilsLabelEXT
+[Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
+[Vulkan init] Physical Device 0x6392bf02e9a0 [0]: "AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)" deviceType=1 vendorID=1002 deviceID=1506
+[Vulkan init] Physical Device 0x6392bf1d6b40 [1]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+[Vulkan init] Selected physical device 0x6392bf02e9a0
+[Vulkan init] Graphics queue count=1
+[Vulkan init] extensions: count=230
+[Vulkan init] extensions: name=VK_AMD_buffer_marker [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_device_coherent_memory [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_draw_indirect_count [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_gcn_shader [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_gpu_shader_half_float [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_gpu_shader_int16 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_memory_overallocation_behavior [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_mixed_attachment_samples [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_ballot [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_core_properties [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_core_properties2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_early_and_late_fragment_tests [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_explicit_vertex_parameter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_fragment_mask [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_image_load_store_lod [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_trinary_minmax [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_texture_gather_bias_lod [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_4444_formats [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_attachment_feedback_loop_dynamic_state [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_attachment_feedback_loop_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_border_color_swizzle [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_buffer_device_address [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_calibrated_timestamps [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_color_write_enable [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_conditional_rendering [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_conservative_rasterization [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_custom_border_color [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_custom_resolve [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_bias_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clamp_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clamp_zero_one [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clip_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clip_enable [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_range_unrestricted [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_descriptor_buffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_descriptor_indexing [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_address_binding_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_fault [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_generated_commands [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_memory_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_discard_rectangles [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_dynamic_rendering_unused_attachments [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state3 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_acquire_unmodified [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_dma_buf [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_host [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_fragment_shader_interlock [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_global_priority [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_global_priority_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_graphics_pipeline_library [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_hdr_metadata [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_host_query_reset [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_2d_view_of_3d [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_compression_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_drm_format_modifier [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_robustness [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_sliced_view_of_3d [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_view_min_lod [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_index_type_uint8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_inline_uniform_block [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_legacy_vertex_attributes [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_line_rasterization [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_load_store_op_none [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_map_memory_placed [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_memory_budget [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_memory_priority [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_mesh_shader [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_multi_draw [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_mutable_descriptor_type [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_nested_command_buffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_non_seamless_cube_map [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pci_bus_info [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_physical_device_drm [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_creation_cache_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_creation_feedback [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_library_group_handles [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_robustness [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_post_depth_coverage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_primitive_topology_list_restart [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_primitives_generated_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_private_data [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_provoking_vertex [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_queue_family_foreign [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_robustness2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_sample_locations [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_sampler_filter_minmax [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_scalar_block_layout [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_separate_stencil_usage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_atomic_float [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_atomic_float2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_demote_to_helper_invocation [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_image_atomic_int64 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_module_identifier [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_object [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_replicated_composites [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_stencil_export [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_subgroup_ballot [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_subgroup_vote [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_uniform_buffer_unsized_array [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_viewport_index_layer [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_subgroup_size_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_texel_buffer_alignment [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_tooling_info [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_transform_feedback [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_vertex_attribute_divisor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_vertex_input_dynamic_state [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_ycbcr_2plane_444_formats [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_ycbcr_image_arrays [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_zero_initialize_device_memory [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_decorate_string [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_hlsl_functionality1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_user_type [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_INTEL_shader_integer_functions2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_16bit_storage [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_8bit_storage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_acceleration_structure [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_bind_memory2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_buffer_device_address [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_calibrated_timestamps [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_compute_shader_derivatives [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_copy_commands2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_create_renderpass2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_dedicated_allocation [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_deferred_host_operations [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_depth_clamp_zero_one [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_depth_stencil_resolve [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_descriptor_update_template [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_draw_indirect_count [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_driver_properties [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_dynamic_rendering [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_dynamic_rendering_local_read [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_format_feature_flags2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_fragment_shader_barycentric [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_fragment_shading_rate [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_memory_requirements2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_global_priority [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_image_format_list [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_imageless_framebuffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_incremental_present [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_index_type_uint8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_line_rasterization [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_load_store_op_none [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance1 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance10 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance3 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance4 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance5 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance6 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance7 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance9 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_map_memory2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_multiview [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_performance_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_binary [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_executable_properties [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_library [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_id [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_id2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_wait [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_wait2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_push_descriptor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_ray_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_ray_tracing_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_ray_tracing_pipeline [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_ray_tracing_position_fetch [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_relaxed_block_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_robustness2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_sampler_mirror_clamp_to_edge [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_sampler_ycbcr_conversion [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_separate_depth_stencil_layouts [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_atomic_int64 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_clock [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_draw_parameters [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_expect_assume [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float16_int8 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float_controls [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float_controls2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_integer_dot_product [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_maximal_reconvergence [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_non_semantic_info [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_quad_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_relaxed_extended_instruction [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_extended_types [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_rotate [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_uniform_control_flow [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_terminate_invocation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_untyped_pointers [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_spirv_1_4 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_storage_buffer_storage_class [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain_mutable_format [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_synchronization2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_timeline_semaphore [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_uniform_buffer_standard_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_variable_pointers [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_vertex_attribute_divisor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_av1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_h264 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_h265 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_queue [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_vp9 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_h264 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_h265 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_intra_refresh [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_quantization_map [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_queue [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_maintenance2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_queue [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_vulkan_memory_model [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_workgroup_memory_explicit_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_zero_initialize_workgroup_memory [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_MESA_image_alignment_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_NV_compute_shader_derivatives [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_VALVE_mutable_descriptor_type [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_VALVE_video_encode_rgb_conversion [enabled=0, external=0]
+[vulkan] Loaded device function vkDestroyDevice
+[vulkan] Loaded device function vkGetDeviceQueue
+[vulkan] Loaded device function vkQueueSubmit
+[vulkan] Loaded device function vkQueueWaitIdle
+[vulkan] Loaded device function vkDeviceWaitIdle
+[vulkan] Loaded device function vkAllocateMemory
+[vulkan] Loaded device function vkFreeMemory
+[vulkan] Loaded device function vkMapMemory
+[vulkan] Loaded device function vkUnmapMemory
+[vulkan] Loaded device function vkFlushMappedMemoryRanges
+[vulkan] Loaded device function vkInvalidateMappedMemoryRanges
+[vulkan] Loaded device function vkGetDeviceMemoryCommitment
+[vulkan] Loaded device function vkBindBufferMemory
+[vulkan] Loaded device function vkBindImageMemory
+[vulkan] Loaded device function vkGetBufferMemoryRequirements
+[vulkan] Loaded device function vkGetImageMemoryRequirements
+[vulkan] Loaded device function vkGetImageSparseMemoryRequirements
+[vulkan] Loaded device function vkQueueBindSparse
+[vulkan] Loaded device function vkCreateFence
+[vulkan] Loaded device function vkDestroyFence
+[vulkan] Loaded device function vkResetFences
+[vulkan] Loaded device function vkGetFenceStatus
+[vulkan] Loaded device function vkWaitForFences
+[vulkan] Loaded device function vkCreateSemaphore
+[vulkan] Loaded device function vkDestroySemaphore
+[vulkan] Loaded device function vkCreateEvent
+[vulkan] Loaded device function vkDestroyEvent
+[vulkan] Loaded device function vkGetEventStatus
+[vulkan] Loaded device function vkSetEvent
+[vulkan] Loaded device function vkResetEvent
+[vulkan] Loaded device function vkCreateQueryPool
+[vulkan] Loaded device function vkDestroyQueryPool
+[vulkan] Loaded device function vkGetQueryPoolResults
+[vulkan] Loaded device function vkCreateBuffer
+[vulkan] Loaded device function vkDestroyBuffer
+[vulkan] Loaded device function vkCreateBufferView
+[vulkan] Loaded device function vkDestroyBufferView
+[vulkan] Loaded device function vkCreateImage
+[vulkan] Loaded device function vkDestroyImage
+[vulkan] Loaded device function vkGetImageSubresourceLayout
+[vulkan] Loaded device function vkCreateImageView
+[vulkan] Loaded device function vkDestroyImageView
+[vulkan] Loaded device function vkCreateShaderModule
+[vulkan] Loaded device function vkDestroyShaderModule
+[vulkan] Loaded device function vkCreatePipelineCache
+[vulkan] Loaded device function vkDestroyPipelineCache
+[vulkan] Loaded device function vkGetPipelineCacheData
+[vulkan] Loaded device function vkMergePipelineCaches
+[vulkan] Loaded device function vkCreateGraphicsPipelines
+[vulkan] Loaded device function vkCreateComputePipelines
+[vulkan] Loaded device function vkDestroyPipeline
+[vulkan] Loaded device function vkCreatePipelineLayout
+[vulkan] Loaded device function vkDestroyPipelineLayout
+[vulkan] Loaded device function vkCreateSampler
+[vulkan] Loaded device function vkDestroySampler
+[vulkan] Loaded device function vkCreateDescriptorSetLayout
+[vulkan] Loaded device function vkDestroyDescriptorSetLayout
+[vulkan] Loaded device function vkCreateDescriptorPool
+[vulkan] Loaded device function vkDestroyDescriptorPool
+[vulkan] Loaded device function vkResetDescriptorPool
+[vulkan] Loaded device function vkAllocateDescriptorSets
+[vulkan] Loaded device function vkFreeDescriptorSets
+[vulkan] Loaded device function vkUpdateDescriptorSets
+[vulkan] Loaded device function vkCreateFramebuffer
+[vulkan] Loaded device function vkDestroyFramebuffer
+[vulkan] Loaded device function vkCreateRenderPass
+[vulkan] Loaded device function vkDestroyRenderPass
+[vulkan] Loaded device function vkGetRenderAreaGranularity
+[vulkan] Loaded device function vkCreateCommandPool
+[vulkan] Loaded device function vkDestroyCommandPool
+[vulkan] Loaded device function vkResetCommandPool
+[vulkan] Loaded device function vkAllocateCommandBuffers
+[vulkan] Loaded device function vkFreeCommandBuffers
+[vulkan] Loaded device function vkBeginCommandBuffer
+[vulkan] Loaded device function vkEndCommandBuffer
+[vulkan] Loaded device function vkResetCommandBuffer
+[vulkan] Loaded device function vkCmdBindPipeline
+[vulkan] Loaded device function vkCmdSetViewport
+[vulkan] Loaded device function vkCmdSetScissor
+[vulkan] Loaded device function vkCmdSetLineWidth
+[vulkan] Loaded device function vkCmdSetDepthBias
+[vulkan] Loaded device function vkCmdSetBlendConstants
+[vulkan] Loaded device function vkCmdSetDepthBounds
+[vulkan] Loaded device function vkCmdSetStencilCompareMask
+[vulkan] Loaded device function vkCmdSetStencilWriteMask
+[vulkan] Loaded device function vkCmdSetStencilReference
+[vulkan] Loaded device function vkCmdBindDescriptorSets
+[vulkan] Loaded device function vkCmdBindIndexBuffer
+[vulkan] Loaded device function vkCmdBindVertexBuffers
+[vulkan] Loaded device function vkCmdDraw
+[vulkan] Loaded device function vkCmdDrawIndexed
+[vulkan] Loaded device function vkCmdDrawIndirect
+[vulkan] Loaded device function vkCmdDrawIndexedIndirect
+[vulkan] Loaded device function vkCmdDispatch
+[vulkan] Loaded device function vkCmdDispatchIndirect
+[vulkan] Loaded device function vkCmdCopyBuffer
+[vulkan] Loaded device function vkCmdCopyImage
+[vulkan] Loaded device function vkCmdBlitImage
+[vulkan] Loaded device function vkCmdCopyBufferToImage
+[vulkan] Loaded device function vkCmdCopyImageToBuffer
+[vulkan] Loaded device function vkCmdUpdateBuffer
+[vulkan] Loaded device function vkCmdFillBuffer
+[vulkan] Loaded device function vkCmdClearColorImage
+[vulkan] Loaded device function vkCmdClearDepthStencilImage
+[vulkan] Loaded device function vkCmdClearAttachments
+[vulkan] Loaded device function vkCmdResolveImage
+[vulkan] Loaded device function vkCmdSetEvent
+[vulkan] Loaded device function vkCmdResetEvent
+[vulkan] Loaded device function vkCmdWaitEvents
+[vulkan] Loaded device function vkCmdPipelineBarrier
+[vulkan] Loaded device function vkCmdBeginQuery
+[vulkan] Loaded device function vkCmdEndQuery
+[vulkan] Loaded device function vkCmdResetQueryPool
+[vulkan] Loaded device function vkCmdWriteTimestamp
+[vulkan] Loaded device function vkCmdCopyQueryPoolResults
+[vulkan] Loaded device function vkCmdPushConstants
+[vulkan] Loaded device function vkCmdBeginRenderPass
+[vulkan] Loaded device function vkCmdNextSubpass
+[vulkan] Loaded device function vkCmdEndRenderPass
+[vulkan] Loaded device function vkCmdExecuteCommands
+[vulkan] Loaded device function vkGetImageMemoryRequirements2KHR
+[vulkan] Loaded device function vkGetBufferMemoryRequirements2KHR
+[vulkan] Loaded device function vkGetImageSparseMemoryRequirements2KHR
+[vulkan] Loaded device function vkCreateDescriptorUpdateTemplateKHR
+[vulkan] Loaded device function vkDestroyDescriptorUpdateTemplateKHR
+[vulkan] Loaded device function vkUpdateDescriptorSetWithTemplateKHR
+[vulkan] Loaded device function vkCmdBeginRenderPass2KHR
+[vulkan] Loaded device function vkCmdEndRenderPass2KHR
+[vulkan] Loaded device function vkCmdNextSubpass2KHR
+[vulkan] Loaded device function vkCreateRenderPass2KHR
+[vulkan] Loaded device function vkCmdSetVertexInputEXT
+[vulkan] Loaded device function vkCmdSetFragmentShadingRateKHR
+[vulkan] Failed to load device function vkGetFramebufferTilePropertiesQCOM
+[vulkan] Loaded instance function vkGetFramebufferTilePropertiesQCOM
+[vulkan] Failed to load device function vkDebugMarkerSetObjectTagEXT
+[vulkan] Loaded instance function vkDebugMarkerSetObjectTagEXT
+[vulkan] Failed to load device function vkDebugMarkerSetObjectNameEXT
+[vulkan] Loaded instance function vkDebugMarkerSetObjectNameEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerBeginEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerBeginEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerEndEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerEndEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerInsertEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerInsertEXT
+Vulkan API version 1.1.0 (1.4.335 supported by driver, 1.1.0 requested)
+Vulkan vendor=[ATI] id=[1002]
+Vulkan renderer=[AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)] id=[1506]
+Vulkan device type 1
+Vulkan driverversion=[26.0.8 (0x06800008)] uint=[109051912]
+Vulkan driverLibraryString=[radv (3), Mesa 26.0.8-1ubuntu0.3]
+Vulkan PSO: Cache data successfully loaded [size=3464,path=/tmp/DefaultCompany/Proto andada/vulkan_pso_cache.bin]
+Initialize mono
+Mono path[0] = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/Managed'
+Mono path[1] = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
+Mono config path = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56274
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 0.002571 seconds.
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.701 seconds
+Domain Reload Profiling: 1432ms
+	BeginReloadAssembly (197ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (23ms)
+	initialDomainReloadingComplete (90ms)
+	LoadAllAssembliesAndSetupDomain (408ms)
+		LoadAssemblies (195ms)
+		AnalyzeDomain (301ms)
+			TypeCache.Refresh (299ms)
+				TypeCache.ScanAssembly (280ms)
+	FinalizeReload (703ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (141ms)
+			ProcessInitializeOnLoadAttributes (142ms)
+			ProcessInitializeOnLoadMethodAttributes (300ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4673335684671-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Curl error 3: URL rejected: Error
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.269 seconds
+Domain Reload Profiling: 2508ms
+	BeginReloadAssembly (211ms)
+		DisableScriptedObjects (10ms)
+		CreateAndSetChildDomain (51ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (62ms)
+	LoadAllAssembliesAndSetupDomain (936ms)
+		LoadAssemblies (426ms)
+		AnalyzeDomain (416ms)
+			TypeCache.Refresh (289ms)
+				TypeCache.ScanAssembly (266ms)
+			BuildScriptInfoCaches (116ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1270ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (134ms)
+			ProcessInitializeOnLoadAttributes (504ms)
+			ProcessInitializeOnLoadMethodAttributes (320ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+AutoLocale: current locale expects 'C' but got 'en_US.UTF-8'Launched and connected shader compiler UnityShaderCompiler after 0.03 seconds
+Curl error 3: URL rejected: Error
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7768 unused Assets / (7.2 MB). Loaded Objects now: 8851.
+Memory consumption went from 220.7 MB to 213.5 MB.
+Total: 23.959047 ms (FindLiveObjects: 1.102940 ms CreateObjectMapping: 1.854129 ms MarkObjects: 12.003052 ms  DeleteObjects: 8.996591 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8851.
+Memory consumption went from 213.0 MB to 210.3 MB.
+Total: 15.862073 ms (FindLiveObjects: 0.774623 ms CreateObjectMapping: 0.944162 ms MarkObjects: 13.205008 ms  DeleteObjects: 0.935826 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8851.
+Memory consumption went from 213.0 MB to 210.4 MB.
+Total: 21.986585 ms (FindLiveObjects: 1.035162 ms CreateObjectMapping: 1.216292 ms MarkObjects: 18.697263 ms  DeleteObjects: 1.035534 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.260379Z
+  Time since last request: 13956.63079999699949 seconds.
+  importAddress: GUID: b5e41fd055cb12c178e4dd4fb2b1dc99 - Path: Assets/TileSets/sprite-tileset_38.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b5e41fd055cb12c178e4dd4fb2b1dc99 - Path: Assets/TileSets/sprite-tileset_38.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b5e41fd055cb12c178e4dd4fb2b1dc99' -> (Import Result ID: '2a1f4a6c46928d5747a8de3db07ec2c6') in 0.151 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a2a2b931c355a16fc3f0afc775f2942e DependenciesID=99c801fbdf944851cbe8fcdca746a03f StaticDependenciesID=08fc4070128f2637d5dc04ee7e4ae724 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.518569Z
+  Time since last request: 0.082707801 seconds.
+  importAddress: GUID: 8fcacec2a9b4efc23a76188dec7f1d1a - Path: Assets/TileSets/sprite-tileset_43.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8fcacec2a9b4efc23a76188dec7f1d1a - Path: Assets/TileSets/sprite-tileset_43.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8fcacec2a9b4efc23a76188dec7f1d1a' -> (Import Result ID: '4f52b2fc6cd8e218181eb5b46fff8379') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=51df72348336c1e53548cafc06ac094a DependenciesID=485471754ed90079e3b9c2bec2b4e39a StaticDependenciesID=8a6f4606cad9b3901ddc7797d5cbeadd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.563704Z
+  Time since last request: 0.002192724 seconds.
+  importAddress: GUID: da6bb02d07a51c21c817c8ab70bc3f4e - Path: Assets/TileSets/sprite-tileset_93.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: da6bb02d07a51c21c817c8ab70bc3f4e - Path: Assets/TileSets/sprite-tileset_93.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: da6bb02d07a51c21c817c8ab70bc3f4e' -> (Import Result ID: '29436f9b7070978843aeceeab7e37cd5') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=63e565183fee9ae33dfcfa933d47c49a DependenciesID=98063566c10b26daa93d89ef017c8d2b StaticDependenciesID=b3c2d6037417d9493bdfd6bfc5403156 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.609049Z
+  Time since last request: 0.003013083 seconds.
+  importAddress: GUID: ebf8ef672df2ebe69a903bfa9c64e594 - Path: Assets/TileSets/sprite-tileset_95.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ebf8ef672df2ebe69a903bfa9c64e594 - Path: Assets/TileSets/sprite-tileset_95.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ebf8ef672df2ebe69a903bfa9c64e594' -> (Import Result ID: '3ea1def959c9516117718e6e2e285433') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2f0d08c2abff3ee3bd851752d0cda046 DependenciesID=0ca308de2448fea7587a6289b5b9f3e1 StaticDependenciesID=0041e1bd75d7b4f80a1461829b4ff9f3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.64867Z
+  Time since last request: 0.00085803 seconds.
+  importAddress: GUID: e7e458edcd7d9c867aac40287c4a6584 - Path: Assets/TileSets/sprite-tileset_39.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e7e458edcd7d9c867aac40287c4a6584 - Path: Assets/TileSets/sprite-tileset_39.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e7e458edcd7d9c867aac40287c4a6584' -> (Import Result ID: '416c9bd92940979cf4982456e9887777') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=04583a9b6f256255cb326b96353fac3f DependenciesID=dd144d10ed70b5d6c7609f0b9def10f1 StaticDependenciesID=55e14b26206acff5ea3dcc6fef73a5b1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.680337Z
+  Time since last request: 0.00042059 seconds.
+  importAddress: GUID: d78e1daf0424b922c8904f53d39be44f - Path: Assets/TileSets/sprite-tileset_100.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d78e1daf0424b922c8904f53d39be44f - Path: Assets/TileSets/sprite-tileset_100.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d78e1daf0424b922c8904f53d39be44f' -> (Import Result ID: '6305eebc5f7534ee67d228a3948daded') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5ccf0b0230ccef85551dc01a61c840a1 DependenciesID=191aa6aa52dcb4a9eda2a9d7ad1faa46 StaticDependenciesID=eba3f543251f6c1e91a5207d4e81e341 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.716261Z
+  Time since last request: 0.000465463 seconds.
+  importAddress: GUID: 2d837afde5d23b729b162bb1a14d40da - Path: Assets/TileSets/sprite-tileset_41.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2d837afde5d23b729b162bb1a14d40da - Path: Assets/TileSets/sprite-tileset_41.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2d837afde5d23b729b162bb1a14d40da' -> (Import Result ID: '2ab626535e055dc873785dc31472c2cc') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2445e8c00256e304133c4913a5981ad5 DependenciesID=1bceadcd78bf76ade3844f231e03b491 StaticDependenciesID=e48637e1792cff849420866cefd367aa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.754225Z
+  Time since last request: 0.000385253 seconds.
+  importAddress: GUID: 8b8a8c3a18103ef7b865bb89ed04fb4b - Path: Assets/TileSets/sprite-tileset_75.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8b8a8c3a18103ef7b865bb89ed04fb4b - Path: Assets/TileSets/sprite-tileset_75.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8b8a8c3a18103ef7b865bb89ed04fb4b' -> (Import Result ID: '1c5be93d9e01ce3b2ad241dabb9d81b6') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dfbdba8e2fb91201991a760abd9b2230 DependenciesID=a51863cc4cd4e3bc5ea14a2487f12cc3 StaticDependenciesID=2466f2b81f931a5ec6b159e73be71421 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.79189Z
+  Time since last request: 0.000421961 seconds.
+  importAddress: GUID: 753214074b22561dba2e32fbb7b4743d - Path: Assets/TileSets/sprite-tileset_98.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 753214074b22561dba2e32fbb7b4743d - Path: Assets/TileSets/sprite-tileset_98.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 753214074b22561dba2e32fbb7b4743d' -> (Import Result ID: 'b9cd1a9c31f27ebc4dabbfcab2a4b020') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=83fa80f777e8e3884a6e92b2b1db1138 DependenciesID=e3eb02ba4912640903edab909c32bd45 StaticDependenciesID=8e94e813304dcca5dc9c100984523f7c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.827637Z
+  Time since last request: 0.000418545 seconds.
+  importAddress: GUID: c4a9d8636b6c8075ea14738eda7ccc85 - Path: Assets/TileSets/sprite-tileset_78.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c4a9d8636b6c8075ea14738eda7ccc85 - Path: Assets/TileSets/sprite-tileset_78.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c4a9d8636b6c8075ea14738eda7ccc85' -> (Import Result ID: '6e47c0e662f59eab0440eaa5aeb67de3') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dd731f2edba1055a20488aa30f2e6805 DependenciesID=62d5de8addecaf4dda519e2fe5b0f27c StaticDependenciesID=e2b6e103c0cad26ba5f5dab8bacdc33f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.858669Z
+  Time since last request: 0.000551555 seconds.
+  importAddress: GUID: bbbab003362dbc17dac7777cf6e79727 - Path: Assets/TileSets/sprite-tileset_102.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: bbbab003362dbc17dac7777cf6e79727 - Path: Assets/TileSets/sprite-tileset_102.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: bbbab003362dbc17dac7777cf6e79727' -> (Import Result ID: 'f2d848de3eb3206d2281a77ffda4bc1e') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f66c7a073fb9be64299c99ad04854a3d DependenciesID=c9bf2e8ea0fb31c1160a4f89646c3cef StaticDependenciesID=3acac360212c4b86c956a0043cba1971 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.891654Z
+  Time since last request: 0.000642035 seconds.
+  importAddress: GUID: 836f4c021ee25372fa067941268c1dc4 - Path: Assets/TileSets/sprite-tileset_108.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 836f4c021ee25372fa067941268c1dc4 - Path: Assets/TileSets/sprite-tileset_108.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 836f4c021ee25372fa067941268c1dc4' -> (Import Result ID: 'd75ddea1173ffe2639bc7497a2985205') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e0fbc8575face2c75fecf3ad5ec4b91b DependenciesID=761918f32b60bb68fd0e05a829d2f93f StaticDependenciesID=56daa064b65916752b1c45d0a60a1584 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.924462Z
+  Time since last request: 0.000517031 seconds.
+  importAddress: GUID: b7c94cd0f9034a4b89e501652dcff5d1 - Path: Assets/TileSets/sprite-tileset_53.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b7c94cd0f9034a4b89e501652dcff5d1 - Path: Assets/TileSets/sprite-tileset_53.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b7c94cd0f9034a4b89e501652dcff5d1' -> (Import Result ID: '9dd5b54e0a22bf982858e2092123d7e3') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=233bda99a9d751b7cb74b2ccb832a6fb DependenciesID=0e07bdb9d798daf96222bd3a052da2c4 StaticDependenciesID=32878f0ab556d0e9986b30589a96eb27 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:58.959151Z
+  Time since last request: 0.000411492 seconds.
+  importAddress: GUID: 497a0b546f8ff413199dbb8cbc7f9dc0 - Path: Assets/TileSets/sprite-tileset_106.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 497a0b546f8ff413199dbb8cbc7f9dc0 - Path: Assets/TileSets/sprite-tileset_106.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 497a0b546f8ff413199dbb8cbc7f9dc0' -> (Import Result ID: '46cefd5db9d611a29632d3466a154e88') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a38123e9d155cdb4f08af93d0be1fc6e DependenciesID=cb352cfc49fe2f4d8e360b0896fa79b3 StaticDependenciesID=12de008992cc2a72f05e9fdbfbae1853 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.010471Z
+  Time since last request: 0.000386115 seconds.
+  importAddress: GUID: df4ced739949ada588c67b9ca21278ff - Path: Assets/TileSets/sprite-tileset_72.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: df4ced739949ada588c67b9ca21278ff - Path: Assets/TileSets/sprite-tileset_72.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: df4ced739949ada588c67b9ca21278ff' -> (Import Result ID: '171b4d4f88721aef6ebb013f27896c39') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2dca118e673d1fb40dc955781ca621aa DependenciesID=6d7d80b646944890175a1c7686b6a36b StaticDependenciesID=c354523e3a2d5fe2a910cff72991d643 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.045916Z
+  Time since last request: 0.000526558 seconds.
+  importAddress: GUID: 1a88c4406813f42b1898f2ecc12e2847 - Path: Assets/TileSets/sprite-tileset_49.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1a88c4406813f42b1898f2ecc12e2847 - Path: Assets/TileSets/sprite-tileset_49.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1a88c4406813f42b1898f2ecc12e2847' -> (Import Result ID: 'a349e31199ffe9a76d4d4ee017e9edc0') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bc1fb816cda871019e1b9b1168aeb525 DependenciesID=0a0a13781ce247d388251b9d0c840e51 StaticDependenciesID=db930a020f312cbead1948367c71f091 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.084203Z
+  Time since last request: 0.001280373 seconds.
+  importAddress: GUID: 826f4439eb80091b5bebaeaf87c58dbb - Path: Assets/TileSets/sprite-tileset_88.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 826f4439eb80091b5bebaeaf87c58dbb - Path: Assets/TileSets/sprite-tileset_88.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 826f4439eb80091b5bebaeaf87c58dbb' -> (Import Result ID: 'c82b6046f8c6a19736692e4e28e18696') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=02618097fe1d6752d265a78e54554d68 DependenciesID=f226800b507f57fda8855dc662a5ef96 StaticDependenciesID=b8c1ddc75625285a8da62301c13d2b51 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.11771Z
+  Time since last request: 0.000763272 seconds.
+  importAddress: GUID: 4d617db8acc63f8b0918fcb33c904216 - Path: Assets/TileSets/sprite-tileset_77.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4d617db8acc63f8b0918fcb33c904216 - Path: Assets/TileSets/sprite-tileset_77.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4d617db8acc63f8b0918fcb33c904216' -> (Import Result ID: '9a3b0d7d9899182406709b56fbee8c69') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e225629e9024562fa2e53dadaa15fafd DependenciesID=774d4a8eefa109e0f15953f40f743f60 StaticDependenciesID=b4091f57dd378873115e52ea051cc109 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.156462Z
+  Time since last request: 0.000421692 seconds.
+  importAddress: GUID: cd50c618b751aeb33bfe9bf1a090b7d0 - Path: Assets/TileSets/sprite-tileset_21.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: cd50c618b751aeb33bfe9bf1a090b7d0 - Path: Assets/TileSets/sprite-tileset_21.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: cd50c618b751aeb33bfe9bf1a090b7d0' -> (Import Result ID: '0f6aa9426791da7a6a888eccfc3fe946') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5296e88a3b17324c71e5da711739356f DependenciesID=d5d60f84b9d42e03ebd6c44bb4b9b51c StaticDependenciesID=4b2749e277c165ed20386ffd1245ac4e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.191705Z
+  Time since last request: 0.001560418 seconds.
+  importAddress: GUID: 6be859ddf18f20111a4011b0d3a43755 - Path: Assets/TileSets/sprite-tileset_94.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6be859ddf18f20111a4011b0d3a43755 - Path: Assets/TileSets/sprite-tileset_94.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6be859ddf18f20111a4011b0d3a43755' -> (Import Result ID: 'fe3bda97c162ace863c084bd767d29e9') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bfc01d893d6dff71eecb8e5f5d858ee8 DependenciesID=4d5114a1c86307958660ea2e5de6b208 StaticDependenciesID=1f04519b0cae812796e12d5385480f4f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.228022Z
+  Time since last request: 0.000277631 seconds.
+  importAddress: GUID: 68682e254d5fe3206ad6ce3549138278 - Path: Assets/TileSets/sprite-tileset_51.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 68682e254d5fe3206ad6ce3549138278 - Path: Assets/TileSets/sprite-tileset_51.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 68682e254d5fe3206ad6ce3549138278' -> (Import Result ID: 'c7017182a5d44b7216bc527aeaa5d49c') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=35545b9148e3b7b07b1cd2848d57278a DependenciesID=6653e5d44d9cfe908a07f5005b188f9e StaticDependenciesID=37862fcb6e73c493fbec10d768792b06 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.26294Z
+  Time since last request: 0.000711805 seconds.
+  importAddress: GUID: 96831c67b624256f49940dead016af5f - Path: Assets/TileSets/sprite-tileset_18.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 96831c67b624256f49940dead016af5f - Path: Assets/TileSets/sprite-tileset_18.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 96831c67b624256f49940dead016af5f' -> (Import Result ID: 'e3545c578330dc2c9c0023b6da5c9cfd') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=740b69d2c1107ac974b00ca104255cb2 DependenciesID=8d7a116a2e759e0a0891a24ea4d79095 StaticDependenciesID=c0af62cbf6545c27f3597e2bae6219dd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.305825Z
+  Time since last request: 0.001790069 seconds.
+  importAddress: GUID: 55345e357df21f5c89fb37c0df3be0b3 - Path: Assets/TileSets/sprite-tileset_65.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 55345e357df21f5c89fb37c0df3be0b3 - Path: Assets/TileSets/sprite-tileset_65.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 55345e357df21f5c89fb37c0df3be0b3' -> (Import Result ID: 'cfa22ebd4d5665d8e783179a2c9c2780') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4532c3a9822a5a8202b8482b71dac6b DependenciesID=93d717cfc84308503d2661178fe33815 StaticDependenciesID=fca10e9347ad421e62d7271ba7bbca13 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.34601Z
+  Time since last request: 0.001633595 seconds.
+  importAddress: GUID: 0b570762921907a1f951603dc23eba68 - Path: Assets/TileSets/sprite-tileset_89.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0b570762921907a1f951603dc23eba68 - Path: Assets/TileSets/sprite-tileset_89.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0b570762921907a1f951603dc23eba68' -> (Import Result ID: 'de245e8b3f16f54174f1f7e86d96fdd5') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4095f21f9897b88f7877e59f5a589059 DependenciesID=ea70a3765be6cf66f216fd09df528199 StaticDependenciesID=e8b90f9924e0348c3213de90d8d6efff 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.393567Z
+  Time since last request: 0.001144618 seconds.
+  importAddress: GUID: 7991f0960da8724898c23e9b81cda38d - Path: Assets/TileSets/sprite-tileset_61.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7991f0960da8724898c23e9b81cda38d - Path: Assets/TileSets/sprite-tileset_61.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7991f0960da8724898c23e9b81cda38d' -> (Import Result ID: '5d14af126e868bb40c61267597e11266') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f76c013265b8f8984629b130c1096849 DependenciesID=8687a23c2a5ba6285068894bca696f75 StaticDependenciesID=d2ce5bfbcd25f1e1091fdd9c041dd538 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.440369Z
+  Time since last request: 0.000556735 seconds.
+  importAddress: GUID: bde7904a89f2deeb29584764392b0ad8 - Path: Assets/TileSets/sprite-tileset_47.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: bde7904a89f2deeb29584764392b0ad8 - Path: Assets/TileSets/sprite-tileset_47.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: bde7904a89f2deeb29584764392b0ad8' -> (Import Result ID: '04e375f01f72e04670985749e8c8ed1e') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=af1eedb9db235005164f7c0925542670 DependenciesID=9e0ded4c1d1cafe1c55e08189e009496 StaticDependenciesID=3c1e013b5309c1cf29dd289e2c5c5bbf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.480394Z
+  Time since last request: 0.001153765 seconds.
+  importAddress: GUID: ff97721aec49a467d80d98f488e2a8dd - Path: Assets/TileSets/sprite-tileset_112.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ff97721aec49a467d80d98f488e2a8dd - Path: Assets/TileSets/sprite-tileset_112.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ff97721aec49a467d80d98f488e2a8dd' -> (Import Result ID: '3cb358beb541dd95b7ee0ebf9f818f55') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=68b442e85d6cc8f6495637335ad77661 DependenciesID=cc24caeabb767986f7ddf5c9fb5315d7 StaticDependenciesID=7d3cad11ed30a3dfd51dcfb2f966b976 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.521248Z
+  Time since last request: 0.00141212 seconds.
+  importAddress: GUID: ac9011d15a2605e73b7b8a8f9f805e4f - Path: Assets/TileSets/sprite-tileset_5.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ac9011d15a2605e73b7b8a8f9f805e4f - Path: Assets/TileSets/sprite-tileset_5.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ac9011d15a2605e73b7b8a8f9f805e4f' -> (Import Result ID: '8ea597b021cd8c9afbe5088642b6efcb') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=48534b3f3b6167f24d17e4360f290878 DependenciesID=39a94c580ee7313816d0a43d08871ab6 StaticDependenciesID=ff4fcdcc1212ac75f94970415bd1d235 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.558421Z
+  Time since last request: 0.000488757 seconds.
+  importAddress: GUID: 16852e8961b6030c6bdc165bc8761c42 - Path: Assets/TileSets/sprite-tileset_22.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 16852e8961b6030c6bdc165bc8761c42 - Path: Assets/TileSets/sprite-tileset_22.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 16852e8961b6030c6bdc165bc8761c42' -> (Import Result ID: 'd4c711779598adce16a368c98b6e62d8') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e98bff4b5e318d15fa17622bb47a4fff DependenciesID=f9320cd9983650cd19edc337c71e6c73 StaticDependenciesID=f3830e06abc253135788b0fee1c3c86d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.595565Z
+  Time since last request: 0.000526719 seconds.
+  importAddress: GUID: 92af671e580822ee7a45dfba6f3657aa - Path: Assets/TileSets/sprite-tileset_35.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 92af671e580822ee7a45dfba6f3657aa - Path: Assets/TileSets/sprite-tileset_35.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 92af671e580822ee7a45dfba6f3657aa' -> (Import Result ID: 'd469331e3b84e49d84fabe24602bedab') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d7bc1174d09c1c3e8da5516cf74f503 DependenciesID=6b6fd6654daba514a5a744d19fdc17df StaticDependenciesID=4c875d8af46cafd1835fa01578c89990 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.635351Z
+  Time since last request: 0.000958228 seconds.
+  importAddress: GUID: dbf60fe8aa46323cd95031f130b69cba - Path: Assets/TileSets/sprite-tileset_19.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: dbf60fe8aa46323cd95031f130b69cba - Path: Assets/TileSets/sprite-tileset_19.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: dbf60fe8aa46323cd95031f130b69cba' -> (Import Result ID: 'd70b36f41cb35ab9a27eb9157a9dfdee') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0d4422930cc24f1409fa84082f3f4413 DependenciesID=43a1ab4586a36f929092a2ccfc281a24 StaticDependenciesID=73afb8b585e5dd078e221521a598bccd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.675749Z
+  Time since last request: 0.000555051 seconds.
+  importAddress: GUID: 673c6e647693e4ff197c60ec775df424 - Path: Assets/TileSets/sprite-tileset_104.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 673c6e647693e4ff197c60ec775df424 - Path: Assets/TileSets/sprite-tileset_104.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 673c6e647693e4ff197c60ec775df424' -> (Import Result ID: 'd2d6584365e34abb241179856c225ebd') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=76f96e467c980cde8c080994313513ce DependenciesID=ab437c1312d54fe9b29207948fc5c78b StaticDependenciesID=c73571439199cadfd9dc0066fccdcc42 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.747035Z
+  Time since last request: 0.034036706 seconds.
+  importAddress: GUID: 153d53193ea82012abc46bdacb6d8c16 - Path: Assets/TileSets/sprite-tileset_83.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 153d53193ea82012abc46bdacb6d8c16 - Path: Assets/TileSets/sprite-tileset_83.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 153d53193ea82012abc46bdacb6d8c16' -> (Import Result ID: '637ea3bd409e9f61e71e815ba4811d14') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2acf18a53a45856a36b6c92438ee4fc0 DependenciesID=c47569b639c3dac8b6b71cc365f52c01 StaticDependenciesID=6b40ad86680d4970a2402407b0e26edc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.784282Z
+  Time since last request: 0.000985319 seconds.
+  importAddress: GUID: ab89687b146ebe7eb9c44524f535a3e1 - Path: Assets/TileSets/sprite-tileset_37.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ab89687b146ebe7eb9c44524f535a3e1 - Path: Assets/TileSets/sprite-tileset_37.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ab89687b146ebe7eb9c44524f535a3e1' -> (Import Result ID: '937460cbe5c367c72d1efb8cc8f1f0a2') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=724bd62a3966ec6f491917db4e2d6ba9 DependenciesID=db835f53f87193a02b7ba7a61bff6ef8 StaticDependenciesID=c1ee4cfe072bf1ed6898a85d875c2bab 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.820504Z
+  Time since last request: 0.001368488 seconds.
+  importAddress: GUID: 01689fbbce3e871b7ae613f326b83b2f - Path: Assets/TileSets/sprite-tileset_111.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 01689fbbce3e871b7ae613f326b83b2f - Path: Assets/TileSets/sprite-tileset_111.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 01689fbbce3e871b7ae613f326b83b2f' -> (Import Result ID: 'f4ada7db0996c743459b50f895beb5fe') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=010f085c384284001c8d54d3eb801375 DependenciesID=fe9150b45dd36c836b221da3890497ef StaticDependenciesID=e9b6eeddde9c6848565d6afb801cd755 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.86304Z
+  Time since last request: 0.001140891 seconds.
+  importAddress: GUID: f1d48d9239b170dde9bbe838f94caa84 - Path: Assets/TileSets/sprite-tileset_58.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f1d48d9239b170dde9bbe838f94caa84 - Path: Assets/TileSets/sprite-tileset_58.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f1d48d9239b170dde9bbe838f94caa84' -> (Import Result ID: 'd114c87f892e727e19e1956c3cfa60ba') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=356181702275cd328d82d2b02b929a09 DependenciesID=d979b2fcd61138f6e30ff658c6f7269e StaticDependenciesID=4503bdfec35f7fca60b73555b91fd91e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.91054Z
+  Time since last request: 0.002093859 seconds.
+  importAddress: GUID: b0b3416ef6c8ff9ada68b25b8928a876 - Path: Assets/TileSets/sprite-tileset_66.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b0b3416ef6c8ff9ada68b25b8928a876 - Path: Assets/TileSets/sprite-tileset_66.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b0b3416ef6c8ff9ada68b25b8928a876' -> (Import Result ID: '3dce01854ae293257ee6ab37c6e5449e') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4fb6766d3913d5759cf366463a5faeaf DependenciesID=4fd5a66b0b7812af093dec71cf259072 StaticDependenciesID=f505d6345518d9bb09229f1aea9644d3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.951778Z
+  Time since last request: 0.000724048 seconds.
+  importAddress: GUID: 5a6eee4ac1539d3cd92103a44c65e145 - Path: Assets/TileSets/sprite-tileset_11.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5a6eee4ac1539d3cd92103a44c65e145 - Path: Assets/TileSets/sprite-tileset_11.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5a6eee4ac1539d3cd92103a44c65e145' -> (Import Result ID: 'ad8c7e3ea4a389cd7de9c7b0a7775c8a') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=884baa594fbb1cb1cb30ad33ffdfefc0 DependenciesID=a234da52c0da21368c847e73a116bacd StaticDependenciesID=6aff3f4966953dc49388eaeb4e3c162e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:37:59.998786Z
+  Time since last request: 0.000685586 seconds.
+  importAddress: GUID: f0242b76a4e8a8083bbc7dfc053c3033 - Path: Assets/TileSets/sprite-tileset_44.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f0242b76a4e8a8083bbc7dfc053c3033 - Path: Assets/TileSets/sprite-tileset_44.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f0242b76a4e8a8083bbc7dfc053c3033' -> (Import Result ID: 'd0332d128ac7aae0310e9c3e344bd1ac') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=afd78ab7e8bd4fed52f0c4aa3f28c4e4 DependenciesID=58b09da9e83e73c348ad9f95d974ad1a StaticDependenciesID=8fb71af544c6783338dec04d77bbf426 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.039423Z
+  Time since last request: 0.00006364 seconds.
+  importAddress: GUID: 757bff40c3ab2942ba1336830fd9553e - Path: Assets/TileSets/sprite-tileset_74.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 757bff40c3ab2942ba1336830fd9553e - Path: Assets/TileSets/sprite-tileset_74.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 757bff40c3ab2942ba1336830fd9553e' -> (Import Result ID: '5698d93665974c2f75be9bc200dacc08') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8926cdda7f3d9820806696a1276a251c DependenciesID=e19efb86c6c3d67d1be9b8576214d77c StaticDependenciesID=92cc8d77e31aff1dd37426a9079d72e4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.074771Z
+  Time since last request: 0.00070857 seconds.
+  importAddress: GUID: c0da7f17ebc8f271192b3eaca72ee640 - Path: Assets/TileSets/sprite-tileset_68.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c0da7f17ebc8f271192b3eaca72ee640 - Path: Assets/TileSets/sprite-tileset_68.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c0da7f17ebc8f271192b3eaca72ee640' -> (Import Result ID: '9d09bb6c2884d486b4c875078ef4cf54') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ac9172774f086c5e5a6f480f3ca82faa DependenciesID=cb7ef1a5f7e0bee7d700d675f43b0567 StaticDependenciesID=f7d8d889e9e2d98ada3ad35e1b1a7dad 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.107919Z
+  Time since last request: 0.0006499 seconds.
+  importAddress: GUID: 6a4c0f63f41d9f124a375d34f6ae378f - Path: Assets/TileSets/sprite-tileset_14.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6a4c0f63f41d9f124a375d34f6ae378f - Path: Assets/TileSets/sprite-tileset_14.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6a4c0f63f41d9f124a375d34f6ae378f' -> (Import Result ID: '532b7c5dbf11bde5897c08f88d8991d6') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5881bfe7c20151f2d2b842a2753c01c5 DependenciesID=f9795c60e675a068982e098c6e1ab909 StaticDependenciesID=dcbf1a2f286201f716f7cc8eab6ce415 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.143093Z
+  Time since last request: 0.000787839 seconds.
+  importAddress: GUID: 84613c0723e89f19fa71d874db0efc67 - Path: Assets/TileSets/sprite-tileset_42.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 84613c0723e89f19fa71d874db0efc67 - Path: Assets/TileSets/sprite-tileset_42.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 84613c0723e89f19fa71d874db0efc67' -> (Import Result ID: 'b4ee36b7e22c79ccb721adc271e02303') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d9c4f53318aeb6644fd64bee2f0f9083 DependenciesID=868132ae9ffd23cedb37635fb7eb94ed StaticDependenciesID=b5c7986bb50ec7e271a4c479be2cb9b1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.179012Z
+  Time since last request: 0.00101264 seconds.
+  importAddress: GUID: 9879ae7a2763c6427af129c41de1c461 - Path: Assets/TileSets/sprite-tileset_57.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9879ae7a2763c6427af129c41de1c461 - Path: Assets/TileSets/sprite-tileset_57.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9879ae7a2763c6427af129c41de1c461' -> (Import Result ID: 'a432b26a6de94e370e958e40ef3ce292') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5869f8fa89989b6ef15fb04e5b74a93d DependenciesID=8520fbc56ed96bfc03af3757799bda79 StaticDependenciesID=1b6b8f63fdb8a136936d14b2e0433377 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.214263Z
+  Time since last request: 0.000388399 seconds.
+  importAddress: GUID: 31ea701071de884198521761606f1a31 - Path: Assets/TileSets/sprite-tileset_96.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 31ea701071de884198521761606f1a31 - Path: Assets/TileSets/sprite-tileset_96.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 31ea701071de884198521761606f1a31' -> (Import Result ID: 'e47b673c9b4575dddde4cde98a790b77') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=43b6850660be1929e85f252cfd27deb6 DependenciesID=560fd481a846f6a510a9257d5994fdf8 StaticDependenciesID=a913edf06a0e595b7911d97740a7b50f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.250273Z
+  Time since last request: 0.000441338 seconds.
+  importAddress: GUID: f763c85b19eaac213bc17935ee451fd3 - Path: Assets/TileSets/sprite-tileset_84.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f763c85b19eaac213bc17935ee451fd3 - Path: Assets/TileSets/sprite-tileset_84.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f763c85b19eaac213bc17935ee451fd3' -> (Import Result ID: '6927735c9f08f57475a7971210ea8c17') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0e690260af5d59ba57e6cd8011e470b0 DependenciesID=b5ab46e847efa76b4969b059a6355692 StaticDependenciesID=2dc2abacb2b30934d81888cceeff8108 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.280838Z
+  Time since last request: 0.000714721 seconds.
+  importAddress: GUID: 545db179db3e7917baaf4cc0f2737c2a - Path: Assets/TileSets/sprite-tileset_0.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 545db179db3e7917baaf4cc0f2737c2a - Path: Assets/TileSets/sprite-tileset_0.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 545db179db3e7917baaf4cc0f2737c2a' -> (Import Result ID: 'a5ae13e99b0fa87931055a0bbe716e93') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f9af4e79881c2b8fc5e341135e53e1c8 DependenciesID=7f8d384414874df7395dc0835a9065f8 StaticDependenciesID=bc81d7ad01799a39ff428b7b4016af6b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.324676Z
+  Time since last request: 0.000605096 seconds.
+  importAddress: GUID: 89b58138b55a736ee9455a2343befc53 - Path: Assets/TileSets/sprite-tileset_97.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 89b58138b55a736ee9455a2343befc53 - Path: Assets/TileSets/sprite-tileset_97.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 89b58138b55a736ee9455a2343befc53' -> (Import Result ID: '4c5b663ff1737f8b1ca39da752ff6c82') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=294aacc4486f9dae05409f4f0c5f63b6 DependenciesID=e171aaafe0f4db35bbd209bd314d40f6 StaticDependenciesID=0b23cb6650cd19e7106bf414ba0b13b8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.36161Z
+  Time since last request: 0.000411863 seconds.
+  importAddress: GUID: 53893a4bb3b28696eb96eae7c5e22b9b - Path: Assets/TileSets/sprite-tileset_55.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 53893a4bb3b28696eb96eae7c5e22b9b - Path: Assets/TileSets/sprite-tileset_55.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 53893a4bb3b28696eb96eae7c5e22b9b' -> (Import Result ID: 'f2324e792578042ef53f7de8570ee44d') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5144185203df4570918c31c4f22df105 DependenciesID=b4044dd6dfb6338daf380fae49dfdae4 StaticDependenciesID=0b3da9396fcd32af38a81b2304dccfcd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.399085Z
+  Time since last request: 0.001148695 seconds.
+  importAddress: GUID: 58aa518b199a5d58e81008d65dbea079 - Path: Assets/TileSets/sprite-tileset_54.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 58aa518b199a5d58e81008d65dbea079 - Path: Assets/TileSets/sprite-tileset_54.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 58aa518b199a5d58e81008d65dbea079' -> (Import Result ID: '2795c0b32a6f5c4c04d6d63e0cbf0523') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bf4e3d54180e6e5c3fa19cbba8743a81 DependenciesID=075602e8cc2a47e725dcce21dacfc4a1 StaticDependenciesID=9c9dd8ac13df6cc249c00a984fc4cf71 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.441729Z
+  Time since last request: 0.001589323 seconds.
+  importAddress: GUID: ad4b389de53922362baa0e785ca51faf - Path: Assets/TileSets/sprite-tileset_31.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ad4b389de53922362baa0e785ca51faf - Path: Assets/TileSets/sprite-tileset_31.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ad4b389de53922362baa0e785ca51faf' -> (Import Result ID: 'f3acd37c313ac06a37a215d15fb6a3eb') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8728fc5f71e626845cc6f1456b526202 DependenciesID=52690daaf50ed6a8aec5385825d552c7 StaticDependenciesID=fbb0a2ca3fb93e8478c7ae5afa506008 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.484796Z
+  Time since last request: 0.000811824 seconds.
+  importAddress: GUID: 52af6e0f3d8c4a43daa1c2bdb3b3eb29 - Path: Assets/TileSets/sprite-tileset_60.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 52af6e0f3d8c4a43daa1c2bdb3b3eb29 - Path: Assets/TileSets/sprite-tileset_60.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 52af6e0f3d8c4a43daa1c2bdb3b3eb29' -> (Import Result ID: '9c4ecf4b2bdc40311562220fd41d891f') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bf9f88f8a5f941c3b6d7c1be01a0324c DependenciesID=8b72e0d77a6f11fed3eedf5d7d3c300b StaticDependenciesID=44206c305953ef2a9712c0434aae3de8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.534101Z
+  Time since last request: 0.000055284 seconds.
+  importAddress: GUID: 77d0248f992e8d24aa961c1ba1b09310 - Path: Assets/TileSets/sprite-tileset_67.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 77d0248f992e8d24aa961c1ba1b09310 - Path: Assets/TileSets/sprite-tileset_67.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 77d0248f992e8d24aa961c1ba1b09310' -> (Import Result ID: '1e9a36009f76bbdbd02d8e8ce7fd9856') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c850b3909be49dfee71709abe51a61fb DependenciesID=591ac2ac7e24ac493fe522ce93a67d53 StaticDependenciesID=e0404c7037d1004cfc04c890a893b1f6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.579041Z
+  Time since last request: 0.000560772 seconds.
+  importAddress: GUID: 9256a103b2d69a27ca9fe14605efd26d - Path: Assets/TileSets/sprite-tileset_4.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9256a103b2d69a27ca9fe14605efd26d - Path: Assets/TileSets/sprite-tileset_4.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9256a103b2d69a27ca9fe14605efd26d' -> (Import Result ID: '4eb763beae275f0a71ee7bd9c2d8371e') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c929f765c0e81fe4711663604b7448f4 DependenciesID=a97dcf838ae464d4da6c797e299fb28b StaticDependenciesID=6b0668f1c3d7ba72c0c306e39de54324 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.62827Z
+  Time since last request: 0.000467637 seconds.
+  importAddress: GUID: eaa823e7e321bf264b2a9b1f28850324 - Path: Assets/TileSets/sprite-tileset_86.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: eaa823e7e321bf264b2a9b1f28850324 - Path: Assets/TileSets/sprite-tileset_86.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: eaa823e7e321bf264b2a9b1f28850324' -> (Import Result ID: '9743254b41b84428846c4e31c225608f') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=33bd5abd2db82ed29255c28ee5edcc2f DependenciesID=8fb4d03dc423bbc5177f412e7ce205fa StaticDependenciesID=684460b6528c38ee712b012a30023701 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.670434Z
+  Time since last request: 0.000803427 seconds.
+  importAddress: GUID: ed5c71056d301730a9ad5ac1e5ad343a - Path: Assets/TileSets/sprite-tileset_70.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ed5c71056d301730a9ad5ac1e5ad343a - Path: Assets/TileSets/sprite-tileset_70.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ed5c71056d301730a9ad5ac1e5ad343a' -> (Import Result ID: '18029e128a2725ccef7967c97635877d') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e29ef22fd71aa6d509d6eb2bce98c2cb DependenciesID=ff34aaa67a3244538f9bceb357df2db5 StaticDependenciesID=1831b1ce2baaa5241ef076b7914dfbda 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:38:00.713392Z
+  Time since last request: 0.000654648 seconds.
+  importAddress: GUID: f526ea23ff593c166a5efbbbc6d635ec - Path: Assets/TileSets/algo.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f526ea23ff593c166a5efbbbc6d635ec - Path: Assets/TileSets/algo.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f526ea23ff593c166a5efbbbc6d635ec' -> (Import Result ID: 'd56294d78f872a94c6665c690d680d31') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8972465c89539fbe429dfcdd454cd20f DependenciesID=63b021603b634f040048f3089544f925 StaticDependenciesID=91836330a2cbad2cd3ecf7fc649923cc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+
+SDL leaked 2 allocations
+Turn on UNITY_SDL_ALLOCATION_TRACKING for detailed information.
+Vulkan PSO: data extracted [new size=3464, old size=3464, incomplete=0]
+Vulkan PSO: Pipeline cache has not changed skipping save handle[bf0ad9d0]

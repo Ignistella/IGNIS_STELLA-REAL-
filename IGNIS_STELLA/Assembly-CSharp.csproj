@@ -63,6 +63,7 @@
     <Compile Include="Assets/BattleScene Scripts/Unit.cs" />
     <Compile Include="Assets/WorldScene Scripts/IInteractable.cs" />
     <Compile Include="Assets/BattleScene Scripts/BarraDeVida.cs" />
+    <Compile Include="Assets/WorldScene Scripts/Battle_place.cs" />
     <Compile Include="Assets/BattleScene Scripts/BattleHUD.cs" />
     <Compile Include="Assets/WorldScene Scripts/PlayerInteraction.cs" />
     <Compile Include="Assets/WorldScene Scripts/EnemyData.cs" />

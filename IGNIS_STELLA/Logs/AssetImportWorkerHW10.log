@@ -1,0 +1,1298 @@
+Unity Editor version:    6000.5.10f1 (3bd4f66ad299)
+Branch:                  6000.5/staging
+Build type:              Release
+Batch mode:              YES
+System name:             Linux
+Distro version:          #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026
+Kernel version:          7.0.0-44-generic
+Architecture:            x86_64
+Window Protocol:         Wayland (XWayland)
+Available memory:        14746 MB
+Date:                    2026-12-08T03:52:06Z
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-nightshade" at "2026-12-08T03:52:06.286296Z"
+[SignatureVerifier] Application signature verification not supported on this platform.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              58ae737dd6a345d89d2ad4e39576e97e
+  Correlation Id:          8c509d5361e2d08e454b05bffedddd1f
+  External correlation Id: 800103332765270831
+  Machine Id:              lE5krqqov8WNidB1PFBt79lGQhM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-nightshade" (connect: 0.00s, validation: 0.01s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-nightshade-notifications" at "2026-12-08T03:52:06.297271Z"
+[Licensing::Module] Licensing Background thread has ended after 0.01s
+Selected window backend: (null) 
+Desktop is 1920 x 1080 @ 60 Hz
+Initialize udev device monitor.
+
+COMMAND LINE ARGUMENTS:
+Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW10
+-projectPath
+/home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA
+-logFile
+Logs/AssetImportWorkerHW10.log
+-srvPort
+38337
+-parentPid
+73404
+-analyticsCloudUserId
+4673335684671
+-analyticsCloudProjectId
+9848879b-23f1-4df1-a0d5-6819221fd348
+-analyticsLocalProjectId
+e1e18a25668db95439527c70a3374f7f
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+c2845b6551b836338f58a25e9e3e5e35ad437aaa
+-cbmMachineId
+lE5krqqov8WNidB1PFBt79lGQhM=
+-licensingIpc
+LicenseClient-nightshade
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+3
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-vulkan
+Successfully changed project path to: /home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA
+/home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [130067807997312]  Target information:
+
+Player connection [130067807997312]  * "[IP] 192.168.15.80 [Port] 0 [Flags] 2 [Guid] 1406409432 [EditorId] 1406409432 [Version] 1048832 [Id] LinuxEditor(16,192.168.15.80) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [130067807997312] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [130067807997312] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 3
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 4.90 ms, found 1 plugins.
+Initialize engine version: 6000.5.10f1 (3bd4f66ad299)
+[Subsystems] Discovering subsystems at path /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA/Assets
+Forcing GfxDevice: Vulkan
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+[vulkan] LoadVulkanLibrary libvulkan.so.1[vulkan] Loaded instance function vkGetInstanceProcAddr
+[vulkan] Loaded instance function vkGetInstanceProcAddr
+[vulkan] Loaded instance function vkCreateInstance
+[vulkan] Loaded instance function vkEnumerateInstanceExtensionProperties
+[vulkan] Loaded instance function vkEnumerateInstanceLayerProperties
+[vulkan] Loaded instance function vkEnumerateInstanceVersion
+[Vulkan init] extensions: count=26
+[Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_acquire_xlib_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_direct_mode_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_surface_counter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_headless_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_layer_settings [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group_creation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_display [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_display_properties2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_physical_device_properties2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_surface_capabilities2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_portability_enumeration [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_protected_capabilities [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_wayland_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_xcb_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_xlib_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_LUNARG_direct_driver_loading [enabled=0, external=0]
+[vulkan] Loaded instance function vkDestroyInstance
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties
+[vulkan] Loaded instance function vkEnumeratePhysicalDevices
+[Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
+[Vulkan init] Physical Device 0x622518cb4150 [0]: "AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)" deviceType=1 vendorID=1002 deviceID=1506
+[Vulkan init] Physical Device 0x622518cae560 [1]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+Vulkan detection: 2
+[Vulkan init] extensions: count=26
+[Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_acquire_xlib_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_direct_mode_display [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_surface_counter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_headless_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_layer_settings [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group_creation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_display [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_capabilities [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_display_properties2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_physical_device_properties2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_surface_capabilities2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_portability_enumeration [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_surface_protected_capabilities [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_wayland_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_xcb_surface [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_xlib_surface [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_LUNARG_direct_driver_loading [enabled=0, external=0]
+[vulkan] Loaded instance function vkDestroyInstance
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties
+[vulkan] Loaded instance function vkEnumeratePhysicalDevices
+[vulkan] Loaded instance function vkGetDeviceProcAddr
+[vulkan] Loaded instance function vkGetPhysicalDeviceFeatures
+[vulkan] Loaded instance function vkGetPhysicalDeviceFormatProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceImageFormatProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceQueueFamilyProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceMemoryProperties
+[vulkan] Loaded instance function vkCreateDevice
+[vulkan] Loaded instance function vkEnumerateDeviceExtensionProperties
+[vulkan] Loaded instance function vkEnumerateDeviceLayerProperties
+[vulkan] Loaded instance function vkGetPhysicalDeviceSparseImageFormatProperties
+[vulkan] Loaded instance function vkDestroySurfaceKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceSupportKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceCapabilitiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfaceFormatsKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSurfacePresentModesKHR
+[vulkan] Loaded instance function vkCreateSwapchainKHR
+[vulkan] Loaded instance function vkDestroySwapchainKHR
+[vulkan] Loaded instance function vkGetSwapchainImagesKHR
+[vulkan] Loaded instance function vkAcquireNextImageKHR
+[vulkan] Loaded instance function vkQueuePresentKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceDisplayPropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceDisplayPlanePropertiesKHR
+[vulkan] Loaded instance function vkGetDisplayPlaneSupportedDisplaysKHR
+[vulkan] Loaded instance function vkGetDisplayModePropertiesKHR
+[vulkan] Loaded instance function vkCreateDisplayModeKHR
+[vulkan] Loaded instance function vkGetDisplayPlaneCapabilitiesKHR
+[vulkan] Loaded instance function vkCreateDisplayPlaneSurfaceKHR
+[vulkan] Loaded instance function vkCreateSharedSwapchainsKHR
+[vulkan] Loaded instance function vkCreateXlibSurfaceKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceXlibPresentationSupportKHR
+[vulkan] Loaded instance function vkSetHdrMetadataEXT
+[vulkan] Loaded instance function vkGetPhysicalDeviceFeatures2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceFormatProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceImageFormatProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceQueueFamilyProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceMemoryProperties2KHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceSparseImageFormatProperties2KHR
+[vulkan] Loaded instance function vkGetSemaphoreFdKHR
+[vulkan] Loaded instance function vkImportSemaphoreFdKHR
+[vulkan] Loaded instance function vkGetFenceFdKHR
+[vulkan] Loaded instance function vkImportFenceFdKHR
+[vulkan] Loaded instance function vkCreateSamplerYcbcrConversionKHR
+[vulkan] Loaded instance function vkDestroySamplerYcbcrConversionKHR
+[vulkan] Loaded instance function vkBindBufferMemory2KHR
+[vulkan] Loaded instance function vkBindImageMemory2KHR
+[vulkan] Loaded instance function vkWaitForPresentKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceExternalSemaphorePropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceExternalFencePropertiesKHR
+[vulkan] Loaded instance function vkGetPhysicalDeviceFragmentShadingRatesKHR
+[vulkan] Loaded instance function vkSetDebugUtilsObjectNameEXT
+[vulkan] Loaded instance function vkSetDebugUtilsObjectTagEXT
+[vulkan] Loaded instance function vkQueueBeginDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkQueueEndDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkQueueInsertDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdBeginDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdEndDebugUtilsLabelEXT
+[vulkan] Loaded instance function vkCmdInsertDebugUtilsLabelEXT
+[Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
+[Vulkan init] Physical Device 0x622518c99f60 [0]: "AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)" deviceType=1 vendorID=1002 deviceID=1506
+[Vulkan init] Physical Device 0x622518c9a0d0 [1]: "llvmpipe (LLVM 21.1.8, 256 bits)" deviceType=4 vendorID=10005 deviceID=0
+[Vulkan init] Selected physical device 0x622518c99f60
+[Vulkan init] Graphics queue count=1
+[Vulkan init] extensions: count=230
+[Vulkan init] extensions: name=VK_AMD_buffer_marker [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_device_coherent_memory [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_draw_indirect_count [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_gcn_shader [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_gpu_shader_half_float [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_gpu_shader_int16 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_memory_overallocation_behavior [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_mixed_attachment_samples [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_ballot [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_core_properties [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_core_properties2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_early_and_late_fragment_tests [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_explicit_vertex_parameter [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_fragment_mask [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_image_load_store_lod [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_shader_trinary_minmax [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_AMD_texture_gather_bias_lod [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_4444_formats [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_attachment_feedback_loop_dynamic_state [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_attachment_feedback_loop_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_border_color_swizzle [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_buffer_device_address [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_calibrated_timestamps [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_color_write_enable [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_conditional_rendering [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_conservative_rasterization [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_custom_border_color [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_custom_resolve [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_bias_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clamp_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clamp_zero_one [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clip_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_clip_enable [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_depth_range_unrestricted [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_descriptor_buffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_descriptor_indexing [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_address_binding_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_fault [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_generated_commands [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_device_memory_report [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_discard_rectangles [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_display_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_dynamic_rendering_unused_attachments [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_extended_dynamic_state3 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_acquire_unmodified [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_dma_buf [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_external_memory_host [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_fragment_shader_interlock [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_global_priority [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_global_priority_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_graphics_pipeline_library [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_hdr_metadata [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_host_query_reset [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_2d_view_of_3d [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_compression_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_drm_format_modifier [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_robustness [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_sliced_view_of_3d [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_image_view_min_lod [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_index_type_uint8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_inline_uniform_block [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_legacy_vertex_attributes [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_line_rasterization [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_load_store_op_none [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_map_memory_placed [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_memory_budget [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_memory_priority [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_mesh_shader [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_multi_draw [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_mutable_descriptor_type [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_nested_command_buffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_non_seamless_cube_map [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pci_bus_info [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_physical_device_drm [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_creation_cache_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_creation_feedback [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_library_group_handles [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_pipeline_robustness [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_post_depth_coverage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_primitive_topology_list_restart [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_primitives_generated_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_private_data [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_provoking_vertex [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_queue_family_foreign [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_robustness2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_sample_locations [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_sampler_filter_minmax [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_scalar_block_layout [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_separate_stencil_usage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_atomic_float [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_atomic_float2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_demote_to_helper_invocation [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_image_atomic_int64 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_module_identifier [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_object [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_replicated_composites [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_stencil_export [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_subgroup_ballot [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_subgroup_vote [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_uniform_buffer_unsized_array [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_shader_viewport_index_layer [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_subgroup_size_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_swapchain_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_texel_buffer_alignment [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_tooling_info [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_transform_feedback [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_vertex_attribute_divisor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_vertex_input_dynamic_state [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_ycbcr_2plane_444_formats [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_ycbcr_image_arrays [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_EXT_zero_initialize_device_memory [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_decorate_string [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_hlsl_functionality1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_GOOGLE_user_type [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_INTEL_shader_integer_functions2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_16bit_storage [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_8bit_storage [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_acceleration_structure [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_bind_memory2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_buffer_device_address [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_calibrated_timestamps [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_compute_shader_derivatives [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_copy_commands2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_create_renderpass2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_dedicated_allocation [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_deferred_host_operations [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_depth_clamp_zero_one [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_depth_stencil_resolve [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_descriptor_update_template [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_device_group [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_draw_indirect_count [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_driver_properties [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_dynamic_rendering [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_dynamic_rendering_local_read [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_fence_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_memory_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_external_semaphore_fd [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_format_feature_flags2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_fragment_shader_barycentric [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_fragment_shading_rate [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_get_memory_requirements2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_global_priority [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_image_format_list [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_imageless_framebuffer [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_incremental_present [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_index_type_uint8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_line_rasterization [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_load_store_op_none [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance1 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance10 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance2 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance3 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance4 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance5 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance6 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance7 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance8 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_maintenance9 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_map_memory2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_multiview [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_performance_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_binary [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_executable_properties [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_pipeline_library [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_id [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_id2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_wait [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_present_wait2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_push_descriptor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_ray_query [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_ray_tracing_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_ray_tracing_pipeline [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_ray_tracing_position_fetch [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_relaxed_block_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_robustness2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_sampler_mirror_clamp_to_edge [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_sampler_ycbcr_conversion [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_separate_depth_stencil_layouts [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_atomic_int64 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_clock [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_draw_parameters [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_expect_assume [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float16_int8 [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float_controls [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_float_controls2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_integer_dot_product [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_maximal_reconvergence [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_non_semantic_info [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_quad_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_relaxed_extended_instruction [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_extended_types [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_rotate [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_subgroup_uniform_control_flow [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_terminate_invocation [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_shader_untyped_pointers [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_spirv_1_4 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_storage_buffer_storage_class [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_swapchain_mutable_format [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_KHR_synchronization2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_timeline_semaphore [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_uniform_buffer_standard_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_variable_pointers [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_vertex_attribute_divisor [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_av1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_h264 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_h265 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_queue [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_decode_vp9 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_h264 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_h265 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_intra_refresh [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_quantization_map [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_queue [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_maintenance1 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_maintenance2 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_queue [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_vulkan_memory_model [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_workgroup_memory_explicit_layout [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_zero_initialize_workgroup_memory [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_MESA_image_alignment_control [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_NV_compute_shader_derivatives [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_VALVE_mutable_descriptor_type [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_VALVE_video_encode_rgb_conversion [enabled=0, external=0]
+[vulkan] Loaded device function vkDestroyDevice
+[vulkan] Loaded device function vkGetDeviceQueue
+[vulkan] Loaded device function vkQueueSubmit
+[vulkan] Loaded device function vkQueueWaitIdle
+[vulkan] Loaded device function vkDeviceWaitIdle
+[vulkan] Loaded device function vkAllocateMemory
+[vulkan] Loaded device function vkFreeMemory
+[vulkan] Loaded device function vkMapMemory
+[vulkan] Loaded device function vkUnmapMemory
+[vulkan] Loaded device function vkFlushMappedMemoryRanges
+[vulkan] Loaded device function vkInvalidateMappedMemoryRanges
+[vulkan] Loaded device function vkGetDeviceMemoryCommitment
+[vulkan] Loaded device function vkBindBufferMemory
+[vulkan] Loaded device function vkBindImageMemory
+[vulkan] Loaded device function vkGetBufferMemoryRequirements
+[vulkan] Loaded device function vkGetImageMemoryRequirements
+[vulkan] Loaded device function vkGetImageSparseMemoryRequirements
+[vulkan] Loaded device function vkQueueBindSparse
+[vulkan] Loaded device function vkCreateFence
+[vulkan] Loaded device function vkDestroyFence
+[vulkan] Loaded device function vkResetFences
+[vulkan] Loaded device function vkGetFenceStatus
+[vulkan] Loaded device function vkWaitForFences
+[vulkan] Loaded device function vkCreateSemaphore
+[vulkan] Loaded device function vkDestroySemaphore
+[vulkan] Loaded device function vkCreateEvent
+[vulkan] Loaded device function vkDestroyEvent
+[vulkan] Loaded device function vkGetEventStatus
+[vulkan] Loaded device function vkSetEvent
+[vulkan] Loaded device function vkResetEvent
+[vulkan] Loaded device function vkCreateQueryPool
+[vulkan] Loaded device function vkDestroyQueryPool
+[vulkan] Loaded device function vkGetQueryPoolResults
+[vulkan] Loaded device function vkCreateBuffer
+[vulkan] Loaded device function vkDestroyBuffer
+[vulkan] Loaded device function vkCreateBufferView
+[vulkan] Loaded device function vkDestroyBufferView
+[vulkan] Loaded device function vkCreateImage
+[vulkan] Loaded device function vkDestroyImage
+[vulkan] Loaded device function vkGetImageSubresourceLayout
+[vulkan] Loaded device function vkCreateImageView
+[vulkan] Loaded device function vkDestroyImageView
+[vulkan] Loaded device function vkCreateShaderModule
+[vulkan] Loaded device function vkDestroyShaderModule
+[vulkan] Loaded device function vkCreatePipelineCache
+[vulkan] Loaded device function vkDestroyPipelineCache
+[vulkan] Loaded device function vkGetPipelineCacheData
+[vulkan] Loaded device function vkMergePipelineCaches
+[vulkan] Loaded device function vkCreateGraphicsPipelines
+[vulkan] Loaded device function vkCreateComputePipelines
+[vulkan] Loaded device function vkDestroyPipeline
+[vulkan] Loaded device function vkCreatePipelineLayout
+[vulkan] Loaded device function vkDestroyPipelineLayout
+[vulkan] Loaded device function vkCreateSampler
+[vulkan] Loaded device function vkDestroySampler
+[vulkan] Loaded device function vkCreateDescriptorSetLayout
+[vulkan] Loaded device function vkDestroyDescriptorSetLayout
+[vulkan] Loaded device function vkCreateDescriptorPool
+[vulkan] Loaded device function vkDestroyDescriptorPool
+[vulkan] Loaded device function vkResetDescriptorPool
+[vulkan] Loaded device function vkAllocateDescriptorSets
+[vulkan] Loaded device function vkFreeDescriptorSets
+[vulkan] Loaded device function vkUpdateDescriptorSets
+[vulkan] Loaded device function vkCreateFramebuffer
+[vulkan] Loaded device function vkDestroyFramebuffer
+[vulkan] Loaded device function vkCreateRenderPass
+[vulkan] Loaded device function vkDestroyRenderPass
+[vulkan] Loaded device function vkGetRenderAreaGranularity
+[vulkan] Loaded device function vkCreateCommandPool
+[vulkan] Loaded device function vkDestroyCommandPool
+[vulkan] Loaded device function vkResetCommandPool
+[vulkan] Loaded device function vkAllocateCommandBuffers
+[vulkan] Loaded device function vkFreeCommandBuffers
+[vulkan] Loaded device function vkBeginCommandBuffer
+[vulkan] Loaded device function vkEndCommandBuffer
+[vulkan] Loaded device function vkResetCommandBuffer
+[vulkan] Loaded device function vkCmdBindPipeline
+[vulkan] Loaded device function vkCmdSetViewport
+[vulkan] Loaded device function vkCmdSetScissor
+[vulkan] Loaded device function vkCmdSetLineWidth
+[vulkan] Loaded device function vkCmdSetDepthBias
+[vulkan] Loaded device function vkCmdSetBlendConstants
+[vulkan] Loaded device function vkCmdSetDepthBounds
+[vulkan] Loaded device function vkCmdSetStencilCompareMask
+[vulkan] Loaded device function vkCmdSetStencilWriteMask
+[vulkan] Loaded device function vkCmdSetStencilReference
+[vulkan] Loaded device function vkCmdBindDescriptorSets
+[vulkan] Loaded device function vkCmdBindIndexBuffer
+[vulkan] Loaded device function vkCmdBindVertexBuffers
+[vulkan] Loaded device function vkCmdDraw
+[vulkan] Loaded device function vkCmdDrawIndexed
+[vulkan] Loaded device function vkCmdDrawIndirect
+[vulkan] Loaded device function vkCmdDrawIndexedIndirect
+[vulkan] Loaded device function vkCmdDispatch
+[vulkan] Loaded device function vkCmdDispatchIndirect
+[vulkan] Loaded device function vkCmdCopyBuffer
+[vulkan] Loaded device function vkCmdCopyImage
+[vulkan] Loaded device function vkCmdBlitImage
+[vulkan] Loaded device function vkCmdCopyBufferToImage
+[vulkan] Loaded device function vkCmdCopyImageToBuffer
+[vulkan] Loaded device function vkCmdUpdateBuffer
+[vulkan] Loaded device function vkCmdFillBuffer
+[vulkan] Loaded device function vkCmdClearColorImage
+[vulkan] Loaded device function vkCmdClearDepthStencilImage
+[vulkan] Loaded device function vkCmdClearAttachments
+[vulkan] Loaded device function vkCmdResolveImage
+[vulkan] Loaded device function vkCmdSetEvent
+[vulkan] Loaded device function vkCmdResetEvent
+[vulkan] Loaded device function vkCmdWaitEvents
+[vulkan] Loaded device function vkCmdPipelineBarrier
+[vulkan] Loaded device function vkCmdBeginQuery
+[vulkan] Loaded device function vkCmdEndQuery
+[vulkan] Loaded device function vkCmdResetQueryPool
+[vulkan] Loaded device function vkCmdWriteTimestamp
+[vulkan] Loaded device function vkCmdCopyQueryPoolResults
+[vulkan] Loaded device function vkCmdPushConstants
+[vulkan] Loaded device function vkCmdBeginRenderPass
+[vulkan] Loaded device function vkCmdNextSubpass
+[vulkan] Loaded device function vkCmdEndRenderPass
+[vulkan] Loaded device function vkCmdExecuteCommands
+[vulkan] Loaded device function vkGetImageMemoryRequirements2KHR
+[vulkan] Loaded device function vkGetBufferMemoryRequirements2KHR
+[vulkan] Loaded device function vkGetImageSparseMemoryRequirements2KHR
+[vulkan] Loaded device function vkCreateDescriptorUpdateTemplateKHR
+[vulkan] Loaded device function vkDestroyDescriptorUpdateTemplateKHR
+[vulkan] Loaded device function vkUpdateDescriptorSetWithTemplateKHR
+[vulkan] Loaded device function vkCmdBeginRenderPass2KHR
+[vulkan] Loaded device function vkCmdEndRenderPass2KHR
+[vulkan] Loaded device function vkCmdNextSubpass2KHR
+[vulkan] Loaded device function vkCreateRenderPass2KHR
+[vulkan] Loaded device function vkCmdSetVertexInputEXT
+[vulkan] Loaded device function vkCmdSetFragmentShadingRateKHR
+[vulkan] Failed to load device function vkGetFramebufferTilePropertiesQCOM
+[vulkan] Loaded instance function vkGetFramebufferTilePropertiesQCOM
+[vulkan] Failed to load device function vkDebugMarkerSetObjectTagEXT
+[vulkan] Loaded instance function vkDebugMarkerSetObjectTagEXT
+[vulkan] Failed to load device function vkDebugMarkerSetObjectNameEXT
+[vulkan] Loaded instance function vkDebugMarkerSetObjectNameEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerBeginEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerBeginEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerEndEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerEndEXT
+[vulkan] Failed to load device function vkCmdDebugMarkerInsertEXT
+[vulkan] Loaded instance function vkCmdDebugMarkerInsertEXT
+Vulkan API version 1.1.0 (1.4.335 supported by driver, 1.1.0 requested)
+Vulkan vendor=[ATI] id=[1002]
+Vulkan renderer=[AMD Radeon 610M (RADV RAPHAEL_MENDOCINO)] id=[1506]
+Vulkan device type 1
+Vulkan driverversion=[26.0.8 (0x06800008)] uint=[109051912]
+Vulkan driverLibraryString=[radv (3), Mesa 26.0.8-1ubuntu0.3]
+Vulkan PSO: Cache data successfully loaded [size=12292,path=/tmp/DefaultCompany/Proto andada/vulkan_pso_cache.bin]
+Initialize mono
+Mono path[0] = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/Managed'
+Mono path[1] = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
+Mono config path = '/home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56270
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 0.003223 seconds.
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.934 seconds
+Domain Reload Profiling: 1708ms
+	BeginReloadAssembly (152ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (116ms)
+	LoadAllAssembliesAndSetupDomain (476ms)
+		LoadAssemblies (150ms)
+		AnalyzeDomain (351ms)
+			TypeCache.Refresh (349ms)
+				TypeCache.ScanAssembly (326ms)
+	FinalizeReload (935ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (145ms)
+			ProcessInitializeOnLoadAttributes (147ms)
+			ProcessInitializeOnLoadMethodAttributes (470ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4673335684671-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Curl error 3: URL rejected: Error
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 2.25 ms, found 1 plugins.
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.270 seconds
+Domain Reload Profiling: 4334ms
+	BeginReloadAssembly (376ms)
+		DisableScriptedObjects (18ms)
+		CreateAndSetChildDomain (82ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (111ms)
+	LoadAllAssembliesAndSetupDomain (1519ms)
+		LoadAssemblies (715ms)
+		AnalyzeDomain (749ms)
+			TypeCache.Refresh (554ms)
+				TypeCache.ScanAssembly (518ms)
+			BuildScriptInfoCaches (180ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (2273ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (211ms)
+			ProcessInitializeOnLoadAttributes (1047ms)
+			ProcessInitializeOnLoadMethodAttributes (650ms)
+			AfterProcessingInitializeOnLoad (14ms)
+		AwakeInstancesAfterBackupRestoration (18ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+AutoLocale: current locale expects 'C' but got 'en_US.UTF-8'Launched and connected shader compiler UnityShaderCompiler after 0.03 seconds
+Curl error 3: URL rejected: Error
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7768 unused Assets / (8.3 MB). Loaded Objects now: 8851.
+Memory consumption went from 220.7 MB to 212.4 MB.
+Total: 22.062608 ms (FindLiveObjects: 1.219318 ms CreateObjectMapping: 2.236988 ms MarkObjects: 10.395656 ms  DeleteObjects: 8.208542 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:15.49933Z
+  Time since last request: 14813.89785655299966 seconds.
+  importAddress: GUID: 1a5c9f2f144a80c48a198320782bae01 - Path: Assets/TileSets/HousePalette/TilesetHouse_0.asset - Importer: PreviewImporter
+Importing 'GUID: 1a5c9f2f144a80c48a198320782bae01 - Path: Assets/TileSets/HousePalette/TilesetHouse_0.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1a5c9f2f144a80c48a198320782bae01' -> (Import Result ID: 'e648ab8adc91336f73aed83a6a3dd1b2') in 0.168 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=66521d5e518b468e555be50043fb67df DependenciesID=401c65fd9f02b72c21a35c13bbf0ca59 StaticDependenciesID=3e297108b8ce3f334628428fc55c96c4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:15.692285Z
+  Time since last request: 0.000076284 seconds.
+  importAddress: GUID: 3c4f3c2fa6b9ae649ab956b7e6f0ebf9 - Path: Assets/TileSets/HousePalette/TilesetHouse_11.asset - Importer: PreviewImporter
+Importing 'GUID: 3c4f3c2fa6b9ae649ab956b7e6f0ebf9 - Path: Assets/TileSets/HousePalette/TilesetHouse_11.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3c4f3c2fa6b9ae649ab956b7e6f0ebf9' -> (Import Result ID: 'b8209a5d84ff42a7369e8b5c0ce80272') in 0.048 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c072997c261b666a3e864ad620c9b9d3 DependenciesID=875f405d7765fa313b2f7c5b50803765 StaticDependenciesID=e2bb158896e99e2e6ff66ea4f9c2735c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:15.770798Z
+  Time since last request: 0.000542458 seconds.
+  importAddress: GUID: cb2e09a4fa264e147b0102130545d8b1 - Path: Assets/TileSets/HousePalette/TilesetHouse_28.asset - Importer: PreviewImporter
+Importing 'GUID: cb2e09a4fa264e147b0102130545d8b1 - Path: Assets/TileSets/HousePalette/TilesetHouse_28.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cb2e09a4fa264e147b0102130545d8b1' -> (Import Result ID: 'c495c7191bb7ecc702d38ff83a947892') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ccfd7e9917c57565feb03a126d82669 DependenciesID=5f283f9b2aa2d506f98e798ac88444eb StaticDependenciesID=efcf339903910a5bec7943368bcb5e37 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:15.810495Z
+  Time since last request: 0.000666881 seconds.
+  importAddress: GUID: 03e6dbbecf4b1de478126d2db3aa1ac7 - Path: Assets/TileSets/HousePalette/TilesetHouse_49.asset - Importer: PreviewImporter
+Importing 'GUID: 03e6dbbecf4b1de478126d2db3aa1ac7 - Path: Assets/TileSets/HousePalette/TilesetHouse_49.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 03e6dbbecf4b1de478126d2db3aa1ac7' -> (Import Result ID: '706fd899aed5ea8a1629080d78ede967') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0926e85ae72b325a2fffe3c552b97f7e DependenciesID=48e0497d2a7ff30ea38956fd44b5a748 StaticDependenciesID=43505ec3b1b625429fbfed0917962181 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:15.864422Z
+  Time since last request: 0.000331802 seconds.
+  importAddress: GUID: 4c1db07ea3df6ef4f995b9fd916c4924 - Path: Assets/TileSets/HousePalette/TilesetHouse_21.asset - Importer: PreviewImporter
+Importing 'GUID: 4c1db07ea3df6ef4f995b9fd916c4924 - Path: Assets/TileSets/HousePalette/TilesetHouse_21.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4c1db07ea3df6ef4f995b9fd916c4924' -> (Import Result ID: '2370987becd6fd84746e08847c993379') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c0064be9cb467c0066c10d9927528fa DependenciesID=c5657e867185dbb435629e6de92c8813 StaticDependenciesID=e2acfda1e8c7d895f64c1f7419d51f08 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:15.919332Z
+  Time since last request: 0.000905459 seconds.
+  importAddress: GUID: 00affa0d32df24e4b8295a68061dd7a7 - Path: Assets/TileSets/HousePalette/TilesetHouse_50.asset - Importer: PreviewImporter
+Importing 'GUID: 00affa0d32df24e4b8295a68061dd7a7 - Path: Assets/TileSets/HousePalette/TilesetHouse_50.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 00affa0d32df24e4b8295a68061dd7a7' -> (Import Result ID: '089e406896f98b81f9d3c5e858bcba07') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=44e9a677c628ad7a65c51da249efd34a DependenciesID=36e3597edccec9f5550e5be223a9df52 StaticDependenciesID=0ffe3ae1697c0ccfa6964dfda503badf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:15.957693Z
+  Time since last request: 0.00099677 seconds.
+  importAddress: GUID: ed3e2ec9ccdbc0047a9107b56d222879 - Path: Assets/TileSets/HousePalette/TilesetHouse_46.asset - Importer: PreviewImporter
+Importing 'GUID: ed3e2ec9ccdbc0047a9107b56d222879 - Path: Assets/TileSets/HousePalette/TilesetHouse_46.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ed3e2ec9ccdbc0047a9107b56d222879' -> (Import Result ID: 'f6097e1319bcd560ab120f6ecebcaf9f') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bf434f09b7041cb16dda2bd4d12bfca8 DependenciesID=2702e230e5ff71085bd1b7550754e1fe StaticDependenciesID=a09749f3d858fea37260cb25fe95d568 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.001325Z
+  Time since last request: 0.001117136 seconds.
+  importAddress: GUID: ad1525355280db34f8fdd63b7740dd3a - Path: Assets/TileSets/HousePalette/TilesetHouse_38.asset - Importer: PreviewImporter
+Importing 'GUID: ad1525355280db34f8fdd63b7740dd3a - Path: Assets/TileSets/HousePalette/TilesetHouse_38.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ad1525355280db34f8fdd63b7740dd3a' -> (Import Result ID: '8be535061e6fc544b2496c943f4c80af') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f558bf9efe67b1d48677eeeb4a571c6e DependenciesID=3c1ac686e16ec8b26b3e000fd53ea82c StaticDependenciesID=e6654d1995461c77cfda919ef41cd2ad 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.063248Z
+  Time since last request: 0.000459723 seconds.
+  importAddress: GUID: b69696085f53b1c448ac150c0a73d595 - Path: Assets/TileSets/HousePalette/TilesetHouse_29.asset - Importer: PreviewImporter
+Importing 'GUID: b69696085f53b1c448ac150c0a73d595 - Path: Assets/TileSets/HousePalette/TilesetHouse_29.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b69696085f53b1c448ac150c0a73d595' -> (Import Result ID: '51b614706a19411453fb5a13c3dfe1aa') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2af0e4f1dbabbbdc5ebbcb1f087fc90c DependenciesID=008d54c3996712bd0b3037f10331abf4 StaticDependenciesID=b7e7d1b53f67e10896e55b4a79a1fc40 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.103505Z
+  Time since last request: 0.000594615 seconds.
+  importAddress: GUID: a320c08d09abb4746991508cf61dc7ad - Path: Assets/TileSets/HousePalette/TilesetHouse_6.asset - Importer: PreviewImporter
+Importing 'GUID: a320c08d09abb4746991508cf61dc7ad - Path: Assets/TileSets/HousePalette/TilesetHouse_6.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a320c08d09abb4746991508cf61dc7ad' -> (Import Result ID: '6f58e4da8fc487502347d1f98cea878a') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4599079b82bd6bb1a785c7bdeea46d63 DependenciesID=f70def6ea248de5087971511c51bec85 StaticDependenciesID=91db33dd62892f3f190ee9be7cef8991 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.164402Z
+  Time since last request: 0.000430478 seconds.
+  importAddress: GUID: 85afda4acf15e574ca55c1b2a66404af - Path: Assets/TileSets/HousePalette/TilesetHouse_1.asset - Importer: PreviewImporter
+Importing 'GUID: 85afda4acf15e574ca55c1b2a66404af - Path: Assets/TileSets/HousePalette/TilesetHouse_1.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 85afda4acf15e574ca55c1b2a66404af' -> (Import Result ID: '8516413c6ebd15b535e96fedf04a3d80') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e6787a80843632bee16ae5cb5675ee8c DependenciesID=187eb08175677e8fdccfd4bf8848bc3b StaticDependenciesID=92ce5b8658b9f38623f1b472edd4ce38 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.201431Z
+  Time since last request: 0.000526458 seconds.
+  importAddress: GUID: a69fb7d5372b7c642805992aaece32df - Path: Assets/TileSets/HousePalette/TilesetHouse_14.asset - Importer: PreviewImporter
+Importing 'GUID: a69fb7d5372b7c642805992aaece32df - Path: Assets/TileSets/HousePalette/TilesetHouse_14.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a69fb7d5372b7c642805992aaece32df' -> (Import Result ID: '0aa99425f81cbd2b16be40e990880de1') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=59a1d05ee885d33a8d2d76b44caf7d9e DependenciesID=adb357f6a9fe5be0f2e502d8f2a42b49 StaticDependenciesID=e4638ccb510ed0604e6bf6aa3d5fee07 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.237249Z
+  Time since last request: 0.000262273 seconds.
+  importAddress: GUID: 858e9e3212123f6488054f680de6f9a1 - Path: Assets/TileSets/HousePalette/TilesetHouse_22.asset - Importer: PreviewImporter
+Importing 'GUID: 858e9e3212123f6488054f680de6f9a1 - Path: Assets/TileSets/HousePalette/TilesetHouse_22.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 858e9e3212123f6488054f680de6f9a1' -> (Import Result ID: '0f19ae7ad95e6d06cf9119061fe641a2') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bfbcab4bb281ef518ddf1f53f3f75ba4 DependenciesID=dde753938da8eb5816475de3a971ed21 StaticDependenciesID=274bab7792c08412970c6336b4e2ce6f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.292399Z
+  Time since last request: 0.000431781 seconds.
+  importAddress: GUID: b4bba3b4c0896b34eb353fa1a2ce9877 - Path: Assets/TileSets/HousePalette/TilesetHouse_41.asset - Importer: PreviewImporter
+Importing 'GUID: b4bba3b4c0896b34eb353fa1a2ce9877 - Path: Assets/TileSets/HousePalette/TilesetHouse_41.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b4bba3b4c0896b34eb353fa1a2ce9877' -> (Import Result ID: 'b06efee22790572ac98bd944600e6556') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7ef096e6fc1a94e0ab8afb0ab013db35 DependenciesID=8e85fdfde7c53851771d2cfdc4caba38 StaticDependenciesID=d9f6c7052bfd4e1e819dcc725bced780 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.335738Z
+  Time since last request: 0.000364584 seconds.
+  importAddress: GUID: 0dd152d1baa77a546aa35d425907b0c7 - Path: Assets/TileSets/HousePalette/TilesetHouse_37.asset - Importer: PreviewImporter
+Importing 'GUID: 0dd152d1baa77a546aa35d425907b0c7 - Path: Assets/TileSets/HousePalette/TilesetHouse_37.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0dd152d1baa77a546aa35d425907b0c7' -> (Import Result ID: '844a6ae0a528e8290247aeb74a46a6a7') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a15ac00c45ee60cfdc5ad76090c88e16 DependenciesID=9c0a372f052d4a1f3bff9f079011fcd8 StaticDependenciesID=3c619efdd6a9b85ad64fdfb85c5d0938 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.393443Z
+  Time since last request: 0.016204736 seconds.
+  importAddress: GUID: a889bf3ef8d261241ab72fa98e5e4188 - Path: Assets/TileSets/HousePalette/TilesetHouse_27.asset - Importer: PreviewImporter
+Importing 'GUID: a889bf3ef8d261241ab72fa98e5e4188 - Path: Assets/TileSets/HousePalette/TilesetHouse_27.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a889bf3ef8d261241ab72fa98e5e4188' -> (Import Result ID: '7bfeae6281a0f727d798b87d8b8c7318') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a5b66613de1de63e6b6cb6cfd08509ee DependenciesID=3d53eecb1e73bd8eddf6024c62bd1c43 StaticDependenciesID=ead685e7d0dd44aff3508c40a16456e1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.437801Z
+  Time since last request: 0.0003788 seconds.
+  importAddress: GUID: bf07d397ff612a54cbf7227e26dd9184 - Path: Assets/TileSets/HousePalette/TilesetHouse_18.asset - Importer: PreviewImporter
+Importing 'GUID: bf07d397ff612a54cbf7227e26dd9184 - Path: Assets/TileSets/HousePalette/TilesetHouse_18.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bf07d397ff612a54cbf7227e26dd9184' -> (Import Result ID: 'b795f7c80854efa173069a7bef26168c') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0459de97125151cbc9e58ee33bcb8481 DependenciesID=e1259faa0014430ad630bc68662b624e StaticDependenciesID=74fbe68a228855428ecd915a81b91749 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.893172Z
+  Time since last request: 0.41418597 seconds.
+  importAddress: GUID: 42effa90c47919842bcf62e296840b00 - Path: Assets/TileSets/HousePalette/TilesetHouse_61.asset - Importer: PreviewImporter
+Importing 'GUID: 42effa90c47919842bcf62e296840b00 - Path: Assets/TileSets/HousePalette/TilesetHouse_61.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 42effa90c47919842bcf62e296840b00' -> (Import Result ID: '836917037bdc6494dc63fbed89d511fd') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=65b33a492dd1ad7d06123971524447ff DependenciesID=9265e3ddca73fff2a5d40818af9a30c4 StaticDependenciesID=8e829b86f4de0783a64122c7ebe54f2f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.921316Z
+  Time since last request: 0.000257984 seconds.
+  importAddress: GUID: 59bb6ddfaf908a6448a5e91abda2f062 - Path: Assets/TileSets/HousePalette/TilesetHouse_71.asset - Importer: PreviewImporter
+Importing 'GUID: 59bb6ddfaf908a6448a5e91abda2f062 - Path: Assets/TileSets/HousePalette/TilesetHouse_71.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 59bb6ddfaf908a6448a5e91abda2f062' -> (Import Result ID: '1d90fb9c50b82f28a89b135c65f319d1') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4772c1f6793f43717bb8e439d4291702 DependenciesID=9c1e300101a6d68190128afcc1c9de0d StaticDependenciesID=495f952f9c7059e306e5880164a436c8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.949538Z
+  Time since last request: 0.000206338 seconds.
+  importAddress: GUID: b29a761f173a584459aa4f36fbf49095 - Path: Assets/TileSets/HousePalette/TilesetHouse_81.asset - Importer: PreviewImporter
+Importing 'GUID: b29a761f173a584459aa4f36fbf49095 - Path: Assets/TileSets/HousePalette/TilesetHouse_81.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b29a761f173a584459aa4f36fbf49095' -> (Import Result ID: '08481e173f3fffe5a40f8f936fb2bdbc') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4079ca9e5e154ba8e625ca5e311e4b8e DependenciesID=86bae1cd074fe30f9e2485ab8b30fc16 StaticDependenciesID=c73e3c79903941e947392ce544cb6a00 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:16.981167Z
+  Time since last request: 0.000749216 seconds.
+  importAddress: GUID: f66fd60376c06ed4e8187eda3bbbfa43 - Path: Assets/TileSets/HousePalette/TilesetHouse_117.asset - Importer: PreviewImporter
+Importing 'GUID: f66fd60376c06ed4e8187eda3bbbfa43 - Path: Assets/TileSets/HousePalette/TilesetHouse_117.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f66fd60376c06ed4e8187eda3bbbfa43' -> (Import Result ID: 'be2b0d11702d5c9195104d00af72f5c2') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=72ec9e4f5cf777478b033a00170acfcb DependenciesID=2805790a22eeca739f3d261ede29ee8a StaticDependenciesID=b2e16e25a4a14f15db5a9ec961daf9c8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.015477Z
+  Time since last request: 0.000655711 seconds.
+  importAddress: GUID: 36d535a33baa2714eba23aad8aadc706 - Path: Assets/TileSets/HousePalette/TilesetHouse_135.asset - Importer: PreviewImporter
+Importing 'GUID: 36d535a33baa2714eba23aad8aadc706 - Path: Assets/TileSets/HousePalette/TilesetHouse_135.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 36d535a33baa2714eba23aad8aadc706' -> (Import Result ID: '309c44394812e3599abbd3ebf8f0f620') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cba46f2b340a4344306acfd6be4ded1c DependenciesID=2f3408931b1fb6cac7f02ff4a921e548 StaticDependenciesID=3fb2594a0ba59f691c6f1a932de5abf6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.049095Z
+  Time since last request: 0.0014282 seconds.
+  importAddress: GUID: 2cf36a6e71e474d459522bbdc5c764e6 - Path: Assets/TileSets/HousePalette/TilesetHouse_139.asset - Importer: PreviewImporter
+Importing 'GUID: 2cf36a6e71e474d459522bbdc5c764e6 - Path: Assets/TileSets/HousePalette/TilesetHouse_139.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2cf36a6e71e474d459522bbdc5c764e6' -> (Import Result ID: '95fd3d5b258ff2d37ffada9bac7b1c99') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=58ca9a6a5969ba0fb9caaab0791c0d2e DependenciesID=15c31e615217f06fb535c8135edcba8b StaticDependenciesID=b02cea396736b46bc457c004eaed9792 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.081855Z
+  Time since last request: 0.000427573 seconds.
+  importAddress: GUID: d179c9a2206ad754b8e82b6576f2a916 - Path: Assets/TileSets/HousePalette/TilesetHouse_161.asset - Importer: PreviewImporter
+Importing 'GUID: d179c9a2206ad754b8e82b6576f2a916 - Path: Assets/TileSets/HousePalette/TilesetHouse_161.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d179c9a2206ad754b8e82b6576f2a916' -> (Import Result ID: '1981d1297f99f81a72a2b42506669268') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=25985b5220aeef309cb780684e9696d5 DependenciesID=5b94ae0a1b0b6ec1e5a4e4f8721d4ff6 StaticDependenciesID=ae7cc58db26b428993fdffdc3351ccb9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.11364Z
+  Time since last request: 0.000727394 seconds.
+  importAddress: GUID: da1e0d15f0994d748aebc86439a1afcb - Path: Assets/TileSets/HousePalette/TilesetHouse_177.asset - Importer: PreviewImporter
+Importing 'GUID: da1e0d15f0994d748aebc86439a1afcb - Path: Assets/TileSets/HousePalette/TilesetHouse_177.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: da1e0d15f0994d748aebc86439a1afcb' -> (Import Result ID: 'e6bf69c13b6e9e2f1a33e284ddb9e3e2') in 0.045 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55ad3164e705406ea45095442a7cf3c3 DependenciesID=a8008170fac8909273dae1d881b06d53 StaticDependenciesID=0801e0b60f66c0e440ad32bc603140d0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.180277Z
+  Time since last request: 0.000451206 seconds.
+  importAddress: GUID: 44cdc5feb769eb74cb9dd0d814b9fee8 - Path: Assets/TileSets/HousePalette/TilesetHouse_97.asset - Importer: PreviewImporter
+Importing 'GUID: 44cdc5feb769eb74cb9dd0d814b9fee8 - Path: Assets/TileSets/HousePalette/TilesetHouse_97.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 44cdc5feb769eb74cb9dd0d814b9fee8' -> (Import Result ID: 'd06b82bcd865d59b50efad0d4f9b9568') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=121e01c2e2463d7be1934a8b47bc6a7f DependenciesID=ddab6e300bb4b0e6f6f3603ecc01deb1 StaticDependenciesID=7f78e8aa8de200ba0fa5f21c6153a4f8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.208373Z
+  Time since last request: 0.000662273 seconds.
+  importAddress: GUID: 81e1b1cf0b773f04bbc1f8dae7ff9292 - Path: Assets/TileSets/HousePalette/TilesetHouse_99.asset - Importer: PreviewImporter
+Importing 'GUID: 81e1b1cf0b773f04bbc1f8dae7ff9292 - Path: Assets/TileSets/HousePalette/TilesetHouse_99.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 81e1b1cf0b773f04bbc1f8dae7ff9292' -> (Import Result ID: '994c371cc480d6511468a00b6854267c') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34aebceb80f66e11fa37bfb8d53bbaa6 DependenciesID=f756fe67dd8fab087380039277d4d8b0 StaticDependenciesID=8ab65ebc60212163cfb7df6364583212 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.24038Z
+  Time since last request: 0.001553225 seconds.
+  importAddress: GUID: d8e797674d30ee846b93a2c0f8b0410c - Path: Assets/TileSets/HousePalette/TilesetHouse_209.asset - Importer: PreviewImporter
+Importing 'GUID: d8e797674d30ee846b93a2c0f8b0410c - Path: Assets/TileSets/HousePalette/TilesetHouse_209.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d8e797674d30ee846b93a2c0f8b0410c' -> (Import Result ID: '00a7ea4a75558df9ad27834c1149d5c1') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5b4456d454687f92a1bd314bf659bce4 DependenciesID=0c3c5ed7ef1c0b1dc8e2796229b7f40c StaticDependenciesID=14a4fe378394f299da2c946a95855a19 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.273852Z
+  Time since last request: 0.000396544 seconds.
+  importAddress: GUID: e47b060b03020644997bf36e9865cd51 - Path: Assets/TileSets/HousePalette/TilesetHouse_192.asset - Importer: PreviewImporter
+Importing 'GUID: e47b060b03020644997bf36e9865cd51 - Path: Assets/TileSets/HousePalette/TilesetHouse_192.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e47b060b03020644997bf36e9865cd51' -> (Import Result ID: '1309ff27d860cdf57a69ac965a11c69d') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5841d1cdd174ccad71fb03f9a4bec7c7 DependenciesID=27c3f5ac39e8fc47ba73a8f46fd4f7be StaticDependenciesID=0266f2b9372d706d97363c11d79ab268 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.306058Z
+  Time since last request: 0.000597712 seconds.
+  importAddress: GUID: 522d1f8e9da778a429f4d272c43cf139 - Path: Assets/TileSets/HousePalette/TilesetHouse_91.asset - Importer: PreviewImporter
+Importing 'GUID: 522d1f8e9da778a429f4d272c43cf139 - Path: Assets/TileSets/HousePalette/TilesetHouse_91.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 522d1f8e9da778a429f4d272c43cf139' -> (Import Result ID: '1a35b1092cce5e5debe49dfccf8556fc') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a3eaadbbc1cf82055f2472d6e55e9252 DependenciesID=92ea1b8399deaf0293f3c5317078205b StaticDependenciesID=6d7d31a7605a313adc3fdc3b37d8b046 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.336738Z
+  Time since last request: 0.0003516 seconds.
+  importAddress: GUID: 1981fa04fedebb142b79dbe29ea2fd79 - Path: Assets/TileSets/HousePalette/TilesetHouse_170.asset - Importer: PreviewImporter
+Importing 'GUID: 1981fa04fedebb142b79dbe29ea2fd79 - Path: Assets/TileSets/HousePalette/TilesetHouse_170.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1981fa04fedebb142b79dbe29ea2fd79' -> (Import Result ID: '4d44a9e5ba5bfab59c00cd213818997e') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6996864775656bdff1aece629dc2bc68 DependenciesID=45b6ac6e237f97a4633ba84e99238b55 StaticDependenciesID=40ee451318fc89cde6877a98e151fb38 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.367526Z
+  Time since last request: 0.00041021 seconds.
+  importAddress: GUID: e8d522796ed62e0429ec9c79d49a1aeb - Path: Assets/TileSets/HousePalette/TilesetHouse_174.asset - Importer: PreviewImporter
+Importing 'GUID: e8d522796ed62e0429ec9c79d49a1aeb - Path: Assets/TileSets/HousePalette/TilesetHouse_174.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e8d522796ed62e0429ec9c79d49a1aeb' -> (Import Result ID: 'f74c56aabff6f63e3230b0c7480edc3d') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d08930eab912f72f46020abf5304948c DependenciesID=458438690201b2eba75623fabe935739 StaticDependenciesID=6cc08e7b7ca19e229c7b37d4f964a02f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.40202Z
+  Time since last request: 0.000344927 seconds.
+  importAddress: GUID: e2493d09df5e14243a2bf8496c197b56 - Path: Assets/TileSets/HousePalette/TilesetHouse_162.asset - Importer: PreviewImporter
+Importing 'GUID: e2493d09df5e14243a2bf8496c197b56 - Path: Assets/TileSets/HousePalette/TilesetHouse_162.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e2493d09df5e14243a2bf8496c197b56' -> (Import Result ID: '43b442a11658b68996e4bdd4426bd8e6') in 0.044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=24d419ddf6c0986050d3355474ffbdfd DependenciesID=7f65be3a861e7963ce78a5102cdcc487 StaticDependenciesID=8da052ac92d7307f96e773c499995514 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.470122Z
+  Time since last request: 0.000535595 seconds.
+  importAddress: GUID: d9a8b64b96d862640a989d860042593d - Path: Assets/TileSets/HousePalette/TilesetHouse_163.asset - Importer: PreviewImporter
+Importing 'GUID: d9a8b64b96d862640a989d860042593d - Path: Assets/TileSets/HousePalette/TilesetHouse_163.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d9a8b64b96d862640a989d860042593d' -> (Import Result ID: '16ef9cd11b8365fdc0919844324d5d17') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cef8638fa9e34d26b0e54fd465ad7177 DependenciesID=de170d8db917a29268b42e7d58cdbba8 StaticDependenciesID=3ab38db9dff2a07cffe56b508b26b4ff 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.514912Z
+  Time since last request: 0.000548379 seconds.
+  importAddress: GUID: ac6d2fb72e9f0e14b82b68edc819e603 - Path: Assets/TileSets/HousePalette/TilesetHouse_244.asset - Importer: PreviewImporter
+Importing 'GUID: ac6d2fb72e9f0e14b82b68edc819e603 - Path: Assets/TileSets/HousePalette/TilesetHouse_244.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ac6d2fb72e9f0e14b82b68edc819e603' -> (Import Result ID: '32b09b2c216e46416b65d82c6c887129') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5b501e8828ba4d4610383c5b74bb1691 DependenciesID=d69d02ab7b4fb9ad14ae4f93cc9422da StaticDependenciesID=be2ea1bb6a26804ae09050ab314df041 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.571346Z
+  Time since last request: 0.000984888 seconds.
+  importAddress: GUID: d6a77f0f28f5cb4498c7d0dae27e3770 - Path: Assets/TileSets/HousePalette/TilesetHouse_194.asset - Importer: PreviewImporter
+Importing 'GUID: d6a77f0f28f5cb4498c7d0dae27e3770 - Path: Assets/TileSets/HousePalette/TilesetHouse_194.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d6a77f0f28f5cb4498c7d0dae27e3770' -> (Import Result ID: '1a2d563650c16493b3e449e6be26472c') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b74d73c2fa4ec1ef37aa7883b33e784a DependenciesID=1cdeafea9f3a4eb97d75edd1605b0367 StaticDependenciesID=77cc09359816ecdd35657ddb79a081c6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.616793Z
+  Time since last request: 0.0009377 seconds.
+  importAddress: GUID: 7c9ff4aeef239f9449bcb278f52873a8 - Path: Assets/TileSets/HousePalette/TilesetHouse_201.asset - Importer: PreviewImporter
+Importing 'GUID: 7c9ff4aeef239f9449bcb278f52873a8 - Path: Assets/TileSets/HousePalette/TilesetHouse_201.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7c9ff4aeef239f9449bcb278f52873a8' -> (Import Result ID: '100572a2a49fd7b2e5a06c236b9d3eee') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5e41bb9218058c23369b27236ddec2c4 DependenciesID=7881b4ae034034858e97111fae866858 StaticDependenciesID=22470e49b9174edd41135f7ac248d152 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.650217Z
+  Time since last request: 0.000393248 seconds.
+  importAddress: GUID: 8c4d279cce8f19843877a2fe2fb0c117 - Path: Assets/TileSets/HousePalette/TilesetHouse_126.asset - Importer: PreviewImporter
+Importing 'GUID: 8c4d279cce8f19843877a2fe2fb0c117 - Path: Assets/TileSets/HousePalette/TilesetHouse_126.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8c4d279cce8f19843877a2fe2fb0c117' -> (Import Result ID: '06e0d17218fa1533422f480eb73a92a9') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d905752e57fafa08fa33cb738fbef21a DependenciesID=dba916682b8084a60c3e17faa063da34 StaticDependenciesID=238d20352b8fd711b3437349675ad953 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.696092Z
+  Time since last request: 0.000722726 seconds.
+  importAddress: GUID: cede8d46d0df68148b1a37773ae5a0e2 - Path: Assets/TileSets/HousePalette/TilesetHouse_121.asset - Importer: PreviewImporter
+Importing 'GUID: cede8d46d0df68148b1a37773ae5a0e2 - Path: Assets/TileSets/HousePalette/TilesetHouse_121.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cede8d46d0df68148b1a37773ae5a0e2' -> (Import Result ID: '005d7b7cb44e6d11b39c50f66dd482b6') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=720ddd9c1866090e81302a5d7c77a150 DependenciesID=4f6d7e35df29ffa81a50b3ed0a0884e8 StaticDependenciesID=3ddac38684d16c771d950014e9df95b6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.730976Z
+  Time since last request: 0.00104443 seconds.
+  importAddress: GUID: 99f821e71bbe090419ec6b0c7d0dccfc - Path: Assets/TileSets/HousePalette/TilesetHouse_140.asset - Importer: PreviewImporter
+Importing 'GUID: 99f821e71bbe090419ec6b0c7d0dccfc - Path: Assets/TileSets/HousePalette/TilesetHouse_140.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 99f821e71bbe090419ec6b0c7d0dccfc' -> (Import Result ID: '37bea31255274883d3af20e1a85c68ef') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0fb2285608ab81b3db99d30f52a5a993 DependenciesID=e465a09cb01cbe32da5e4076c5f4673a StaticDependenciesID=7ef21fb21c482ecf517201b6d4d5e6bb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.791722Z
+  Time since last request: 0.000618029 seconds.
+  importAddress: GUID: c76964ca1cc5c1441b2e299fd16250de - Path: Assets/TileSets/HousePalette/TilesetHouse_149.asset - Importer: PreviewImporter
+Importing 'GUID: c76964ca1cc5c1441b2e299fd16250de - Path: Assets/TileSets/HousePalette/TilesetHouse_149.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c76964ca1cc5c1441b2e299fd16250de' -> (Import Result ID: '1d557cc5647b7b27ae561918669f0a6d') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16f688745cc21789c5b8baa70e233dba DependenciesID=113eab503a64dbcc378eb96e9ffa6003 StaticDependenciesID=0c3aa10bb776273ed2800fa97b50ec31 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.829246Z
+  Time since last request: 0.00054889 seconds.
+  importAddress: GUID: 72038e3a41118f842b0d0f82cf05c5a0 - Path: Assets/TileSets/HousePalette/TilesetHouse_214.asset - Importer: PreviewImporter
+Importing 'GUID: 72038e3a41118f842b0d0f82cf05c5a0 - Path: Assets/TileSets/HousePalette/TilesetHouse_214.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 72038e3a41118f842b0d0f82cf05c5a0' -> (Import Result ID: '3cb8cdfb008d6a9432b8296fb204fe8a') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b1fe8e05f8daee7f8f7cb1b57cf5cf06 DependenciesID=a74b616ab74587afbd32ca19331685f1 StaticDependenciesID=dd4059d0f71067bb6daa8c920f005564 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.860863Z
+  Time since last request: 0.001057755 seconds.
+  importAddress: GUID: 3b5fa0a9ccdda14458f4997cd9b3ad16 - Path: Assets/TileSets/HousePalette/TilesetHouse_230.asset - Importer: PreviewImporter
+Importing 'GUID: 3b5fa0a9ccdda14458f4997cd9b3ad16 - Path: Assets/TileSets/HousePalette/TilesetHouse_230.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3b5fa0a9ccdda14458f4997cd9b3ad16' -> (Import Result ID: '8f08acb92ca026400b1d5d84e218bde9') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2b7c7720bc50f2ea76ffa6d54764fc20 DependenciesID=d3e4894b0ada3858025a8dc7df413891 StaticDependenciesID=d229f72a484fcf34439e510388150bb9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.90972Z
+  Time since last request: 0.000229801 seconds.
+  importAddress: GUID: 25bec9a317fac244181822d4bf36fd06 - Path: Assets/TileSets/HousePalette/TilesetHouse_159.asset - Importer: PreviewImporter
+Importing 'GUID: 25bec9a317fac244181822d4bf36fd06 - Path: Assets/TileSets/HousePalette/TilesetHouse_159.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 25bec9a317fac244181822d4bf36fd06' -> (Import Result ID: '9521e2a6366f0b429379f29baabc0208') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=38af28d6ec3cbebd52c68817dc45ab13 DependenciesID=90a401ab7b4f4ac23f8d517ba5e9aee2 StaticDependenciesID=e0f8e7618f55f10a14631ec35dd27d8c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.950643Z
+  Time since last request: 0.000779192 seconds.
+  importAddress: GUID: bb16df0737b9fa94daec7bc5f35a00ee - Path: Assets/TileSets/HousePalette/TilesetHouse_198.asset - Importer: PreviewImporter
+Importing 'GUID: bb16df0737b9fa94daec7bc5f35a00ee - Path: Assets/TileSets/HousePalette/TilesetHouse_198.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bb16df0737b9fa94daec7bc5f35a00ee' -> (Import Result ID: 'f950a165b3272af8fd9202b0723462a3') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ffdf75da5e2a8f86ff2f40af8fe56c6e DependenciesID=19716750ac5e82fb2b427fb0a85f4d1f StaticDependenciesID=9ff4e63dc5dd1daecc7137c1da70e88c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:17.993658Z
+  Time since last request: 0.000361599 seconds.
+  importAddress: GUID: c7028d9349ec56b48ae51fbfcd7d6320 - Path: Assets/TileSets/HousePalette/TilesetHouse_148.asset - Importer: PreviewImporter
+Importing 'GUID: c7028d9349ec56b48ae51fbfcd7d6320 - Path: Assets/TileSets/HousePalette/TilesetHouse_148.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c7028d9349ec56b48ae51fbfcd7d6320' -> (Import Result ID: 'ca6771973c4a9745285796bb9e18c20b') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cf78b25b5a66c85a838571c5f2c460c3 DependenciesID=ff1e63b700f0509d06c11718ede8034a StaticDependenciesID=55af6ac9acfefa6ee095c546a6e107fe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:18.040505Z
+  Time since last request: 0.000743785 seconds.
+  importAddress: GUID: 43ec024356b33464c98d01c277c3adda - Path: Assets/TileSets/HousePalette/TilesetHouse_133.asset - Importer: PreviewImporter
+Importing 'GUID: 43ec024356b33464c98d01c277c3adda - Path: Assets/TileSets/HousePalette/TilesetHouse_133.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 43ec024356b33464c98d01c277c3adda' -> (Import Result ID: 'a18700ddb34c3e91b59d8da0a1d3a524') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e9272643021e217c38678578f44f27e DependenciesID=e69f1b116758132b03f5bcf5b5025ad8 StaticDependenciesID=e4dc693aaeae83893e10ae3097259349 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:18.077817Z
+  Time since last request: 0.000460274 seconds.
+  importAddress: GUID: 7ba4ccd3cecbd0f409a88d0350f55f85 - Path: Assets/TileSets/HousePalette/TilesetHouse_245.asset - Importer: PreviewImporter
+Importing 'GUID: 7ba4ccd3cecbd0f409a88d0350f55f85 - Path: Assets/TileSets/HousePalette/TilesetHouse_245.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7ba4ccd3cecbd0f409a88d0350f55f85' -> (Import Result ID: '695b2d954b3057de679417e6e9b84014') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=03306b757105358c3d2311d910c0ad67 DependenciesID=bf0cc661b46926ac9ca3830db82c065d StaticDependenciesID=3f932b2596930c4293c604a73485a2a3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:18.126768Z
+  Time since last request: 0.000445336 seconds.
+  importAddress: GUID: 9c75e0eafa82a2a40870fd222c29e6bf - Path: Assets/TileSets/HousePalette/TilesetHouse_131.asset - Importer: PreviewImporter
+Importing 'GUID: 9c75e0eafa82a2a40870fd222c29e6bf - Path: Assets/TileSets/HousePalette/TilesetHouse_131.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9c75e0eafa82a2a40870fd222c29e6bf' -> (Import Result ID: '77893188a0b5720dfe9a121f69d8931c') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cf80756dcd113eab84b44bd32aaca141 DependenciesID=ca6f4e44222ea83b8a49a9c9356bfbf5 StaticDependenciesID=9079e0b92bae443e114e50176e2d8865 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:18.176964Z
+  Time since last request: 0.000584367 seconds.
+  importAddress: GUID: 9261afa45eee6bc4ea080442e82d5fa6 - Path: Assets/TileSets/HousePalette/TilesetHouse_196.asset - Importer: PreviewImporter
+Importing 'GUID: 9261afa45eee6bc4ea080442e82d5fa6 - Path: Assets/TileSets/HousePalette/TilesetHouse_196.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9261afa45eee6bc4ea080442e82d5fa6' -> (Import Result ID: '90606eaffd423111336424418db58ff5') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6a2c928132e34dedc4fe30900fce0419 DependenciesID=0eec3905199f16b83ff6766b3cb523c9 StaticDependenciesID=76b14ae824235f5e95e9b1f22d6469f4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:18.22854Z
+  Time since last request: 0.000352782 seconds.
+  importAddress: GUID: d64caa582d7576a4091b7f53ab9fe542 - Path: Assets/TileSets/HousePalette/TilesetHouse_168.asset - Importer: PreviewImporter
+Importing 'GUID: d64caa582d7576a4091b7f53ab9fe542 - Path: Assets/TileSets/HousePalette/TilesetHouse_168.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d64caa582d7576a4091b7f53ab9fe542' -> (Import Result ID: '40536506f2b3bcd06513caecb8eb46b6') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=963a23197d3269f35075a36aa78406e7 DependenciesID=0328d9a2fcaf60d862a0b61e80066d74 StaticDependenciesID=54183122321dd5b96fba9b978f207836 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:18.27805Z
+  Time since last request: 0.000778712 seconds.
+  importAddress: GUID: 4501e87b52356ba4082023dfb2cf81b8 - Path: Assets/TileSets/HousePalette/TilesetHouse_65.asset - Importer: PreviewImporter
+Importing 'GUID: 4501e87b52356ba4082023dfb2cf81b8 - Path: Assets/TileSets/HousePalette/TilesetHouse_65.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4501e87b52356ba4082023dfb2cf81b8' -> (Import Result ID: '96444089cb5af93ebc66aff79d9f9b83') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34913cfe597ce92222fd96d39f16b998 DependenciesID=31959c9daeb589d94d2d050b929a83b4 StaticDependenciesID=6da023a12da2cc9a5f02132bc352429f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:18.324785Z
+  Time since last request: 0.000578906 seconds.
+  importAddress: GUID: 667894e74a60fc0409674ff39ea880ca - Path: Assets/TileSets/HousePalette/TilesetHouse_225.asset - Importer: PreviewImporter
+Importing 'GUID: 667894e74a60fc0409674ff39ea880ca - Path: Assets/TileSets/HousePalette/TilesetHouse_225.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 667894e74a60fc0409674ff39ea880ca' -> (Import Result ID: '3d4fc33c4f1490806efe331bb20bd7a3') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=94f170ec6837ff2bf6fca8c50b94a762 DependenciesID=59175617b8e79739e7625ffbfc8facf8 StaticDependenciesID=31fa20c1539dfb7c14d5c312ff10e441 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:18.370108Z
+  Time since last request: 0.001226411 seconds.
+  importAddress: GUID: 5ccfe3e3ef9724f42bd84a5b7efb292f - Path: Assets/TileSets/HousePalette/TilesetHouse_243.asset - Importer: PreviewImporter
+Importing 'GUID: 5ccfe3e3ef9724f42bd84a5b7efb292f - Path: Assets/TileSets/HousePalette/TilesetHouse_243.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5ccfe3e3ef9724f42bd84a5b7efb292f' -> (Import Result ID: '72de9de96b5bdb0ea9185ab83eb2c0cf') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d6354120b25ce37d861b27ce71e70941 DependenciesID=f6f9febd923be761ad291d47a635f307 StaticDependenciesID=331a68f9e3ea41df623a251e65eb20c3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:18.409826Z
+  Time since last request: 0.000733265 seconds.
+  importAddress: GUID: 24ede6c70f393a44991d319fbc4fb478 - Path: Assets/TileSets/HousePalette/TilesetHouse_78.asset - Importer: PreviewImporter
+Importing 'GUID: 24ede6c70f393a44991d319fbc4fb478 - Path: Assets/TileSets/HousePalette/TilesetHouse_78.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 24ede6c70f393a44991d319fbc4fb478' -> (Import Result ID: 'b56b6e89b69008e869758b3ea116ff91') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e13e4218d1048bfa945f6998051f235a DependenciesID=df92d26ec63e7ca71873742e9d34b4d3 StaticDependenciesID=ad9dd6fc7c2d9df7c22c4b85c4f785fe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:18.447142Z
+  Time since last request: 0.000385734 seconds.
+  importAddress: GUID: ecbc39805c5cfef419be01a7cbe9584d - Path: Assets/TileSets/HousePalette/TilesetHouse_210.asset - Importer: PreviewImporter
+Importing 'GUID: ecbc39805c5cfef419be01a7cbe9584d - Path: Assets/TileSets/HousePalette/TilesetHouse_210.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ecbc39805c5cfef419be01a7cbe9584d' -> (Import Result ID: 'a7e21e5e3f0cba32cda59e380bc9aee4') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9a721dccc449ab00b8d809001c87f982 DependenciesID=5a1897bebf8e70cfbd0a97261533d4bb StaticDependenciesID=82bec003cfcf3136a871ff00d7b5cddf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:18.491599Z
+  Time since last request: 0.000457318 seconds.
+  importAddress: GUID: 2cbad64854aec3341bc5b8e12d2dec19 - Path: Assets/TileSets/HousePalette/TilesetHouse_231.asset - Importer: PreviewImporter
+Importing 'GUID: 2cbad64854aec3341bc5b8e12d2dec19 - Path: Assets/TileSets/HousePalette/TilesetHouse_231.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2cbad64854aec3341bc5b8e12d2dec19' -> (Import Result ID: 'ac2070091dd6c7a41ec0ba0c9b4c4896') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7744535ef1e70d752cc41a6ac18e291e DependenciesID=f1d3fa42aaf675df76ae20ad1319208f StaticDependenciesID=cd75f32c66c2174858b5c2c054c749cc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:18.535979Z
+  Time since last request: 0.000295133 seconds.
+  importAddress: GUID: 04a1ca3028b3bfb45b54cee36ec0a8d9 - Path: Assets/TileSets/HousePalette/TilesetHouse_200.asset - Importer: PreviewImporter
+Importing 'GUID: 04a1ca3028b3bfb45b54cee36ec0a8d9 - Path: Assets/TileSets/HousePalette/TilesetHouse_200.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 04a1ca3028b3bfb45b54cee36ec0a8d9' -> (Import Result ID: '5bf10366f5a56dbc9b08902dcad39f42') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6cb739e594100cfd35993fe372f3f90b DependenciesID=5116678ce8aae793aaad25785196d36c StaticDependenciesID=0f3a14adab29e562c3042ccc37bc74b3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T03:52:18.578113Z
+  Time since last request: 0.001027148 seconds.
+  importAddress: GUID: b7f46e7e155e8734791e3a267d61402c - Path: Assets/TileSets/HousePalette/TilesetHouse_242.asset - Importer: PreviewImporter
+Importing 'GUID: b7f46e7e155e8734791e3a267d61402c - Path: Assets/TileSets/HousePalette/TilesetHouse_242.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b7f46e7e155e8734791e3a267d61402c' -> (Import Result ID: '9c299464505bd11637ca38f2c7d92ac7') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a94ef14b4f2314022c2f47498e10d578 DependenciesID=0e5f8b430f9b8db93d97994bffa8eb19 StaticDependenciesID=5562c82d0e31d1802367f0323dafb9ef 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Shader Hidden/ChartRasterizerHardware is not supported: GPU does not support conservative rasterization
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.7 MB). Loaded Objects now: 8859.
+Memory consumption went from 214.6 MB to 211.9 MB.
+Total: 26.033749 ms (FindLiveObjects: 1.039891 ms CreateObjectMapping: 1.214389 ms MarkObjects: 22.285776 ms  DeleteObjects: 1.491428 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+
+SDL leaked 2 allocations
+Turn on UNITY_SDL_ALLOCATION_TRACKING for detailed information.
+Vulkan PSO: data extracted [new size=12292, old size=12292, incomplete=0]
+Vulkan PSO: Pipeline cache has not changed skipping save handle[18b73830]
+Internal: Possible leak. All render target surfaces should be removed from IdMap when destructed using RenderTargetMap::Remove(RenderSurfaceBase* rs).

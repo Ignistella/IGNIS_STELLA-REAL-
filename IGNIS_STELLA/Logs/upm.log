@@ -1,85 +1,192 @@
-[2026-12-08T02:57:08.688Z][INFO] Command-line: /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 73404 --ipc-path /tmp/Unity-Upm-73404.sock -l 2 --log-file /home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA/Logs/upm.log
-[2026-12-08T02:57:08.721Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-73404.sock).
-[2026-12-08T02:57:08.721Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-73404.
-[2026-12-08T02:57:10.441Z][INFO] project:list-packages <-- Request received
+[2026-12-08T11:59:43.530Z][INFO] Command-line: /home/nightshade/Unity/Hub/Editor/6000.5.10f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 5185 --ipc-path /tmp/Unity-Upm-5185.sock -l 2 --log-file /home/nightshade/Documents/GitHub/IGNIS_STELLA-REAL-/IGNIS_STELLA/Logs/upm.log
+[2026-12-08T11:59:43.559Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-5185.sock).
+[2026-12-08T11:59:43.559Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-5185.
+[2026-12-08T11:59:44.977Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T02:57:10.465Z][INFO] project:list-packages <-- Request received
+[2026-12-08T11:59:44.986Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T02:57:10.774Z][INFO] project:list-packages --> 200 (333 ms)
-[2026-12-08T02:57:13.409Z][INFO] project:list-packages --> 200 (2944 ms)
-[2026-12-08T02:57:13.655Z][INFO] project:list-packages <-- Request received
+[2026-12-08T11:59:45.074Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.160Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.162Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.163Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.163Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.164Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.165Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.167Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.168Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.169Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.172Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.176Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.177Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.177Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.231Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.235Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.244Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.248Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.258Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.265Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.273Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.279Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.285Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.289Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.295Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.299Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.309Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.313Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.322Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.330Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.341Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.398Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.407Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.413Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.445Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.445Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.485Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.493Z][INFO] project:list-packages --> 200 (516 ms)
+[2026-12-08T11:59:45.497Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.500Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.501Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.587Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.588Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.589Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.592Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.602Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.609Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.610Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.611Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.614Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.616Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.619Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.622Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.623Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.625Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.630Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.631Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.632Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.634Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.636Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.638Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:45.643Z][INFO] project:list-packages --> 200 (657 ms)
+[2026-12-08T11:59:45.894Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T02:57:13.665Z][INFO] config:project:get-registries <-- Request received
+[2026-12-08T11:59:45.905Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-08T02:57:13.672Z][INFO] config:project:get-registries --> 200 (7 ms)
-[2026-12-08T02:57:13.929Z][INFO] project:list-packages --> 200 (273 ms)
-[2026-12-08T02:57:17.436Z][INFO] project:list-packages <-- Request received
+[2026-12-08T11:59:45.913Z][INFO] config:project:get-registries --> 200 (8 ms)
+[2026-12-08T11:59:46.122Z][INFO] project:list-packages --> 200 (228 ms)
+[2026-12-08T11:59:46.312Z][INFO] project:resolve-packages <-- Request received
 params: {}
-[2026-12-08T02:57:17.469Z][INFO] project:list-packages <-- Request received
+[2026-12-08T11:59:46.325Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.354Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.355Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.356Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.356Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.357Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.357Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.358Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.359Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.359Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.361Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.363Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.364Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.365Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.386Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.390Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.394Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.398Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.403Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.407Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.412Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.416Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.422Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.425Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.430Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.434Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.438Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.441Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.448Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.452Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.457Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.460Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.465Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.469Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.477Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.477Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.478Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.484Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.485Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:46.485Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.396Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.402Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.405Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.408Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.410Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.412Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.413Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.414Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.415Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.417Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.428Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.429Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.430Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.431Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.432Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.434Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.436Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.437Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.440Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.441Z][ERROR] Error: getaddrinfo EAI_AGAIN packages.unity.com
+[2026-12-08T11:59:56.454Z][WARN] Requested version [17.6.0] for package [com.unity.render-pipelines.universal] overridden by built-in package version [17.5.0].
+[2026-12-08T11:59:56.455Z][WARN] Requested version [2.0.0] for package [com.unity.splines] overridden by minimum version [2.9.0].
+[2026-12-08T11:59:56.455Z][WARN] Requested version [4.9.3] for package [com.unity.searcher] overridden by minimum version [4.9.5].
+[2026-12-08T11:59:56.455Z][WARN] Requested version [1.8.14] for package [com.unity.burst] overridden by minimum version [1.8.30].
+[2026-12-08T11:59:56.455Z][WARN] Requested version [1.0.3] for package [com.unity.settings-manager] overridden by minimum version [2.1.1].
+[2026-12-08T11:59:56.455Z][WARN] Requested version [3.2.0] for package [com.unity.test-framework.performance] overridden by minimum version [3.5.0].
+[2026-12-08T11:59:56.457Z][INFO] project:resolve-packages --> 200 (10144 ms)
+[2026-12-08T12:00:13.335Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T02:57:17.828Z][INFO] project:list-packages --> 200 (392 ms)
-[2026-12-08T02:57:17.886Z][INFO] project:list-packages --> 200 (417 ms)
-[2026-12-08T02:57:20.747Z][INFO] project:list-packages <-- Request received
+[2026-12-08T12:00:13.355Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T02:57:20.772Z][INFO] project:list-packages <-- Request received
+[2026-12-08T12:00:13.748Z][INFO] project:list-packages --> 200 (413 ms)
+[2026-12-08T12:00:13.796Z][INFO] project:list-packages --> 200 (441 ms)
+[2026-12-08T12:00:15.663Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T02:57:21.129Z][INFO] project:list-packages --> 200 (381 ms)
-[2026-12-08T02:57:21.196Z][INFO] project:list-packages --> 200 (424 ms)
-[2026-12-08T02:57:21.208Z][INFO] config:project:get-registries <-- Request received
+[2026-12-08T12:00:15.678Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T02:57:21.213Z][INFO] config:project:get-registries --> 200 (5 ms)
-[2026-12-08T02:57:25.673Z][INFO] project:list-packages <-- Request received
+[2026-12-08T12:00:16.095Z][INFO] project:list-packages --> 200 (417 ms)
+[2026-12-08T12:00:16.098Z][INFO] project:list-packages --> 200 (435 ms)
+[2026-12-08T12:00:16.481Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-08T02:57:25.951Z][INFO] project:list-packages --> 200 (278 ms)
-[2026-12-08T02:57:29.790Z][INFO] project:list-packages <-- Request received
+[2026-12-08T12:00:16.488Z][INFO] config:project:get-registries --> 200 (7 ms)
+[2026-12-08T12:01:09.032Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T02:57:30.046Z][INFO] project:list-packages --> 200 (256 ms)
-[2026-12-08T04:34:01.777Z][INFO] project:list-packages <-- Request received
+[2026-12-08T12:01:09.295Z][INFO] project:list-packages --> 200 (263 ms)
+[2026-12-08T12:01:09.539Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T04:34:02.205Z][INFO] project:list-packages <-- Request received
+[2026-12-08T12:01:09.754Z][INFO] project:list-packages --> 200 (215 ms)
+[2026-12-08T12:07:58.451Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T04:34:04.801Z][INFO] project:list-packages --> 200 (3025 ms)
-[2026-12-08T04:34:04.804Z][INFO] project:list-packages --> 200 (2599 ms)
-[2026-12-08T06:05:20.174Z][INFO] project:list-packages <-- Request received
+[2026-12-08T12:08:03.030Z][INFO] project:list-packages --> 200 (4579 ms)
+[2026-12-08T12:19:43.958Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T06:05:20.756Z][INFO] project:list-packages <-- Request received
+[2026-12-08T12:19:44.307Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T06:05:20.780Z][INFO] project:list-packages <-- Request received
+[2026-12-08T12:19:44.320Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T06:05:21.454Z][INFO] project:list-packages --> 200 (1281 ms)
-[2026-12-08T06:05:21.597Z][INFO] config:project:get-registries <-- Request received
+[2026-12-08T12:19:44.484Z][INFO] project:list-packages --> 200 (533 ms)
+[2026-12-08T12:19:44.957Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-08T06:05:21.628Z][INFO] config:project:get-registries --> 200 (31 ms)
-[2026-12-08T06:05:22.187Z][INFO] project:list-packages --> 200 (1431 ms)
-[2026-12-08T06:05:22.192Z][INFO] project:list-packages --> 200 (1411 ms)
-[2026-12-08T06:08:59.142Z][INFO] project:list-packages <-- Request received
+[2026-12-08T12:19:45.119Z][INFO] project:list-packages --> 200 (799 ms)
+[2026-12-08T12:19:45.122Z][INFO] project:list-packages --> 200 (815 ms)
+[2026-12-08T12:19:45.126Z][INFO] config:project:get-registries --> 200 (170 ms)
+[2026-12-08T12:24:48.474Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T06:08:59.552Z][INFO] project:list-packages --> 200 (410 ms)
-[2026-12-08T06:08:59.596Z][INFO] project:list-packages <-- Request received
+[2026-12-08T12:24:48.733Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T06:08:59.617Z][INFO] project:list-packages <-- Request received
+[2026-12-08T12:24:48.742Z][INFO] project:list-packages <-- Request received
 params: {}
-[2026-12-08T06:09:00.311Z][INFO] config:project:get-registries <-- Request received
+[2026-12-08T12:24:48.751Z][INFO] project:list-packages --> 200 (277 ms)
+[2026-12-08T12:24:49.193Z][INFO] config:project:get-registries <-- Request received
 params: {}
-[2026-12-08T06:09:00.337Z][INFO] project:list-packages --> 200 (741 ms)
-[2026-12-08T06:09:00.348Z][INFO] project:list-packages --> 200 (730 ms)
-[2026-12-08T06:09:00.352Z][INFO] config:project:get-registries --> 200 (41 ms)
-[2026-12-08T06:15:18.894Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-12-08T06:15:19.292Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-12-08T06:15:19.302Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-12-08T06:15:19.320Z][INFO] project:list-packages --> 200 (429 ms)
-[2026-12-08T06:15:19.975Z][INFO] config:project:get-registries <-- Request received
-params: {}
-[2026-12-08T06:15:19.988Z][INFO] project:list-packages --> 200 (686 ms)
-[2026-12-08T06:15:19.990Z][INFO] project:list-packages --> 200 (698 ms)
-[2026-12-08T06:15:20.003Z][INFO] config:project:get-registries --> 200 (28 ms)
-[2026-12-08T06:33:56.981Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-12-08T06:33:58.190Z][INFO] project:list-packages <-- Request received
-params: {}
-[2026-12-08T06:33:59.838Z][INFO] project:list-packages --> 200 (1648 ms)
-[2026-12-08T06:33:59.840Z][INFO] project:list-packages --> 200 (2859 ms)
-[2026-12-08T06:57:40.835Z][INFO] Received shutdown request (SIGINT), shutting down Unity Package Manager
+[2026-12-08T12:24:49.208Z][INFO] project:list-packages --> 200 (475 ms)
+[2026-12-08T12:24:49.210Z][INFO] project:list-packages --> 200 (468 ms)
+[2026-12-08T12:24:49.211Z][INFO] config:project:get-registries --> 200 (18 ms)

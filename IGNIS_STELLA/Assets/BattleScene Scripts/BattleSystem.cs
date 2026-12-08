@@ -174,7 +174,7 @@ public class BattleSystem : MonoBehaviour
             dialogueText.text = "You won...??";
         } else if (state == BattleState.LOST)
         {
-            dialogueText.text = "how shameful that you thought you could win...";
+            dialogueText.text = "You lost";
         }
         yield return new WaitForSeconds(2f);
         SceneManager.LoadScene("END");
